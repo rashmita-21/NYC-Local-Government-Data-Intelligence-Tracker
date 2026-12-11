@@ -1,0 +1,13 @@
+id,agency,name,url,http_status,final_url,total_links,doc_links,verified,notes
+cpc_meetings,NYC Department of City Planning,City Planning Commission Meetings & Dispositions,https://www.nyc.gov/site/planning/about/commission-meetings.page,200,https://www.nyc.gov/site/planning/about/commission-meetings.page,0,0,yes,possible_js_shell
+cpc_calendar,NYC Department of City Planning,City Planning Commission Calendar,https://www.nyc.gov/site/planning/about/calendar.page,404,https://www.nyc.gov/site/planning/about/calendar.page,39,0,no,
+cpc_participate,NYC Department of City Planning,City Planning Commission Participate & Comment,https://www.nyc.gov/content/planning/pages/commission/participate-and-comment,200,https://www.nyc.gov/content/planning/pages/commission/participate-and-comment,53,0,yes,
+bsa_hearings,NYC Board of Standards and Appeals,BSA Public Hearings,https://www.nyc.gov/site/bsa/public-hearings/public-hearings.page,200,https://www.nyc.gov/site/bsa/public-hearings/public-hearings.page,21,0,yes,
+bsa_upcoming,NYC Board of Standards and Appeals,BSA Upcoming Hearings,https://www.nyc.gov/site/bsa/public-hearings/upcoming-hearings.page,404,https://www.nyc.gov/site/bsa/public-hearings/upcoming-hearings.page,39,0,no,
+dcas_city_record,NYC DCAS,DCAS The City Record,https://www.nyc.gov/site/dcas/about/city-record.page,200,https://www.nyc.gov/site/dcas/about/city-record.page,63,0,yes,
+crol_portal,NYC DCAS,The City Record Online (CROL),https://a856-cityrecord.nyc.gov/,200,https://a856-cityrecord.nyc.gov/,35,1,yes,
+dcp_zap_download,NYC Department of City Planning,DCP ZAP Open Data Download Page,https://www.nyc.gov/site/planning/data-maps/open-data/dwn-zap.page,200,https://www.nyc.gov/site/planning/data-maps/open-data/dwn-zap.page,0,0,yes,possible_js_shell
+dcp_pluto_download,NYC Department of City Planning,DCP PLUTO Open Data Download Page,https://www.nyc.gov/site/planning/data-maps/open-data/dwn-pluto-mappluto.page,200,https://www.nyc.gov/site/planning/data-maps/open-data/dwn-pluto-mappluto.page,0,0,yes,possible_js_shell
+lpc_hearings,NYC Landmarks Preservation Commission,LPC Public Hearings and Meetings,https://www.nyc.gov/site/lpc/hearings/hearings.page,200,https://www.nyc.gov/site/lpc/hearings/hearings.page,65,8,yes,
+bk_cb1,Brooklyn Community Board 1,Brooklyn Community Board 1,https://www.nyc.gov/site/brooklyncb1/index.page,200,https://www.nyc.gov/site/brooklyncb1/index.page,51,10,yes,
+qn_cb1,Queens Community Board 1,Queens Community Board 1,https://www.nyc.gov/site/queenscb1/index.page,200,https://www.nyc.gov/site/queenscb1/index.page,74,0,yes,

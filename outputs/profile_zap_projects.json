@@ -1,0 +1,622 @@
+{
+  "dataset": "zap_projects",
+  "path": "zap_projects.csv",
+  "exists": true,
+  "file_size_bytes": 9237218,
+  "row_count": 33014,
+  "column_count": 35,
+  "columns": [
+    {
+      "column": "project_id",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 2000
+      },
+      "null_or_empty_count": 0,
+      "null_or_empty_pct": 0.0
+    },
+    {
+      "column": "project_name",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 2000
+      },
+      "null_or_empty_count": 2434,
+      "null_or_empty_pct": 7.3726
+    },
+    {
+      "column": "project_brief",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 2000
+      },
+      "null_or_empty_count": 714,
+      "null_or_empty_pct": 2.1627
+    },
+    {
+      "column": "project_status",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 2000
+      },
+      "null_or_empty_count": 0,
+      "null_or_empty_pct": 0.0
+    },
+    {
+      "column": "public_status",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 2000
+      },
+      "null_or_empty_count": 2,
+      "null_or_empty_pct": 0.0061
+    },
+    {
+      "column": "ulurp_non",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 2000
+      },
+      "null_or_empty_count": 2375,
+      "null_or_empty_pct": 7.1939
+    },
+    {
+      "column": "actions",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 1554
+      },
+      "null_or_empty_count": 31460,
+      "null_or_empty_pct": 95.2929
+    },
+    {
+      "column": "ulurp_numbers",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 2000
+      },
+      "null_or_empty_count": 4977,
+      "null_or_empty_pct": 15.0754
+    },
+    {
+      "column": "ceqr_type",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 2000
+      },
+      "null_or_empty_count": 29518,
+      "null_or_empty_pct": 89.4106
+    },
+    {
+      "column": "ceqr_number",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 2000
+      },
+      "null_or_empty_count": 22927,
+      "null_or_empty_pct": 69.4463
+    },
+    {
+      "column": "eas_eis",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 1005
+      },
+      "null_or_empty_count": 32009,
+      "null_or_empty_pct": 96.9558
+    },
+    {
+      "column": "ceqr_leadagency",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 2000
+      },
+      "null_or_empty_count": 28114,
+      "null_or_empty_pct": 85.1578
+    },
+    {
+      "column": "primary_applicant",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 2000
+      },
+      "null_or_empty_count": 0,
+      "null_or_empty_pct": 0.0
+    },
+    {
+      "column": "applicant_type",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 2000
+      },
+      "null_or_empty_count": 2118,
+      "null_or_empty_pct": 6.4155
+    },
+    {
+      "column": "borough",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 2000
+      },
+      "null_or_empty_count": 0,
+      "null_or_empty_pct": 0.0
+    },
+    {
+      "column": "community_district",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 2000
+      },
+      "null_or_empty_count": 2136,
+      "null_or_empty_pct": 6.47
+    },
+    {
+      "column": "cc_district",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "int",
+      "sample_type_counts": {
+        "int": 1751
+      },
+      "null_or_empty_count": 31263,
+      "null_or_empty_pct": 94.6962
+    },
+    {
+      "column": "flood_zone_a",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "bool",
+      "sample_type_counts": {
+        "bool": 2000
+      },
+      "null_or_empty_count": 28664,
+      "null_or_empty_pct": 86.8238
+    },
+    {
+      "column": "flood_zone_shadedx",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "bool",
+      "sample_type_counts": {
+        "bool": 2000
+      },
+      "null_or_empty_count": 28665,
+      "null_or_empty_pct": 86.8268
+    },
+    {
+      "column": "current_milestone",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 2000
+      },
+      "null_or_empty_count": 30859,
+      "null_or_empty_pct": 93.4725
+    },
+    {
+      "column": "current_milestone_date",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 2000
+      },
+      "null_or_empty_count": 30867,
+      "null_or_empty_pct": 93.4967
+    },
+    {
+      "column": "current_envmilestone",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 474
+      },
+      "null_or_empty_count": 32540,
+      "null_or_empty_pct": 98.5642
+    },
+    {
+      "column": "current_envmilestone_date",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 474
+      },
+      "null_or_empty_count": 32540,
+      "null_or_empty_pct": 98.5642
+    },
+    {
+      "column": "app_filed_date",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 1489
+      },
+      "null_or_empty_count": 31525,
+      "null_or_empty_pct": 95.4898
+    },
+    {
+      "column": "noticed_date",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 494
+      },
+      "null_or_empty_count": 32520,
+      "null_or_empty_pct": 98.5037
+    },
+    {
+      "column": "certified_referred",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 2000
+      },
+      "null_or_empty_count": 917,
+      "null_or_empty_pct": 2.7776
+    },
+    {
+      "column": "approval_date",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 1008
+      },
+      "null_or_empty_count": 32006,
+      "null_or_empty_pct": 96.9467
+    },
+    {
+      "column": "completed_date",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 2000
+      },
+      "null_or_empty_count": 3089,
+      "null_or_empty_pct": 9.3566
+    },
+    {
+      "column": "mih_flag",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "bool",
+      "sample_type_counts": {
+        "bool": 1638
+      },
+      "null_or_empty_count": 31376,
+      "null_or_empty_pct": 95.0385
+    },
+    {
+      "column": "mih_option1",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "bool",
+      "sample_type_counts": {
+        "bool": 1609
+      },
+      "null_or_empty_count": 31405,
+      "null_or_empty_pct": 95.1263
+    },
+    {
+      "column": "mih_option2",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "bool",
+      "sample_type_counts": {
+        "bool": 1603
+      },
+      "null_or_empty_count": 31411,
+      "null_or_empty_pct": 95.1445
+    },
+    {
+      "column": "mih_workforce",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "bool",
+      "sample_type_counts": {
+        "bool": 1547
+      },
+      "null_or_empty_count": 31467,
+      "null_or_empty_pct": 95.3141
+    },
+    {
+      "column": "mih_deepaffordability",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "bool",
+      "sample_type_counts": {
+        "bool": 1635
+      },
+      "null_or_empty_count": 31379,
+      "null_or_empty_pct": 95.0476
+    },
+    {
+      "column": "mih_mapped_no_res",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "bool",
+      "sample_type_counts": {
+        "bool": 102
+      },
+      "null_or_empty_count": 32912,
+      "null_or_empty_pct": 99.691
+    },
+    {
+      "column": "dcp_visibility",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 2000
+      },
+      "null_or_empty_count": 0,
+      "null_or_empty_pct": 0.0
+    }
+  ],
+  "exact_duplicate_rows": 0,
+  "key_columns": [
+    "project_id"
+  ],
+  "key_duplicate_rows_non_empty": 0,
+  "unique_non_empty_keys": 33014,
+  "date_ranges": {
+    "app_filed_date": {
+      "min": "2017-08-01T00:00:00",
+      "max": "2026-10-09T00:00:00",
+      "valid_count": 1489,
+      "invalid_count": 0
+    },
+    "noticed_date": {
+      "min": "2020-08-14T00:00:00",
+      "max": "2026-09-25T00:00:00",
+      "valid_count": 494,
+      "invalid_count": 0
+    },
+    "certified_referred": {
+      "min": "1970-04-21T00:00:00",
+      "max": "2026-10-05T00:00:00",
+      "valid_count": 32097,
+      "invalid_count": 0
+    },
+    "approval_date": {
+      "min": "2018-02-23T00:00:00",
+      "max": "2026-10-08T00:00:00",
+      "valid_count": 1008,
+      "invalid_count": 0
+    },
+    "completed_date": {
+      "min": "1976-07-19T00:00:00",
+      "max": "2026-10-08T00:00:00",
+      "valid_count": 29925,
+      "invalid_count": 0
+    },
+    "current_milestone_date": {
+      "min": "2014-04-23T00:00:00",
+      "max": "2026-10-14T00:00:00",
+      "valid_count": 2147,
+      "invalid_count": 0
+    }
+  },
+  "categorical_value_counts": {
+    "project_status": {
+      "unique_count": 7,
+      "top_20": [
+        {
+          "value": "Complete",
+          "count": 28416
+        },
+        {
+          "value": "Withdrawn-Other",
+          "count": 2519
+        },
+        {
+          "value": "Terminated",
+          "count": 1679
+        },
+        {
+          "value": "Active",
+          "count": 248
+        },
+        {
+          "value": "On-Hold",
+          "count": 87
+        },
+        {
+          "value": "Terminated-Applicant Unresponsive",
+          "count": 61
+        },
+        {
+          "value": "Record Closed",
+          "count": 4
+        }
+      ]
+    },
+    "public_status": {
+      "unique_count": 5,
+      "top_20": [
+        {
+          "value": "Completed",
+          "count": 32778
+        },
+        {
+          "value": "Filed",
+          "count": 132
+        },
+        {
+          "value": "In Public Review",
+          "count": 68
+        },
+        {
+          "value": "Noticed",
+          "count": 34
+        },
+        {
+          "value": "<EMPTY>",
+          "count": 2
+        }
+      ]
+    },
+    "ulurp_non": {
+      "unique_count": 4,
+      "top_20": [
+        {
+          "value": "Non-ULURP",
+          "count": 18339
+        },
+        {
+          "value": "ULURP",
+          "count": 12296
+        },
+        {
+          "value": "<EMPTY>",
+          "count": 2375
+        },
+        {
+          "value": "ELURP",
+          "count": 4
+        }
+      ]
+    },
+    "borough": {
+      "unique_count": 6,
+      "top_20": [
+        {
+          "value": "Manhattan",
+          "count": 11626
+        },
+        {
+          "value": "Staten Island",
+          "count": 8400
+        },
+        {
+          "value": "Brooklyn",
+          "count": 5061
+        },
+        {
+          "value": "Queens",
+          "count": 3700
+        },
+        {
+          "value": "Bronx",
+          "count": 3228
+        },
+        {
+          "value": "Citywide",
+          "count": 999
+        }
+      ]
+    },
+    "applicant_type": {
+      "unique_count": 4,
+      "top_20": [
+        {
+          "value": "Private",
+          "count": 19156
+        },
+        {
+          "value": "Other Public Agency",
+          "count": 10885
+        },
+        {
+          "value": "<EMPTY>",
+          "count": 2118
+        },
+        {
+          "value": "DCP",
+          "count": 855
+        }
+      ]
+    },
+    "current_milestone": {
+      "unique_count": 132,
+      "top_20": [
+        {
+          "value": "<EMPTY>",
+          "count": 30859
+        },
+        {
+          "value": "EAS - Project Completed",
+          "count": 366
+        },
+        {
+          "value": "RC - Project Completed",
+          "count": 328
+        },
+        {
+          "value": "ZC - Project Completed",
+          "count": 284
+        },
+        {
+          "value": "ZA - Project Completed",
+          "count": 159
+        },
+        {
+          "value": "HI - Project Completed",
+          "count": 75
+        },
+        {
+          "value": "HA - Project Completed",
+          "count": 58
+        },
+        {
+          "value": "EC - Project Completed",
+          "count": 55
+        },
+        {
+          "value": "ZS - Project Completed",
+          "count": 42
+        },
+        {
+          "value": "EC - Review Filed Land Use Application",
+          "count": 37
+        },
+        {
+          "value": "ZC - Final Letter Sent",
+          "count": 35
+        },
+        {
+          "value": "ZM - Project Completed",
+          "count": 35
+        },
+        {
+          "value": "PX - Project Completed",
+          "count": 34
+        },
+        {
+          "value": "CM - Project Completed",
+          "count": 33
+        },
+        {
+          "value": "PC - Project Completed",
+          "count": 31
+        },
+        {
+          "value": "EIS - Project Completed",
+          "count": 31
+        },
+        {
+          "value": "MM - Final Letter Sent",
+          "count": 30
+        },
+        {
+          "value": "PQ - Project Completed",
+          "count": 28
+        },
+        {
+          "value": "ZM - Review Filed Land Use Application",
+          "count": 25
+        },
+        {
+          "value": "HK - Project Completed",
+          "count": 25
+        }
+      ]
+    }
+  },
+  "sample_file": "outputs/sample_zap_projects.csv",
+  "elapsed_seconds": 1.49
+}

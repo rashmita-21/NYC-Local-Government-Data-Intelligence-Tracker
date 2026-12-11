@@ -1,0 +1,302 @@
+{
+  "total_zap_rows": 136006,
+  "total_unmatched_rows": 16816,
+  "non_empty_unmatched_rows": 15663,
+  "unique_valid_unmatched_bbls": 12686,
+  "cause_counts_rows": {
+    "condo_unit_or_billing_lot": 4995,
+    "empty_or_invalid_bbl_in_zap": 1153,
+    "unexplained_remainder_block_in_pluto": 9989,
+    "unexplained_remainder_block_missing": 664,
+    "pluto_removed_or_merged_lot": 12,
+    "subterranean_or_air_lot": 3
+  },
+  "cause_pcts_rows": {
+    "condo_unit_or_billing_lot": 29.7039,
+    "empty_or_invalid_bbl_in_zap": 6.8566,
+    "unexplained_remainder_block_in_pluto": 59.4018,
+    "unexplained_remainder_block_missing": 3.9486,
+    "pluto_removed_or_merged_lot": 0.0714,
+    "subterranean_or_air_lot": 0.0178
+  },
+  "cause_counts_unique_bbls": {
+    "condo_unit_or_billing_lot": 4219,
+    "unexplained_remainder_block_in_pluto": 7971,
+    "unexplained_remainder_block_missing": 488,
+    "pluto_removed_or_merged_lot": 5,
+    "subterranean_or_air_lot": 3
+  },
+  "explained_rows": 6163,
+  "explained_pct": 36.6496,
+  "unexplained_rows": 10653,
+  "unexplained_pct": 63.3504,
+  "extra_test_on_remainder": {
+    "remainder_total": 10653,
+    "block_exists_in_pluto_26v3": 9989,
+    "block_missing_in_pluto_26v3": 664,
+    "pre_2018_projects": 9949,
+    "withdrawn_or_terminated_projects": 1254,
+    "sample_remainder": [
+      {
+        "project_id": "2020Q0274",
+        "bbl": "4081640043",
+        "borough": "Queens",
+        "validated": "True",
+        "validated_date": "2021-03-25T17:54:57Z",
+        "project_status": "Complete",
+        "block_in_pluto": true
+      },
+      {
+        "project_id": "2020Q0274",
+        "bbl": "4081640122",
+        "borough": "Queens",
+        "validated": "True",
+        "validated_date": "2021-03-25T17:54:59Z",
+        "project_status": "Complete",
+        "block_in_pluto": true
+      },
+      {
+        "project_id": "2020Q0274",
+        "bbl": "4081640015",
+        "borough": "Queens",
+        "validated": "True",
+        "validated_date": "2021-03-25T17:54:59Z",
+        "project_status": "Complete",
+        "block_in_pluto": true
+      },
+      {
+        "project_id": "2020Q0274",
+        "bbl": "4081640230",
+        "borough": "Queens",
+        "validated": "True",
+        "validated_date": "2021-03-25T17:54:59Z",
+        "project_status": "Complete",
+        "block_in_pluto": true
+      },
+      {
+        "project_id": "2018M0375",
+        "bbl": "1004740009",
+        "borough": "Manhattan",
+        "validated": "True",
+        "validated_date": "2021-04-01T19:19:23Z",
+        "project_status": "Complete",
+        "block_in_pluto": true
+      },
+      {
+        "project_id": "2018M0375",
+        "bbl": "1004740020",
+        "borough": "Manhattan",
+        "validated": "True",
+        "validated_date": "2021-04-01T19:19:41Z",
+        "project_status": "Complete",
+        "block_in_pluto": true
+      },
+      {
+        "project_id": "2018M0375",
+        "bbl": "1005000038",
+        "borough": "Manhattan",
+        "validated": "True",
+        "validated_date": "2021-04-01T19:26:50Z",
+        "project_status": "Complete",
+        "block_in_pluto": true
+      },
+      {
+        "project_id": "2021Q0388",
+        "bbl": "4158750001",
+        "borough": "Queens",
+        "validated": "True",
+        "validated_date": "2021-03-29T21:16:09Z",
+        "project_status": "Complete",
+        "block_in_pluto": false
+      },
+      {
+        "project_id": "2021Q0388",
+        "bbl": "4158740008",
+        "borough": "Queens",
+        "validated": "True",
+        "validated_date": "2021-03-29T21:16:45Z",
+        "project_status": "Complete",
+        "block_in_pluto": false
+      },
+      {
+        "project_id": "2021Q0388",
+        "bbl": "4158740041",
+        "borough": "Queens",
+        "validated": "True",
+        "validated_date": "2021-03-29T21:17:04Z",
+        "project_status": "Complete",
+        "block_in_pluto": false
+      },
+      {
+        "project_id": "P2018M0215",
+        "bbl": "1020130033",
+        "borough": "Manhattan",
+        "validated": "True",
+        "validated_date": "2021-02-11T18:12:48Z",
+        "project_status": "Withdrawn-Other",
+        "block_in_pluto": true
+      },
+      {
+        "project_id": "2019K0122",
+        "bbl": "3026410003",
+        "borough": "Brooklyn",
+        "validated": "True",
+        "validated_date": "2021-02-05T05:39:33Z",
+        "project_status": "Complete",
+        "block_in_pluto": true
+      },
+      {
+        "project_id": "2019K0122",
+        "bbl": "3026410001",
+        "borough": "Brooklyn",
+        "validated": "True",
+        "validated_date": "2021-02-05T05:39:34Z",
+        "project_status": "Complete",
+        "block_in_pluto": true
+      },
+      {
+        "project_id": "2018K0395",
+        "bbl": "3066170012",
+        "borough": "Brooklyn",
+        "validated": "True",
+        "validated_date": "2021-03-31T15:49:47Z",
+        "project_status": "Withdrawn-Other",
+        "block_in_pluto": true
+      },
+      {
+        "project_id": "2018K0395",
+        "bbl": "3066170014",
+        "borough": "Brooklyn",
+        "validated": "True",
+        "validated_date": "2021-03-31T15:49:48Z",
+        "project_status": "Withdrawn-Other",
+        "block_in_pluto": true
+      },
+      {
+        "project_id": "2018K0395",
+        "bbl": "3066170017",
+        "borough": "Brooklyn",
+        "validated": "True",
+        "validated_date": "2021-03-31T15:49:55Z",
+        "project_status": "Withdrawn-Other",
+        "block_in_pluto": true
+      },
+      {
+        "project_id": "2018K0395",
+        "bbl": "3066170028",
+        "borough": "Brooklyn",
+        "validated": "True",
+        "validated_date": "2021-03-31T15:49:57Z",
+        "project_status": "Withdrawn-Other",
+        "block_in_pluto": true
+      },
+      {
+        "project_id": "2019K0461",
+        "bbl": "3003880042",
+        "borough": "Brooklyn",
+        "validated": "True",
+        "validated_date": "2021-04-08T15:55:06Z",
+        "project_status": "Complete",
+        "block_in_pluto": true
+      },
+      {
+        "project_id": "2019K0461",
+        "bbl": "3003880051",
+        "borough": "Brooklyn",
+        "validated": "True",
+        "validated_date": "2021-04-08T15:55:06Z",
+        "project_status": "Complete",
+        "block_in_pluto": true
+      },
+      {
+        "project_id": "2021K0402",
+        "bbl": "3024940010",
+        "borough": "Brooklyn",
+        "validated": "True",
+        "validated_date": "2021-04-13T13:00:47Z",
+        "project_status": "Complete",
+        "block_in_pluto": true
+      },
+      {
+        "project_id": "2021Q0353",
+        "bbl": "4000110004",
+        "borough": "Queens",
+        "validated": "True",
+        "validated_date": "2021-03-03T18:41:07Z",
+        "project_status": "Complete",
+        "block_in_pluto": true
+      },
+      {
+        "project_id": "2021Q0353",
+        "bbl": "4000110002",
+        "borough": "Queens",
+        "validated": "True",
+        "validated_date": "2021-07-30T20:01:38Z",
+        "project_status": "Complete",
+        "block_in_pluto": true
+      },
+      {
+        "project_id": "2020Q0190",
+        "bbl": "4018260200",
+        "borough": "Queens",
+        "validated": "True",
+        "validated_date": "2021-03-02T20:32:48Z",
+        "project_status": "Complete",
+        "block_in_pluto": false
+      },
+      {
+        "project_id": "2019K0158",
+        "bbl": "3010200036",
+        "borough": "Brooklyn",
+        "validated": "True",
+        "validated_date": "2021-03-16T16:12:34Z",
+        "project_status": "Complete",
+        "block_in_pluto": true
+      },
+      {
+        "project_id": "2019K0158",
+        "bbl": "3010200034",
+        "borough": "Brooklyn",
+        "validated": "True",
+        "validated_date": "2021-03-16T16:12:37Z",
+        "project_status": "Complete",
+        "block_in_pluto": true
+      }
+    ]
+  },
+  "unmatched_by_borough": {
+    "Brooklyn": 3998,
+    "Staten Island": 2596,
+    "Queens": 2088,
+    "Manhattan": 6611,
+    "Bronx": 1523
+  },
+  "unmatched_by_validated_year": {
+    "2025": 31,
+    "2026": 10,
+    "2021": 645,
+    "2022": 61,
+    "2024": 159,
+    "2023": 137,
+    "<EMPTY>": 863,
+    "2020": 1516,
+    "2019": 365,
+    "2018": 13029
+  },
+  "unmatched_by_project_status": {
+    "Complete": 15259,
+    "Withdrawn-Other": 1071,
+    "Active": 58,
+    "Terminated-Applicant Unresponsive": 30,
+    "On-Hold": 38,
+    "Record Closed": 2,
+    "<NOT_IN_ZAP_PROJECTS>": 1,
+    "Terminated": 357
+  },
+  "unmatched_by_ulurp_non": {
+    "Non-ULURP": 8765,
+    "ULURP": 7558,
+    "<EMPTY_OR_MISSING>": 493
+  },
+  "verdict": "PARTLY EXPLAINED: 6163/16816 (36.65%) unmatched rows are explained by empty BBLs (1153), PLUTO 26v3 removed/merged records (12), condo unit/billing lots (4995), and subterranean/air lots (3); 10653/16816 (63.35%) remain unexplained by those tables, of which 9989/10653 (93.77%) share an active tax block in PLUTO 26v3 (indicating lot-level renumbering/merger prior to 26v3) and 9949/10653 (93.39%) belong to pre-2018 projects."
+}

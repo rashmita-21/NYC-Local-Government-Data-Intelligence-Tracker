@@ -1,0 +1,218 @@
+{
+  "date_window": [
+    "2020-01-01",
+    "2026-12-10"
+  ],
+  "total_weekdays_in_window": 1812,
+  "total_missing_weekdays": 79,
+  "classification_counts": {
+    "US_Federal_Holiday": 72,
+    "NY_State_Holiday": 7
+  },
+  "non_holiday_dates": [],
+  "non_holiday_by_year": {},
+  "non_holiday_by_mmdd": {},
+  "sample_classified": [
+    {
+      "date": "2020-01-01",
+      "weekday": "Wednesday",
+      "year": 2020,
+      "iso_week": 1,
+      "category": "US_Federal_Holiday",
+      "holiday_name": "New Year's Day"
+    },
+    {
+      "date": "2020-01-20",
+      "weekday": "Monday",
+      "year": 2020,
+      "iso_week": 4,
+      "category": "US_Federal_Holiday",
+      "holiday_name": "Martin Luther King Jr. Day"
+    },
+    {
+      "date": "2020-02-17",
+      "weekday": "Monday",
+      "year": 2020,
+      "iso_week": 8,
+      "category": "US_Federal_Holiday",
+      "holiday_name": "Washington's Birthday"
+    },
+    {
+      "date": "2020-05-25",
+      "weekday": "Monday",
+      "year": 2020,
+      "iso_week": 22,
+      "category": "US_Federal_Holiday",
+      "holiday_name": "Memorial Day"
+    },
+    {
+      "date": "2020-07-03",
+      "weekday": "Friday",
+      "year": 2020,
+      "iso_week": 27,
+      "category": "US_Federal_Holiday",
+      "holiday_name": "Independence Day (observed)"
+    },
+    {
+      "date": "2020-09-07",
+      "weekday": "Monday",
+      "year": 2020,
+      "iso_week": 37,
+      "category": "US_Federal_Holiday",
+      "holiday_name": "Labor Day"
+    },
+    {
+      "date": "2020-10-12",
+      "weekday": "Monday",
+      "year": 2020,
+      "iso_week": 42,
+      "category": "US_Federal_Holiday",
+      "holiday_name": "Columbus Day"
+    },
+    {
+      "date": "2020-11-03",
+      "weekday": "Tuesday",
+      "year": 2020,
+      "iso_week": 45,
+      "category": "NY_State_Holiday",
+      "holiday_name": "Election Day"
+    },
+    {
+      "date": "2020-11-11",
+      "weekday": "Wednesday",
+      "year": 2020,
+      "iso_week": 46,
+      "category": "US_Federal_Holiday",
+      "holiday_name": "Veterans Day"
+    },
+    {
+      "date": "2020-11-26",
+      "weekday": "Thursday",
+      "year": 2020,
+      "iso_week": 48,
+      "category": "US_Federal_Holiday",
+      "holiday_name": "Thanksgiving Day"
+    },
+    {
+      "date": "2020-12-25",
+      "weekday": "Friday",
+      "year": 2020,
+      "iso_week": 52,
+      "category": "US_Federal_Holiday",
+      "holiday_name": "Christmas Day"
+    },
+    {
+      "date": "2021-01-01",
+      "weekday": "Friday",
+      "year": 2021,
+      "iso_week": 53,
+      "category": "US_Federal_Holiday",
+      "holiday_name": "New Year's Day"
+    },
+    {
+      "date": "2021-01-18",
+      "weekday": "Monday",
+      "year": 2021,
+      "iso_week": 3,
+      "category": "US_Federal_Holiday",
+      "holiday_name": "Martin Luther King Jr. Day"
+    },
+    {
+      "date": "2021-02-15",
+      "weekday": "Monday",
+      "year": 2021,
+      "iso_week": 7,
+      "category": "US_Federal_Holiday",
+      "holiday_name": "Washington's Birthday"
+    },
+    {
+      "date": "2021-05-31",
+      "weekday": "Monday",
+      "year": 2021,
+      "iso_week": 22,
+      "category": "US_Federal_Holiday",
+      "holiday_name": "Memorial Day"
+    },
+    {
+      "date": "2021-07-05",
+      "weekday": "Monday",
+      "year": 2021,
+      "iso_week": 27,
+      "category": "US_Federal_Holiday",
+      "holiday_name": "Independence Day (observed)"
+    },
+    {
+      "date": "2021-09-06",
+      "weekday": "Monday",
+      "year": 2021,
+      "iso_week": 36,
+      "category": "US_Federal_Holiday",
+      "holiday_name": "Labor Day"
+    },
+    {
+      "date": "2021-10-11",
+      "weekday": "Monday",
+      "year": 2021,
+      "iso_week": 41,
+      "category": "US_Federal_Holiday",
+      "holiday_name": "Columbus Day"
+    },
+    {
+      "date": "2021-11-02",
+      "weekday": "Tuesday",
+      "year": 2021,
+      "iso_week": 44,
+      "category": "NY_State_Holiday",
+      "holiday_name": "Election Day"
+    },
+    {
+      "date": "2021-11-11",
+      "weekday": "Thursday",
+      "year": 2021,
+      "iso_week": 45,
+      "category": "US_Federal_Holiday",
+      "holiday_name": "Veterans Day"
+    },
+    {
+      "date": "2021-11-25",
+      "weekday": "Thursday",
+      "year": 2021,
+      "iso_week": 47,
+      "category": "US_Federal_Holiday",
+      "holiday_name": "Thanksgiving Day"
+    },
+    {
+      "date": "2021-12-24",
+      "weekday": "Friday",
+      "year": 2021,
+      "iso_week": 51,
+      "category": "US_Federal_Holiday",
+      "holiday_name": "Christmas Day (observed)"
+    },
+    {
+      "date": "2021-12-31",
+      "weekday": "Friday",
+      "year": 2021,
+      "iso_week": 52,
+      "category": "US_Federal_Holiday",
+      "holiday_name": "New Year's Day (observed)"
+    },
+    {
+      "date": "2022-01-17",
+      "weekday": "Monday",
+      "year": 2022,
+      "iso_week": 3,
+      "category": "US_Federal_Holiday",
+      "holiday_name": "Martin Luther King Jr. Day"
+    },
+    {
+      "date": "2022-02-21",
+      "weekday": "Monday",
+      "year": 2022,
+      "iso_week": 8,
+      "category": "US_Federal_Holiday",
+      "holiday_name": "Washington's Birthday"
+    }
+  ],
+  "verdict": "CONFIRMED: 100% (79/79) of missing weekdays are US Federal (72) or NY State (7) holidays."
+}

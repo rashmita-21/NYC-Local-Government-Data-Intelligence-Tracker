@@ -1,0 +1,11 @@
+dataset,column,null_or_empty_count,null_or_empty_pct
+city_record,OtherInfo2,1122889,100.0
+city_record,OtherInfo3,1122889,100.0
+city_record,Printout2,1122889,100.0
+city_record,Printout3,1122889,100.0
+pluto,notes,858312,100.0
+pluto,spdist3,858312,100.0
+pluto,zonedist4,858301,99.9987
+pluto,mih_opt4,858278,99.996
+city_record,AdditionalDescription3,1122838,99.9955
+pluto,overlay2,858129,99.9787

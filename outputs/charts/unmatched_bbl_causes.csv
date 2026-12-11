@@ -1,0 +1,7 @@
+cause,row_count,pct_of_unmatched_rows
+unexplained_remainder_block_in_pluto,9989,59.4018
+condo_unit_or_billing_lot,4995,29.7039
+empty_or_invalid_bbl_in_zap,1153,6.8566
+unexplained_remainder_block_missing,664,3.9486
+pluto_removed_or_merged_lot,12,0.0714
+subterranean_or_air_lot,3,0.0178

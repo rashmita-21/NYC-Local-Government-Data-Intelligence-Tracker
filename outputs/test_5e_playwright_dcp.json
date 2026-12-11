@@ -1,0 +1,118 @@
+{
+  "playwright_headless_results": [
+    {
+      "id": "cpc_meetings",
+      "url": "https://www.nyc.gov/site/planning/about/commission-meetings.page",
+      "final_url": "https://www.nyc.gov/site/planning/about/commission-meetings.page",
+      "http_status": 403,
+      "rendered_title": "Access Denied",
+      "rendered_text_length": 237,
+      "rendered_total_links": 0,
+      "rendered_doc_links_count": 0,
+      "sample_doc_links": [],
+      "api_calls_observed": [],
+      "renders_for_human": false
+    },
+    {
+      "id": "cpc_calendar_v2",
+      "url": "https://www.nyc.gov/content/planning/pages/calendar",
+      "final_url": "https://www.nyc.gov/content/planning/pages/calendar",
+      "http_status": 403,
+      "rendered_title": "Access Denied",
+      "rendered_text_length": 224,
+      "rendered_total_links": 0,
+      "rendered_doc_links_count": 0,
+      "sample_doc_links": [],
+      "api_calls_observed": [],
+      "renders_for_human": false
+    },
+    {
+      "id": "cpc_2026_archive",
+      "url": "https://www.nyc.gov/content/planning/pages/commission/2026-calendar-archive",
+      "final_url": "https://www.nyc.gov/content/planning/pages/commission/2026-calendar-archive",
+      "http_status": 403,
+      "rendered_title": "Access Denied",
+      "rendered_text_length": 248,
+      "rendered_total_links": 0,
+      "rendered_doc_links_count": 0,
+      "sample_doc_links": [],
+      "api_calls_observed": [],
+      "renders_for_human": false
+    },
+    {
+      "id": "dcp_zap_download",
+      "url": "https://www.nyc.gov/site/planning/data-maps/open-data/dwn-zap.page",
+      "final_url": "https://www.nyc.gov/site/planning/data-maps/open-data/dwn-zap.page",
+      "http_status": 403,
+      "rendered_title": "Access Denied",
+      "rendered_text_length": 239,
+      "rendered_total_links": 0,
+      "rendered_doc_links_count": 0,
+      "sample_doc_links": [],
+      "api_calls_observed": [],
+      "renders_for_human": false
+    },
+    {
+      "id": "dcp_pluto_download",
+      "url": "https://www.nyc.gov/site/planning/data-maps/open-data/dwn-pluto-mappluto.page",
+      "final_url": "https://www.nyc.gov/site/planning/data-maps/open-data/dwn-pluto-mappluto.page",
+      "http_status": 403,
+      "rendered_title": "Access Denied",
+      "rendered_text_length": 250,
+      "rendered_total_links": 0,
+      "rendered_doc_links_count": 0,
+      "sample_doc_links": [],
+      "api_calls_observed": [],
+      "renders_for_human": false
+    }
+  ],
+  "official_dcp_api_results": [
+    {
+      "label": "content_api_calendar",
+      "url": "https://apps.nyc.gov/content-api/v1/content/planning/calendar",
+      "http_status": 200,
+      "bytes": 6151,
+      "name": "Calendar",
+      "description_len": 5679
+    },
+    {
+      "label": "content_api_commission",
+      "url": "https://apps.nyc.gov/content-api/v1/content/planning/commission",
+      "http_status": 200,
+      "bytes": 15698,
+      "name": "Commission",
+      "description_len": 14877
+    },
+    {
+      "label": "content_api_participate",
+      "url": "https://apps.nyc.gov/content-api/v1/content/planning/commission/participate-and-comment",
+      "http_status": 200,
+      "bytes": 36266,
+      "name": "Participate and Comment",
+      "description_len": 34817
+    },
+    {
+      "label": "content_api_resources",
+      "url": "https://apps.nyc.gov/content-api/v1/content/planning/resources",
+      "http_status": 200,
+      "bytes": 6621,
+      "name": "Resources",
+      "description_len": 6113
+    },
+    {
+      "label": "json_calendar",
+      "url": "https://www.nyc.gov/assets/planning/json/content/calendar/calendar.json",
+      "http_status": 200,
+      "bytes": 150336,
+      "item_count": 142
+    },
+    {
+      "label": "json_dispositions",
+      "url": "https://www.nyc.gov/assets/planning/json/content/commission/disposition-sheets.json",
+      "http_status": 200,
+      "bytes": 480740,
+      "item_count": 2114
+    }
+  ],
+  "verdict": "PARTLY EXPLAINED / BLOCKED IN HEADLESS CHROMIUM: (1) Static HTTP requests return HTTP 200 JS-only shells (0 doc links, content-loader.js); (2) Headless Playwright Chromium is REJECTED/BLOCKED with HTTP 403 'Access Denied' on all 5/5 DCP HTML pages (Akamai WAF); (3) Official DCP backend feeds referenced by content-loader.js and calendar.js return HTTP 200 with live content (calendar.json=142 items, disposition-sheets.json=2,114 items, participate-and-comment=36,261 chars). Manual verification step: open the 5 DCP URLs in an interactive desktop browser to inspect rendered HTML past WAF."
+}

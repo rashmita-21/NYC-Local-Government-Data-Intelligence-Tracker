@@ -1,0 +1,8 @@
+requests==2.34.2
+beautifulsoup4==4.15.0
+pandas==3.1.2
+pdfplumber==0.11.11
+openpyxl==3.1.5
+holidays==0.110
+playwright==1.66.0
+pytesseract==0.3.13

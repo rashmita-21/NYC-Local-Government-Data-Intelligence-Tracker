@@ -1,0 +1,23 @@
+# Virtual environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Large raw datasets, caches & zips
+City_Record_Online.csv
+zap_projects.csv
+*.zip
+nyc_pluto_26v3_csv/
+PLUTOChangeFile26v3/
+zapprojectbbls_20261109csv/
+zapprojects_datadictionary.xlsx
+cache/
+
+# Tracker SQLite DB & downloaded PDFs
+tracker.db
+downloaded_pdfs/
+
+# OS / IDE artifacts
+.DS_Store
+Thumbs.db

@@ -1,0 +1,16 @@
+id,agency,http_status,verified,is_js_only,doc_links_found,dated_docs_found,newest_doc_date,status_note
+cpc_meetings,NYC Department of City Planning,200,yes,1,0,0,,JS_ONLY_DYNAMIC_CONTENT
+cpc_calendar_v2,NYC Department of City Planning,200,yes,1,0,0,,JS_ONLY_DYNAMIC_CONTENT
+cpc_2026_archive,NYC Department of City Planning,200,yes,1,0,0,,JS_ONLY_DYNAMIC_CONTENT
+dcp_calendar_json,NYC Department of City Planning,200,yes,0,97,97,2026-12-16,OK_JSON_FEED
+bsa_index,NYC Board of Standards and Appeals,200,yes,0,1,1,2026-06-23,OK
+bsa_upcoming,NYC Board of Standards and Appeals,200,yes,0,4,3,2026-12-14,OK
+dcas_city_record,NYC DCAS,200,yes,0,0,0,,OK
+crol_portal,NYC DCAS,200,yes,0,1,0,,OK
+dcp_zap_download,NYC Department of City Planning,200,yes,1,0,0,,JS_ONLY_DYNAMIC_CONTENT
+dcp_pluto_download,NYC Department of City Planning,200,yes,1,0,0,,JS_ONLY_DYNAMIC_CONTENT
+lpc_hearings,NYC Landmarks Preservation Commission,200,yes,0,8,1,2026-12-15,OK
+bk_cb1,Brooklyn Community Board 1,200,yes,0,10,4,2026-09-22,OK
+qn_cb1,Queens Community Board 1,200,yes,0,0,0,,OK
+cpc_calendar_legacy,NYC Department of City Planning,404,no,0,0,0,,STALE_SOURCE_URL
+bsa_upcoming_legacy,NYC Board of Standards and Appeals,404,no,0,0,0,,STALE_SOURCE_URL

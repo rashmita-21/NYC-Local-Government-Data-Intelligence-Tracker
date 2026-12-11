@@ -1,0 +1,7 @@
+crosscheck_name,status,numerator,denominator,match_rate_pct
+ULURP_CPC_PDFs_vs_ZAP_Projects,COMPLETED,172,598,28.7625
+ZAP_BBL_vs_PLUTO_all_rows,COMPLETED,119190,136006,87.6358
+ZAP_BBL_vs_PLUTO_valid_10digit,COMPLETED,119190,134853,88.3851
+ZAP_BBL_vs_PLUTO_unique_bbls,COMPLETED,88893,101579,87.5112
+ZAP_BBL_vs_PLUTO_validated_true,COMPLETED,81826,84943,96.3305
+ZAP_BBL_vs_PLUTO_validated_false_or_empty,COMPLETED,37364,51063,73.1724

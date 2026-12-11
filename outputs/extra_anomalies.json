@@ -1,0 +1,21 @@
+{
+  "zap_bbl_anomalies": {
+    "total_rows": 136006,
+    "empty_bbl_rows": 1153,
+    "validated_true_with_empty_bbl": 290,
+    "validated_true_with_empty_validated_borough": 290,
+    "validated_false_with_nonempty_bbl": 1132,
+    "validated_empty_with_nonempty_bbl": 49068,
+    "validated_vs_unverified_borough_mismatch": 1,
+    "unmatched_total_rows": 16816,
+    "unmatched_empty_bbl_rows": 1153,
+    "unmatched_condo_billing_75xx_rows": 24,
+    "unmatched_other_rows": 15639
+  },
+  "pluto_anomalies": {
+    "appbbl_float_trailing_zeros": 101180,
+    "yearbuilt_gt_2026": 0,
+    "lotarea_eq_0": 361,
+    "assesstot_lt_assessland": 0
+  }
+}

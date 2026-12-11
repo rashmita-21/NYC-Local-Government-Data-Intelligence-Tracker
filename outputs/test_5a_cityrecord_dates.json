@@ -1,0 +1,213 @@
+{
+  "socrata_dg92_zbpx_date_fields": {
+    "start_date": {
+      "name": "StartDate",
+      "fieldName": "start_date",
+      "description": "The first date on which the notice appears in the paper publication\n"
+    },
+    "end_date": {
+      "name": "EndDate",
+      "fieldName": "end_date",
+      "description": "The last date on which the notice appears in the paper publication\n"
+    },
+    "due_date": {
+      "name": "DueDate",
+      "fieldName": "due_date",
+      "description": "For procurement notices: The date when the bid or other response is due\n"
+    },
+    "vendor_name": {
+      "name": "VendorName",
+      "fieldName": "vendor_name",
+      "description": "For procurement award notices: name of vendor\n"
+    },
+    "vendor_address": {
+      "name": "VendorAddress",
+      "fieldName": "vendor_address",
+      "description": "For procurement award notices: address of vendor\n"
+    },
+    "event_date": {
+      "name": "EventDate",
+      "fieldName": "event_date",
+      "description": "For public hearings and meetings notices: Date and time of event\n"
+    }
+  },
+  "total_rows": 1122889,
+  "enddate_jan01_total": 274604,
+  "enddate_jan01_pct": 24.4551,
+  "effective_date_vs_enddate": {
+    "checked_with_effective_date_text": 983223,
+    "exact_match": 983223,
+    "mismatch": 0,
+    "match_pct": 100.0
+  },
+  "start_minus_end_days_when_gt": {
+    "count": 983098,
+    "min_days": 1,
+    "p25_days": 17.0,
+    "median_days": 25.0,
+    "mean_days": 108.16,
+    "p75_days": 178.75,
+    "max_days": 9624
+  },
+  "by_section": [
+    {
+      "SectionName": "Changes in Personnel",
+      "total_rows": 983223,
+      "start_gt_end": 983096,
+      "start_eq_end": 127,
+      "start_lt_end": 0,
+      "start_gt_end_pct": 99.9871,
+      "enddate_jan01_count": 274604,
+      "enddate_jan01_pct": 27.929
+    },
+    {
+      "SectionName": "Procurement",
+      "total_rows": 106512,
+      "start_gt_end": 2,
+      "start_eq_end": 92113,
+      "start_lt_end": 14397,
+      "start_gt_end_pct": 0.0019,
+      "enddate_jan01_count": 0,
+      "enddate_jan01_pct": 0.0
+    },
+    {
+      "SectionName": "Contract Award Hearings",
+      "total_rows": 10510,
+      "start_gt_end": 0,
+      "start_eq_end": 10477,
+      "start_lt_end": 33,
+      "start_gt_end_pct": 0.0,
+      "enddate_jan01_count": 0,
+      "enddate_jan01_pct": 0.0
+    },
+    {
+      "SectionName": "Public Hearings and Meetings",
+      "total_rows": 9147,
+      "start_gt_end": 0,
+      "start_eq_end": 3790,
+      "start_lt_end": 5357,
+      "start_gt_end_pct": 0.0,
+      "enddate_jan01_count": 0,
+      "enddate_jan01_pct": 0.0
+    },
+    {
+      "SectionName": "Special Materials",
+      "total_rows": 8433,
+      "start_gt_end": 0,
+      "start_eq_end": 7453,
+      "start_lt_end": 980,
+      "start_gt_end_pct": 0.0,
+      "enddate_jan01_count": 0,
+      "enddate_jan01_pct": 0.0
+    },
+    {
+      "SectionName": "Agency Rules",
+      "total_rows": 3123,
+      "start_gt_end": 0,
+      "start_eq_end": 3114,
+      "start_lt_end": 9,
+      "start_gt_end_pct": 0.0,
+      "enddate_jan01_count": 0,
+      "enddate_jan01_pct": 0.0
+    },
+    {
+      "SectionName": "Public Comment on Contract Awards",
+      "total_rows": 1538,
+      "start_gt_end": 0,
+      "start_eq_end": 1538,
+      "start_lt_end": 0,
+      "start_gt_end_pct": 0.0,
+      "enddate_jan01_count": 0,
+      "enddate_jan01_pct": 0.0
+    },
+    {
+      "SectionName": "Property Disposition",
+      "total_rows": 244,
+      "start_gt_end": 0,
+      "start_eq_end": 172,
+      "start_lt_end": 72,
+      "start_gt_end_pct": 0.0,
+      "enddate_jan01_count": 0,
+      "enddate_jan01_pct": 0.0
+    },
+    {
+      "SectionName": "Court Notices",
+      "total_rows": 159,
+      "start_gt_end": 0,
+      "start_eq_end": 30,
+      "start_lt_end": 129,
+      "start_gt_end_pct": 0.0,
+      "enddate_jan01_count": 0,
+      "enddate_jan01_pct": 0.0
+    }
+  ],
+  "by_notice_type": {
+    "<EMPTY>": {
+      "total": 983223,
+      "gt": 983096,
+      "eq": 127,
+      "lt": 0
+    },
+    "Award": {
+      "total": 54193,
+      "gt": 0,
+      "eq": 54014,
+      "lt": 179
+    },
+    "Intent to Award": {
+      "total": 6642,
+      "gt": 0,
+      "eq": 3248,
+      "lt": 3394
+    },
+    "Meeting": {
+      "total": 2659,
+      "gt": 0,
+      "eq": 1217,
+      "lt": 1442
+    },
+    "Notice": {
+      "total": 14068,
+      "gt": 0,
+      "eq": 12569,
+      "lt": 1499
+    },
+    "Public Comment": {
+      "total": 917,
+      "gt": 0,
+      "eq": 917,
+      "lt": 0
+    },
+    "Public Hearings": {
+      "total": 15457,
+      "gt": 0,
+      "eq": 11846,
+      "lt": 3611
+    },
+    "Solicitation": {
+      "total": 45383,
+      "gt": 2,
+      "eq": 34762,
+      "lt": 10619
+    },
+    "Vendor List": {
+      "total": 294,
+      "gt": 0,
+      "eq": 89,
+      "lt": 205
+    },
+    "Sale": {
+      "total": 52,
+      "gt": 0,
+      "eq": 24,
+      "lt": 28
+    },
+    "Intent to Negotiate": {
+      "total": 1,
+      "gt": 0,
+      "eq": 1,
+      "lt": 0
+    }
+  },
+  "verdict": "CONFIRMED: EndDate stores Effective Date (not notice end date) in Changes in Personnel. 983223/983223 (100.0%) Changes in Personnel rows with 'Effective Date:' match EndDate verbatim, and 983096/983223 (99.9871%) have StartDate > EndDate vs 2/139666 (0.0014%) across all other 8 sections."
+}

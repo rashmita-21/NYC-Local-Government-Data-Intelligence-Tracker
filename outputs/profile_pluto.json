@@ -1,0 +1,1247 @@
+{
+  "dataset": "pluto",
+  "path": "nyc_pluto_26v3_csv/pluto_26v3.csv",
+  "exists": true,
+  "file_size_bytes": 435494596,
+  "row_count": 858312,
+  "column_count": 99,
+  "columns": [
+    {
+      "column": "borough",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 36000
+      },
+      "null_or_empty_count": 0,
+      "null_or_empty_pct": 0.0
+    },
+    {
+      "column": "block",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "int",
+      "sample_type_counts": {
+        "int": 36000
+      },
+      "null_or_empty_count": 0,
+      "null_or_empty_pct": 0.0
+    },
+    {
+      "column": "lot",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "int",
+      "sample_type_counts": {
+        "int": 36000
+      },
+      "null_or_empty_count": 0,
+      "null_or_empty_pct": 0.0
+    },
+    {
+      "column": "cd",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "int",
+      "sample_type_counts": {
+        "int": 36000
+      },
+      "null_or_empty_count": 1071,
+      "null_or_empty_pct": 0.1248
+    },
+    {
+      "column": "bct2020",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "int",
+      "sample_type_counts": {
+        "int": 36000
+      },
+      "null_or_empty_count": 1102,
+      "null_or_empty_pct": 0.1284
+    },
+    {
+      "column": "bctcb2020",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "int",
+      "sample_type_counts": {
+        "int": 36000
+      },
+      "null_or_empty_count": 1102,
+      "null_or_empty_pct": 0.1284
+    },
+    {
+      "column": "ct2010",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "int",
+      "sample_type_counts": {
+        "float": 8068,
+        "int": 27932
+      },
+      "null_or_empty_count": 1102,
+      "null_or_empty_pct": 0.1284
+    },
+    {
+      "column": "cb2010",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "int",
+      "sample_type_counts": {
+        "int": 36000
+      },
+      "null_or_empty_count": 1102,
+      "null_or_empty_pct": 0.1284
+    },
+    {
+      "column": "schooldist",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "int",
+      "sample_type_counts": {
+        "int": 36000
+      },
+      "null_or_empty_count": 1802,
+      "null_or_empty_pct": 0.2099
+    },
+    {
+      "column": "council",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "int",
+      "sample_type_counts": {
+        "int": 36000
+      },
+      "null_or_empty_count": 1072,
+      "null_or_empty_pct": 0.1249
+    },
+    {
+      "column": "zipcode",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "int",
+      "sample_type_counts": {
+        "int": 36000
+      },
+      "null_or_empty_count": 1814,
+      "null_or_empty_pct": 0.2113
+    },
+    {
+      "column": "firecomp",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 36000
+      },
+      "null_or_empty_count": 1821,
+      "null_or_empty_pct": 0.2122
+    },
+    {
+      "column": "policeprct",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "int",
+      "sample_type_counts": {
+        "int": 36000
+      },
+      "null_or_empty_count": 1807,
+      "null_or_empty_pct": 0.2105
+    },
+    {
+      "column": "healthcenterdistrict",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "int",
+      "sample_type_counts": {
+        "int": 36000
+      },
+      "null_or_empty_count": 1807,
+      "null_or_empty_pct": 0.2105
+    },
+    {
+      "column": "healtharea",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "int",
+      "sample_type_counts": {
+        "int": 36000
+      },
+      "null_or_empty_count": 1807,
+      "null_or_empty_pct": 0.2105
+    },
+    {
+      "column": "sanitboro",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "int",
+      "sample_type_counts": {
+        "int": 36000
+      },
+      "null_or_empty_count": 2005,
+      "null_or_empty_pct": 0.2336
+    },
+    {
+      "column": "sanitdistrict",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "int",
+      "sample_type_counts": {
+        "int": 36000
+      },
+      "null_or_empty_count": 2005,
+      "null_or_empty_pct": 0.2336
+    },
+    {
+      "column": "sanitsub",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 36000
+      },
+      "null_or_empty_count": 2123,
+      "null_or_empty_pct": 0.2473
+    },
+    {
+      "column": "address",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 36000
+      },
+      "null_or_empty_count": 420,
+      "null_or_empty_pct": 0.0489
+    },
+    {
+      "column": "zonedist1",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 36000
+      },
+      "null_or_empty_count": 1480,
+      "null_or_empty_pct": 0.1724
+    },
+    {
+      "column": "zonedist2",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 19327
+      },
+      "null_or_empty_count": 838705,
+      "null_or_empty_pct": 97.7156
+    },
+    {
+      "column": "zonedist3",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 212
+      },
+      "null_or_empty_count": 858100,
+      "null_or_empty_pct": 99.9753
+    },
+    {
+      "column": "zonedist4",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 11
+      },
+      "null_or_empty_count": 858301,
+      "null_or_empty_pct": 99.9987
+    },
+    {
+      "column": "overlay1",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 35088
+      },
+      "null_or_empty_count": 784232,
+      "null_or_empty_pct": 91.3691
+    },
+    {
+      "column": "overlay2",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 183
+      },
+      "null_or_empty_count": 858129,
+      "null_or_empty_pct": 99.9787
+    },
+    {
+      "column": "spdist1",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 28704
+      },
+      "null_or_empty_count": 750029,
+      "null_or_empty_pct": 87.3842
+    },
+    {
+      "column": "spdist2",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 322
+      },
+      "null_or_empty_count": 857990,
+      "null_or_empty_pct": 99.9625
+    },
+    {
+      "column": "spdist3",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "empty",
+      "sample_type_counts": {},
+      "null_or_empty_count": 858312,
+      "null_or_empty_pct": 100.0
+    },
+    {
+      "column": "ltdheight",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 2747
+      },
+      "null_or_empty_count": 855264,
+      "null_or_empty_pct": 99.6449
+    },
+    {
+      "column": "splitzone",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 36000
+      },
+      "null_or_empty_count": 1480,
+      "null_or_empty_pct": 0.1724
+    },
+    {
+      "column": "bldgclass",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 36000
+      },
+      "null_or_empty_count": 308,
+      "null_or_empty_pct": 0.0359
+    },
+    {
+      "column": "landuse",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "int",
+      "sample_type_counts": {
+        "int": 36000
+      },
+      "null_or_empty_count": 2677,
+      "null_or_empty_pct": 0.3119
+    },
+    {
+      "column": "easements",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "int",
+      "sample_type_counts": {
+        "int": 36000
+      },
+      "null_or_empty_count": 310,
+      "null_or_empty_pct": 0.0361
+    },
+    {
+      "column": "ownertype",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 21896
+      },
+      "null_or_empty_count": 822471,
+      "null_or_empty_pct": 95.8242
+    },
+    {
+      "column": "ownername",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "mixed/str",
+      "sample_type_counts": {
+        "str": 35999,
+        "int": 1
+      },
+      "null_or_empty_count": 711,
+      "null_or_empty_pct": 0.0828
+    },
+    {
+      "column": "lotarea",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "int",
+      "sample_type_counts": {
+        "int": 36000
+      },
+      "null_or_empty_count": 679,
+      "null_or_empty_pct": 0.0791
+    },
+    {
+      "column": "bldgarea",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "int",
+      "sample_type_counts": {
+        "int": 36000
+      },
+      "null_or_empty_count": 331,
+      "null_or_empty_pct": 0.0386
+    },
+    {
+      "column": "comarea",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "int",
+      "sample_type_counts": {
+        "int": 36000
+      },
+      "null_or_empty_count": 46272,
+      "null_or_empty_pct": 5.391
+    },
+    {
+      "column": "resarea",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "int",
+      "sample_type_counts": {
+        "int": 36000
+      },
+      "null_or_empty_count": 46272,
+      "null_or_empty_pct": 5.391
+    },
+    {
+      "column": "officearea",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "int",
+      "sample_type_counts": {
+        "int": 36000
+      },
+      "null_or_empty_count": 46272,
+      "null_or_empty_pct": 5.391
+    },
+    {
+      "column": "retailarea",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "int",
+      "sample_type_counts": {
+        "int": 36000
+      },
+      "null_or_empty_count": 46272,
+      "null_or_empty_pct": 5.391
+    },
+    {
+      "column": "garagearea",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "int",
+      "sample_type_counts": {
+        "int": 36000
+      },
+      "null_or_empty_count": 46272,
+      "null_or_empty_pct": 5.391
+    },
+    {
+      "column": "strgearea",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "int",
+      "sample_type_counts": {
+        "int": 36000
+      },
+      "null_or_empty_count": 46272,
+      "null_or_empty_pct": 5.391
+    },
+    {
+      "column": "factryarea",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "int",
+      "sample_type_counts": {
+        "int": 36000
+      },
+      "null_or_empty_count": 46272,
+      "null_or_empty_pct": 5.391
+    },
+    {
+      "column": "otherarea",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "int",
+      "sample_type_counts": {
+        "int": 36000
+      },
+      "null_or_empty_count": 46272,
+      "null_or_empty_pct": 5.391
+    },
+    {
+      "column": "areasource",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "int",
+      "sample_type_counts": {
+        "int": 36000
+      },
+      "null_or_empty_count": 310,
+      "null_or_empty_pct": 0.0361
+    },
+    {
+      "column": "numbldgs",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "int",
+      "sample_type_counts": {
+        "int": 36000
+      },
+      "null_or_empty_count": 677,
+      "null_or_empty_pct": 0.0789
+    },
+    {
+      "column": "numfloors",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "float",
+      "sample_type_counts": {
+        "float": 36000
+      },
+      "null_or_empty_count": 42209,
+      "null_or_empty_pct": 4.9177
+    },
+    {
+      "column": "unitsres",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "int",
+      "sample_type_counts": {
+        "int": 36000
+      },
+      "null_or_empty_count": 408,
+      "null_or_empty_pct": 0.0475
+    },
+    {
+      "column": "unitstotal",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "int",
+      "sample_type_counts": {
+        "int": 36000
+      },
+      "null_or_empty_count": 407,
+      "null_or_empty_pct": 0.0474
+    },
+    {
+      "column": "lotfront",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "float",
+      "sample_type_counts": {
+        "float": 36000
+      },
+      "null_or_empty_count": 679,
+      "null_or_empty_pct": 0.0791
+    },
+    {
+      "column": "lotdepth",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "float",
+      "sample_type_counts": {
+        "float": 36000
+      },
+      "null_or_empty_count": 679,
+      "null_or_empty_pct": 0.0791
+    },
+    {
+      "column": "bldgfront",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "float",
+      "sample_type_counts": {
+        "float": 36000
+      },
+      "null_or_empty_count": 679,
+      "null_or_empty_pct": 0.0791
+    },
+    {
+      "column": "bldgdepth",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "float",
+      "sample_type_counts": {
+        "float": 36000
+      },
+      "null_or_empty_count": 679,
+      "null_or_empty_pct": 0.0791
+    },
+    {
+      "column": "ext",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 36000
+      },
+      "null_or_empty_count": 64241,
+      "null_or_empty_pct": 7.4846
+    },
+    {
+      "column": "proxcode",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "int",
+      "sample_type_counts": {
+        "int": 36000
+      },
+      "null_or_empty_count": 310,
+      "null_or_empty_pct": 0.0361
+    },
+    {
+      "column": "irrlotcode",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 36000
+      },
+      "null_or_empty_count": 310,
+      "null_or_empty_pct": 0.0361
+    },
+    {
+      "column": "lottype",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "int",
+      "sample_type_counts": {
+        "int": 36000
+      },
+      "null_or_empty_count": 310,
+      "null_or_empty_pct": 0.0361
+    },
+    {
+      "column": "bsmtcode",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "int",
+      "sample_type_counts": {
+        "int": 36000
+      },
+      "null_or_empty_count": 310,
+      "null_or_empty_pct": 0.0361
+    },
+    {
+      "column": "assessland",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "float",
+      "sample_type_counts": {
+        "float": 36000
+      },
+      "null_or_empty_count": 310,
+      "null_or_empty_pct": 0.0361
+    },
+    {
+      "column": "assesstot",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "float",
+      "sample_type_counts": {
+        "float": 36000
+      },
+      "null_or_empty_count": 310,
+      "null_or_empty_pct": 0.0361
+    },
+    {
+      "column": "exempttot",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "float",
+      "sample_type_counts": {
+        "float": 36000
+      },
+      "null_or_empty_count": 310,
+      "null_or_empty_pct": 0.0361
+    },
+    {
+      "column": "yearbuilt",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "int",
+      "sample_type_counts": {
+        "int": 36000
+      },
+      "null_or_empty_count": 310,
+      "null_or_empty_pct": 0.0361
+    },
+    {
+      "column": "yearalter1",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "int",
+      "sample_type_counts": {
+        "int": 36000
+      },
+      "null_or_empty_count": 310,
+      "null_or_empty_pct": 0.0361
+    },
+    {
+      "column": "yearalter2",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "int",
+      "sample_type_counts": {
+        "int": 36000
+      },
+      "null_or_empty_count": 310,
+      "null_or_empty_pct": 0.0361
+    },
+    {
+      "column": "histdist",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 8166
+      },
+      "null_or_empty_count": 826614,
+      "null_or_empty_pct": 96.3069
+    },
+    {
+      "column": "landmark",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 1491
+      },
+      "null_or_empty_count": 856821,
+      "null_or_empty_pct": 99.8263
+    },
+    {
+      "column": "builtfar",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "float",
+      "sample_type_counts": {
+        "float": 36000
+      },
+      "null_or_empty_count": 1053,
+      "null_or_empty_pct": 0.1227
+    },
+    {
+      "column": "residfar",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "float",
+      "sample_type_counts": {
+        "float": 36000
+      },
+      "null_or_empty_count": 0,
+      "null_or_empty_pct": 0.0
+    },
+    {
+      "column": "commfar",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "float",
+      "sample_type_counts": {
+        "float": 36000
+      },
+      "null_or_empty_count": 0,
+      "null_or_empty_pct": 0.0
+    },
+    {
+      "column": "facilfar",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "float",
+      "sample_type_counts": {
+        "float": 36000
+      },
+      "null_or_empty_count": 0,
+      "null_or_empty_pct": 0.0
+    },
+    {
+      "column": "borocode",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "int",
+      "sample_type_counts": {
+        "int": 36000
+      },
+      "null_or_empty_count": 0,
+      "null_or_empty_pct": 0.0
+    },
+    {
+      "column": "bbl",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "float",
+      "sample_type_counts": {
+        "float": 36000
+      },
+      "null_or_empty_count": 0,
+      "null_or_empty_pct": 0.0
+    },
+    {
+      "column": "condono",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "int",
+      "sample_type_counts": {
+        "int": 4417
+      },
+      "null_or_empty_count": 847205,
+      "null_or_empty_pct": 98.7059
+    },
+    {
+      "column": "tract2010",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "int",
+      "sample_type_counts": {
+        "int": 36000
+      },
+      "null_or_empty_count": 1102,
+      "null_or_empty_pct": 0.1284
+    },
+    {
+      "column": "xcoord",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "int",
+      "sample_type_counts": {
+        "int": 36000
+      },
+      "null_or_empty_count": 1185,
+      "null_or_empty_pct": 0.1381
+    },
+    {
+      "column": "ycoord",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "int",
+      "sample_type_counts": {
+        "int": 36000
+      },
+      "null_or_empty_count": 1185,
+      "null_or_empty_pct": 0.1381
+    },
+    {
+      "column": "zonemap",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 36000
+      },
+      "null_or_empty_count": 1421,
+      "null_or_empty_pct": 0.1656
+    },
+    {
+      "column": "zmcode",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 15630
+      },
+      "null_or_empty_count": 842682,
+      "null_or_empty_pct": 98.179
+    },
+    {
+      "column": "sanborn",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "mixed/str",
+      "sample_type_counts": {
+        "str": 35878,
+        "int": 122
+      },
+      "null_or_empty_count": 1576,
+      "null_or_empty_pct": 0.1836
+    },
+    {
+      "column": "taxmap",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "int",
+      "sample_type_counts": {
+        "int": 36000
+      },
+      "null_or_empty_count": 1576,
+      "null_or_empty_pct": 0.1836
+    },
+    {
+      "column": "edesignum",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 10942
+      },
+      "null_or_empty_count": 847370,
+      "null_or_empty_pct": 98.7252
+    },
+    {
+      "column": "appbbl",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "float",
+      "sample_type_counts": {
+        "float": 34084
+      },
+      "null_or_empty_count": 757132,
+      "null_or_empty_pct": 88.2117
+    },
+    {
+      "column": "appdate",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 34084
+      },
+      "null_or_empty_count": 759839,
+      "null_or_empty_pct": 88.5271
+    },
+    {
+      "column": "plutomapid",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "int",
+      "sample_type_counts": {
+        "int": 36000
+      },
+      "null_or_empty_count": 0,
+      "null_or_empty_pct": 0.0
+    },
+    {
+      "column": "firm07_flag",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "int",
+      "sample_type_counts": {
+        "int": 25533
+      },
+      "null_or_empty_count": 823577,
+      "null_or_empty_pct": 95.9531
+    },
+    {
+      "column": "pfirm15_flag",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "int",
+      "sample_type_counts": {
+        "int": 31420
+      },
+      "null_or_empty_count": 792478,
+      "null_or_empty_pct": 92.3298
+    },
+    {
+      "column": "version",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 36000
+      },
+      "null_or_empty_count": 0,
+      "null_or_empty_pct": 0.0
+    },
+    {
+      "column": "dcpedited",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 4730
+      },
+      "null_or_empty_count": 816645,
+      "null_or_empty_pct": 95.1455
+    },
+    {
+      "column": "latitude",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "float",
+      "sample_type_counts": {
+        "float": 36000
+      },
+      "null_or_empty_count": 1185,
+      "null_or_empty_pct": 0.1381
+    },
+    {
+      "column": "longitude",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "float",
+      "sample_type_counts": {
+        "float": 36000
+      },
+      "null_or_empty_count": 1185,
+      "null_or_empty_pct": 0.1381
+    },
+    {
+      "column": "notes",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "empty",
+      "sample_type_counts": {},
+      "null_or_empty_count": 858312,
+      "null_or_empty_pct": 100.0
+    },
+    {
+      "column": "mih_opt1",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "int",
+      "sample_type_counts": {
+        "int": 9339
+      },
+      "null_or_empty_count": 848973,
+      "null_or_empty_pct": 98.9119
+    },
+    {
+      "column": "mih_opt2",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "int",
+      "sample_type_counts": {
+        "int": 2441
+      },
+      "null_or_empty_count": 855871,
+      "null_or_empty_pct": 99.7156
+    },
+    {
+      "column": "mih_opt3",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "int",
+      "sample_type_counts": {
+        "int": 7329
+      },
+      "null_or_empty_count": 850983,
+      "null_or_empty_pct": 99.1461
+    },
+    {
+      "column": "mih_opt4",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "int",
+      "sample_type_counts": {
+        "int": 34
+      },
+      "null_or_empty_count": 858278,
+      "null_or_empty_pct": 99.996
+    },
+    {
+      "column": "trnstzone",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 36000
+      },
+      "null_or_empty_count": 1637,
+      "null_or_empty_pct": 0.1907
+    },
+    {
+      "column": "affresfar",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "float",
+      "sample_type_counts": {
+        "float": 36000
+      },
+      "null_or_empty_count": 0,
+      "null_or_empty_pct": 0.0
+    },
+    {
+      "column": "mnffar",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "float",
+      "sample_type_counts": {
+        "float": 36000
+      },
+      "null_or_empty_count": 0,
+      "null_or_empty_pct": 0.0
+    }
+  ],
+  "exact_duplicate_rows": 0,
+  "key_columns": [
+    "bbl"
+  ],
+  "key_duplicate_rows_non_empty": 0,
+  "unique_non_empty_keys": 858312,
+  "date_ranges": {
+    "appdate": {
+      "min": "1984-12-05T00:00:00",
+      "max": "2026-10-23T00:00:00",
+      "valid_count": 98473,
+      "invalid_count": 0
+    }
+  },
+  "categorical_value_counts": {
+    "borough": {
+      "unique_count": 5,
+      "top_20": [
+        {
+          "value": "QN",
+          "count": 324444
+        },
+        {
+          "value": "BK",
+          "count": 276050
+        },
+        {
+          "value": "SI",
+          "count": 125884
+        },
+        {
+          "value": "BX",
+          "count": 89384
+        },
+        {
+          "value": "MN",
+          "count": 42550
+        }
+      ]
+    },
+    "borocode": {
+      "unique_count": 5,
+      "top_20": [
+        {
+          "value": "4",
+          "count": 324444
+        },
+        {
+          "value": "3",
+          "count": 276050
+        },
+        {
+          "value": "5",
+          "count": 125884
+        },
+        {
+          "value": "2",
+          "count": 89384
+        },
+        {
+          "value": "1",
+          "count": 42550
+        }
+      ]
+    },
+    "landuse": {
+      "unique_count": 12,
+      "top_20": [
+        {
+          "value": "01",
+          "count": 566989
+        },
+        {
+          "value": "02",
+          "count": 131444
+        },
+        {
+          "value": "04",
+          "count": 56335
+        },
+        {
+          "value": "11",
+          "count": 24745
+        },
+        {
+          "value": "05",
+          "count": 21180
+        },
+        {
+          "value": "03",
+          "count": 13316
+        },
+        {
+          "value": "08",
+          "count": 12057
+        },
+        {
+          "value": "06",
+          "count": 9307
+        },
+        {
+          "value": "10",
+          "count": 9143
+        },
+        {
+          "value": "07",
+          "count": 6340
+        },
+        {
+          "value": "09",
+          "count": 4779
+        },
+        {
+          "value": "<EMPTY>",
+          "count": 2677
+        }
+      ]
+    },
+    "bldgclass": {
+      "unique_count": 222,
+      "top_20": [
+        {
+          "value": "A1",
+          "count": 122796
+        },
+        {
+          "value": "A5",
+          "count": 104647
+        },
+        {
+          "value": "B1",
+          "count": 85903
+        },
+        {
+          "value": "B2",
+          "count": 80112
+        },
+        {
+          "value": "C0",
+          "count": 71511
+        },
+        {
+          "value": "B3",
+          "count": 62014
+        },
+        {
+          "value": "A2",
+          "count": 43370
+        },
+        {
+          "value": "B9",
+          "count": 25917
+        },
+        {
+          "value": "A9",
+          "count": 18730
+        },
+        {
+          "value": "V0",
+          "count": 17797
+        },
+        {
+          "value": "C1",
+          "count": 16725
+        },
+        {
+          "value": "C3",
+          "count": 15914
+        },
+        {
+          "value": "S2",
+          "count": 14650
+        },
+        {
+          "value": "C2",
+          "count": 13568
+        },
+        {
+          "value": "A3",
+          "count": 8591
+        },
+        {
+          "value": "A0",
+          "count": 8406
+        },
+        {
+          "value": "C7",
+          "count": 7722
+        },
+        {
+          "value": "K1",
+          "count": 7583
+        },
+        {
+          "value": "K4",
+          "count": 6304
+        },
+        {
+          "value": "V1",
+          "count": 6015
+        }
+      ]
+    },
+    "version": {
+      "unique_count": 1,
+      "top_20": [
+        {
+          "value": "26v3",
+          "count": 858312
+        }
+      ]
+    },
+    "ownertype": {
+      "unique_count": 7,
+      "top_20": [
+        {
+          "value": "<EMPTY>",
+          "count": 822471
+        },
+        {
+          "value": "X",
+          "count": 20769
+        },
+        {
+          "value": "C",
+          "count": 12997
+        },
+        {
+          "value": "O",
+          "count": 1414
+        },
+        {
+          "value": "P",
+          "count": 583
+        },
+        {
+          "value": "M",
+          "count": 77
+        },
+        {
+          "value": "S",
+          "count": 1
+        }
+      ]
+    }
+  },
+  "sample_file": "outputs/sample_pluto.csv",
+  "elapsed_seconds": 88.78
+}

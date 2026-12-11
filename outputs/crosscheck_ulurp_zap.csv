@@ -1,0 +1,599 @@
+ulurp_normalized,raw_example,pdf_count,pdfs_sample,match_status,mismatch_category,zap_project_ids,notes
+C180070MMK,C 180070 MMK,1,2025-01-08cal.pdf,UNMATCHED,format_difference_prefix_mismatch,P2015K0533,Core+suffix matches ZAP entry 180070MMK (project P2015K0533)
+C200099MMX,C 200099 MMX,2,2025-09-03cal.pdf;2025-10-08cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2018X0397,Core+suffix matches ZAP entry 200099MMX (project 2018X0397)
+C200310ZMK,C 200310 ZMK,2,2024-02-21cal.pdf;2024-03-20cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2019K0060,Core+suffix matches ZAP entry 200310ZMK (project 2019K0060)
+C210340ZMK,C 210340 ZMK,2,2024-08-07cal.pdf;2024-09-11cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2020K0143,Core+suffix matches ZAP entry 210340ZMK (project 2020K0143)
+C210395ZMK,C 210395 ZMK,1,2026-12-02cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+C220026ZMK,C 220026 ZMK,1,2026-12-02cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2019K0147,Core+suffix matches ZAP entry 220026ZMK (project 2019K0147)
+C220080ZMK,C 220080 ZMK,1,2024-06-12cal.pdf,UNMATCHED,format_difference_prefix_mismatch,P2017K0249,Core+suffix matches ZAP entry 220080ZMK (project P2017K0249)
+C220185ZMQ,C 220185 ZMQ,2,2024-04-17cal.pdf;2024-05-15cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2020Q0460,Core+suffix matches ZAP entry 220185ZMQ (project 2020Q0460)
+C220305MMQ,C 220305 MMQ,1,2024-11-20cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+C220415ZMQ,C 220415 ZMQ,1,2026-03-04cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2020Q0129,Core+suffix matches ZAP entry 220415ZMQ (project 2020Q0129)
+C220449ZMK,C 220449 ZMK,2,2026-07-29cal.pdf;2026-08-26cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2020K0276,Core+suffix matches ZAP entry 220449ZMK (project 2020K0276)
+C220469MMK,C 220469 MMK,1,2026-12-02cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2021K0261,Core+suffix matches ZAP entry 220469MMK (project 2021K0261)
+C230022ZMQ,C 230022 ZMQ,1,2024-06-12cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2021Q0290,Core+suffix matches ZAP entry 230022ZMQ (project 2021Q0290)
+C230051ZMK,C 230051 ZMK,2,2024-02-21cal.pdf;2024-03-20cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2022K0246,Core+suffix matches ZAP entry 230051ZMK (project 2022K0246)
+C230064ZMK,C 230064 ZMK,1,2025-04-09cal.pdf,MATCHED,,2019K0270,Exact match after removing whitespace
+C230126ZMQ,C 230126 ZMQ,1,2024-01-24cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2022Q0107,Core+suffix matches ZAP entry 230126ZMQ (project 2022Q0107)
+C230128ZMK,C 230128 ZMK,2,2025-01-22cal.pdf;2025-03-05cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2018K0354,Core+suffix matches ZAP entry 230128ZMK (project 2018K0354)
+C230146ZMK,C 230146 ZMK,2,2024-02-21cal.pdf;2024-03-20cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2021K0145,Core+suffix matches ZAP entry 230146ZMK (project 2021K0145)
+C230148ZSK,C 230148 ZSK,2,2024-02-21cal.pdf;2024-03-20cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2021K0145,Core+suffix matches ZAP entry 230148ZSK (project 2021K0145)
+C230152ZSK,C 230152 ZSK,2,2024-02-21cal.pdf;2024-03-20cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2021K0145,Core+suffix matches ZAP entry 230152ZSK (project 2021K0145)
+C230172MMR,C 230172 MMR,2,2024-06-12cal.pdf;2024-07-10cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2022R0249,Core+suffix matches ZAP entry 230172MMR (project 2022R0249)
+C230182ZMK,C 230182 ZMK,1,2024-08-07cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+C230184ZSK,C 230184 ZSK,1,2024-08-07cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+C230185ZSK,C 230185 ZSK,1,2024-08-07cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+C230188ZSK,C 230188 ZSK,1,2024-08-07cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+C230189ZSK,C 230189ZSK,1,2024-08-07cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+C230190ZSK,C 230190 ZSK,1,2024-08-07cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+C230191ZSK,C 230191 ZSK,1,2024-08-07cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+C230195ZSK,C 230195 ZSK,1,2024-08-07cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+C230196ZSK,C 230196 ZSK,1,2024-08-07cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+C230206ZMM,C 230206 ZMM,1,2024-07-10cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2022M0159,Core+suffix matches ZAP entry 230206ZMM (project 2022M0159)
+C230208ZSM,C 230208 ZSM,1,2024-07-10cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2022M0159,Core+suffix matches ZAP entry 230208ZSM (project 2022M0159)
+C230209ZSM,C 230209 ZSM,1,2024-07-10cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2022M0159,Core+suffix matches ZAP entry 230209ZSM (project 2022M0159)
+C230225RSR,C 230225 RSR,2,2024-04-17cal.pdf;2024-06-12cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2022R0232,Core+suffix matches ZAP entry 230225RSR (project 2022R0232)
+C230228MLR,C 230228 MLR,2,2024-04-17cal.pdf;2024-06-12cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2022R0232,Core+suffix matches ZAP entry 230228MLR (project 2022R0232)
+C230231MMR,C 230231 MMR,2,2024-04-17cal.pdf;2024-06-12cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023R0135,Core+suffix matches ZAP entry 230231MMR (project 2023R0135)
+C230241ZMM,C 230241 ZMM,1,2024-01-03cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2021M0354,Core+suffix matches ZAP entry 230241ZMM (project 2021M0354)
+C230248ZMK,C 230248 ZMK,2,2024-10-16cal.pdf;2024-11-20cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2022K0167,Core+suffix matches ZAP entry 230248ZMK (project 2022K0167)
+C230250ZMQ,C 230250 ZMQ,1,2024-07-10cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2022Q0133,Core+suffix matches ZAP entry 230250ZMQ (project 2022Q0133)
+C230255ZMK,C 230255 ZMK,1,2024-01-03cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2021K0449,Core+suffix matches ZAP entry 230255ZMK (project 2021K0449)
+C230258ZMK,C 230258 ZMK,2,2024-06-12cal.pdf;2024-07-10cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2022K0109,Core+suffix matches ZAP entry 230258ZMK (project 2022K0109)
+C230276ZMQ,C 230276 ZMQ,2,2024-04-17cal.pdf;2024-05-15cal.pdf,MATCHED,,2022Q0287,Exact match after removing whitespace
+C230293ZMK,C 230293 ZMK,1,2024-05-15cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2019K0330,Core+suffix matches ZAP entry 230293ZMK (project 2019K0330)
+C230294ZSK,C 230294 ZSK,1,2024-05-15cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2019K0330,Core+suffix matches ZAP entry 230294ZSK (project 2019K0330)
+C230296ZSK,C 230296 ZSK,1,2024-05-15cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2019K0330,Core+suffix matches ZAP entry 230296ZSK (project 2019K0330)
+C230306ZMQ,C 230306 ZMQ,1,2024-01-03cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2020Q0349,Core+suffix matches ZAP entry 230306ZMQ (project 2020Q0349)
+C230307ZMQ,C 230307 ZMQ,1,2024-01-24cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2022Q0265,Core+suffix matches ZAP entry 230307ZMQ (project 2022Q0265)
+C230316ZMK,C 230316 ZMK,2,2025-09-03cal.pdf;2025-10-08cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2020K0454,Core+suffix matches ZAP entry 230316ZMK (project 2020K0454)
+C230323ZMK,C 230323 ZMK,2,2024-02-21cal.pdf;2024-03-20cal.pdf,MATCHED,,2022K0343,Exact match after removing whitespace
+C230337ZMK,C 230337 ZMK,3,2024-01-03cal.pdf;2024-01-24cal.pdf;2024-02-21cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2020K0477,Core+suffix matches ZAP entry 230337ZMK (project 2020K0477)
+C230339ZSK,C 230339 ZSK,3,2024-01-03cal.pdf;2024-01-24cal.pdf;2024-02-21cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2020K0477,Core+suffix matches ZAP entry 230339ZSK (project 2020K0477)
+C230340ZSK,C 230340 ZSK,3,2024-01-03cal.pdf;2024-01-24cal.pdf;2024-02-21cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2020K0477,Core+suffix matches ZAP entry 230340ZSK (project 2020K0477)
+C230351ZMK,C 230351 ZMK,2,2024-04-17cal.pdf;2024-05-15cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2021K0194,Core+suffix matches ZAP entry 230351ZMK (project 2021K0194)
+C230354ZMK,C 230354 ZMK,1,2024-06-12cal.pdf,MATCHED,,2022K0417,Exact match after removing whitespace
+C230356ZMK,C 230356 ZMK,1,2024-08-07cal.pdf,MATCHED,,2022K0423,Exact match after removing whitespace
+C230358ZSK,C 230358 ZSK,1,2024-08-07cal.pdf,MATCHED,,2022K0423,Exact match after removing whitespace
+C230367PCQ,C 230367 PCQ,1,2024-02-21cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2020Q0275,Core+suffix matches ZAP entry 230367PCQ (project 2020Q0275)
+C230375MMK,C 230375 MMK,2,2025-06-18cal.pdf;2025-07-30cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2022K0380,Core+suffix matches ZAP entry 230375MMK (project 2022K0380)
+C230381ZMK,C 230381 ZMK,1,2024-01-24cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023K0165,Core+suffix matches ZAP entry 230381ZMK (project 2023K0165)
+C240015ZMX,C 240015 ZMX,1,2024-05-15cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2022X0431,Core+suffix matches ZAP entry 240015ZMX (project 2022X0431)
+C240029HAK,C 240029 HAK,1,2024-01-24cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2021K0255,Core+suffix matches ZAP entry 240029HAK (project 2021K0255)
+C240030ZMK,C 240030 ZMK,1,2024-01-24cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2021K0255,Core+suffix matches ZAP entry 240030ZMK (project 2021K0255)
+C240035MMK,C 240035 MMK,1,2024-03-20cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2021K0360,Core+suffix matches ZAP entry 240035MMK (project 2021K0360)
+C240036PQK,C 240036 PQK,1,2024-03-20cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2021K0360,Core+suffix matches ZAP entry 240036PQK (project 2021K0360)
+C240046HAM,C 240046 HAM,1,2024-01-03cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2022M0258,Core+suffix matches ZAP entry 240046HAM (project 2022M0258)
+C240047PQM,C 240047 PQM,1,2024-01-03cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2022M0258,Core+suffix matches ZAP entry 240047PQM (project 2022M0258)
+C240058MMQ,C 240058 MMQ,2,2024-01-03cal.pdf;2024-01-24cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024Q0135,Core+suffix matches ZAP entry 240058MMQ (project 2024Q0135)
+C240061PPQ,C 240061 PPQ,2,2024-02-21cal.pdf;2024-03-20cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023Q0447,Core+suffix matches ZAP entry 240061PPQ (project 2023Q0447)
+C240068PCQ,C 240068 PCQ,1,2024-01-03cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023Q0365,Core+suffix matches ZAP entry 240068PCQ (project 2023Q0365)
+C240072ZMK,C 240072 ZMK,1,2024-05-15cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023K0176,Core+suffix matches ZAP entry 240072ZMK (project 2023K0176)
+C240075ZMQ,C 240075 ZMQ,2,2024-02-21cal.pdf;2024-03-20cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2022Q0456,Core+suffix matches ZAP entry 240075ZMQ (project 2022Q0456)
+C240079ZMQ,C 240079 ZMQ,1,2025-11-05cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2021Q0193,Core+suffix matches ZAP entry 240079ZMQ (project 2021Q0193)
+C240082MMK,C 240082 MMK,1,2024-07-10cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023K0218,Core+suffix matches ZAP entry 240082MMK (project 2023K0218)
+C240088MCM,C 240088 MCM,1,2024-03-20cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2019M0069,Core+suffix matches ZAP entry 240088MCM (project 2019M0069)
+C240090PCK,C 240090 PCK,2,2024-03-20cal.pdf;2024-04-17cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2022K0311,Core+suffix matches ZAP entry 240090PCK (project 2022K0311)
+C240092ZSQ,C 240092 ZSQ,2,2024-01-03cal.pdf;2024-01-24cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023Q0251,Core+suffix matches ZAP entry 240092ZSQ (project 2023Q0251)
+C240094ZSQ,C 240094 ZSQ,2,2024-01-03cal.pdf;2024-01-24cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023Q0251,Core+suffix matches ZAP entry 240094ZSQ (project 2023Q0251)
+C240095ZSQ,C 240095 ZSQ,2,2024-01-03cal.pdf;2024-01-24cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023Q0251,Core+suffix matches ZAP entry 240095ZSQ (project 2023Q0251)
+C240097MMQ,C 240097 MMQ,2,2025-10-08cal.pdf;2025-11-05cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023Q0139,Core+suffix matches ZAP entry 240097MMQ (project 2023Q0139)
+C240099HAX,C 240099 HAX,1,2024-02-21cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023X0300,Core+suffix matches ZAP entry 240099HAX (project 2023X0300)
+C240104ZMX,C 240104 ZMX,1,2024-10-16cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2022X0152,Core+suffix matches ZAP entry 240104ZMX (project 2022X0152)
+C240122PPM,C 240122 PPM,2,2024-02-21cal.pdf;2024-03-20cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+C240131ZMK,C 240131 ZMK,1,2024-05-15cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023K0172,Core+suffix matches ZAP entry 240131ZMK (project 2023K0172)
+C240145ZMQ,C 240145 ZMQ,1,2025-11-05cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2022Q0154,Core+suffix matches ZAP entry 240145ZMQ (project 2022Q0154)
+C240151MMQ,C 240151 MMQ,2,2025-06-18cal.pdf;2025-07-30cal.pdf,MATCHED,,2021Q0301,Exact match after removing whitespace
+C240157MMX,C 240157 MMX,1,2024-05-15cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024X0204,Core+suffix matches ZAP entry 240157MMX (project 2024X0204)
+C240158MMX,C 240158 MMX,1,2024-05-15cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024X0206,Core+suffix matches ZAP entry 240158MMX (project 2024X0206)
+C240159MMX,C 240159 MMX,1,2024-05-15cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024X0207,Core+suffix matches ZAP entry 240159MMX (project 2024X0207)
+C240160MMX,C 240160 MMX,1,2024-05-15cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024X0208,Core+suffix matches ZAP entry 240160MMX (project 2024X0208)
+C240161ZMX,C 240161 ZMX,1,2026-06-03cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2021X0247,Core+suffix matches ZAP entry 240161ZMX (project 2021X0247)
+C240163MMX,C 240163 MMX,1,2024-05-15cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024X0205,Core+suffix matches ZAP entry 240163MMX (project 2024X0205)
+C240174HAX,C 240174 HAX,2,2024-02-21cal.pdf;2024-03-20cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024X0124,Core+suffix matches ZAP entry 240174HAX (project 2024X0124)
+C240175PQX,C 240175 PQX,2,2024-02-21cal.pdf;2024-03-20cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024X0124,Core+suffix matches ZAP entry 240175PQX (project 2024X0124)
+C240184ZMK,C 240184 ZMK,1,2025-03-05cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2021K0221,Core+suffix matches ZAP entry 240184ZMK (project 2021K0221)
+C240186ZMQ,C 240186 ZMQ,2,2024-11-20cal.pdf;2025-01-08cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2021Q0283,Core+suffix matches ZAP entry 240186ZMQ (project 2021Q0283)
+C240189PPQ,C 240189 PPQ,1,2024-03-20cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023Q0226,Core+suffix matches ZAP entry 240189PPQ (project 2023Q0226)
+C240201ZSM,C 240201 ZSM,1,2024-08-07cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023M0311,Core+suffix matches ZAP entry 240201ZSM (project 2023M0311)
+C240206ZMX,C 240206 ZMX,1,2026-07-01cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023X0149,Core+suffix matches ZAP entry 240206ZMX (project 2023X0149)
+C240212ZSM,C 240212 ZSM,2,2024-08-07cal.pdf;2024-09-11cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023M0234,Core+suffix matches ZAP entry 240212ZSM (project 2023M0234)
+C240216ZMX,C 240216 ZMX,1,2026-12-02cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023X0146,Core+suffix matches ZAP entry 240216ZMX (project 2023X0146)
+C240218ZMK,C 240218 ZMK,1,2026-07-01cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2022K0430,Core+suffix matches ZAP entry 240218ZMK (project 2022K0430)
+C240223ZMQ,C 240223 ZMQ,2,2025-05-07cal.pdf;2025-06-18cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023Q0190,Core+suffix matches ZAP entry 240223ZMQ (project 2023Q0190)
+C240232PQX,C 240232 PQX,2,2024-06-12cal.pdf;2024-07-10cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023X0410,Core+suffix matches ZAP entry 240232PQX (project 2023X0410)
+C240235ZSM,C 240235 ZSM,2,2024-06-12cal.pdf;2024-08-07cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2022M0359,Core+suffix matches ZAP entry 240235ZSM (project 2022M0359)
+C240236GFM,C 240236 GFM,2,2024-06-12cal.pdf;2024-08-07cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2022M0359,Core+suffix matches ZAP entry 240236GFM (project 2022M0359)
+C240237ZMM,C 240237 ZMM,2,2024-06-12cal.pdf;2024-08-07cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2022M0359,Core+suffix matches ZAP entry 240237ZMM (project 2022M0359)
+C240244ZSM,C 240244 ZSM,1,2024-07-10cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023M0137,Core+suffix matches ZAP entry 240244ZSM (project 2023M0137)
+C240246ZSM,C 240246 ZSM,2,2025-06-18cal.pdf;2025-07-16cal.pdf,MATCHED,,2021M0138,Exact match after removing whitespace
+C240248ZSM,C 240248 ZSM,2,2025-06-18cal.pdf;2025-07-16cal.pdf,MATCHED,,2021M0138,Exact match after removing whitespace
+C240249ZSM,C 240249 ZSM,2,2025-06-18cal.pdf;2025-07-16cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+C240250ZMQ,C 240250 ZMQ,3,2025-01-08cal.pdf;2025-01-22cal.pdf;2025-03-05cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023Q0289,Core+suffix matches ZAP entry 240250ZMQ (project 2023Q0289)
+C240252ZMK,C 240252 ZMK,2,2025-06-18cal.pdf;2025-07-16cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2022K0408,Core+suffix matches ZAP entry 240252ZMK (project 2022K0408)
+C240270ZMK,C 240270 ZMK,1,2026-12-02cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+C240271ZMK,C 240271 ZMK,1,2026-01-07cal.pdf,MATCHED,,2020K0444,Exact match after removing whitespace
+C240273ZSK,C 240273 ZSK,1,2026-01-07cal.pdf,MATCHED,,2020K0444,Exact match after removing whitespace
+C240275ZMK,C 240275 ZMK,2,2025-05-07cal.pdf;2025-06-18cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2022K0179,Core+suffix matches ZAP entry 240275ZMK (project 2022K0179)
+C240278ZMX,C 240278 ZMX,2,2025-06-18cal.pdf;2025-07-16cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2022X0156,Core+suffix matches ZAP entry 240278ZMX (project 2022X0156)
+C240280ZMK,C 240280 ZMK,1,2024-10-16cal.pdf,MATCHED,,2021K0375,Exact match after removing whitespace
+C240282ZSK,C 240282 ZSK,1,2024-10-16cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+C240283ZMK,C 240283 ZMK,1,2026-06-03cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2019K0190,Core+suffix matches ZAP entry 240283ZMK (project 2019K0190)
+C240294ZMK,C 240294 ZMK,2,2025-03-05cal.pdf;2025-04-09cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023K0118,Core+suffix matches ZAP entry 240294ZMK (project 2023K0118)
+C240297ZMQ,C 240297 ZMQ,1,2025-11-05cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023Q0180,Core+suffix matches ZAP entry 240297ZMQ (project 2023Q0180)
+C240301HAM,C 240301 HAM,1,2024-07-10cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2020M0486,Core+suffix matches ZAP entry 240301HAM (project 2020M0486)
+C240309MMM,C 240309 MMM,1,2024-10-16cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024M0159,Core+suffix matches ZAP entry 240309MMM (project 2024M0159)
+C240311ZMQ,C 240311 ZMQ,2,2024-11-20cal.pdf;2025-01-08cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023Q0366,Core+suffix matches ZAP entry 240311ZMQ (project 2023Q0366)
+C240316ZMQ,C 240316 ZMQ,2,2026-10-28cal.pdf;2026-12-02cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023Q0177,Core+suffix matches ZAP entry 240316ZMQ (project 2023Q0177)
+C240319PCX,C 240319 PCX,2,2024-08-07cal.pdf;2024-09-11cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023X0458,Core+suffix matches ZAP entry 240319PCX (project 2023X0458)
+C240320PQX,C 240320 PQX,1,2024-07-10cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024X0288,Core+suffix matches ZAP entry 240320PQX (project 2024X0288)
+C240328ZMQ,C 240328 ZMQ,2,2024-08-07cal.pdf;2024-09-11cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2019Q0302,Core+suffix matches ZAP entry 240328ZMQ (project 2019Q0302)
+C240330HAQ,C 240330 HAQ,2,2024-08-07cal.pdf;2024-09-11cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2019Q0302,Core+suffix matches ZAP entry 240330HAQ (project 2019Q0302)
+C240334ZMQ,C 240334 ZMQ,2,2025-12-03cal.pdf;2026-01-07cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023Q0166,Core+suffix matches ZAP entry 240334ZMQ (project 2023Q0166)
+C240336MMM,C 240336 MMM,2,2024-09-11cal.pdf;2024-10-16cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024M0308,Core+suffix matches ZAP entry 240336MMM (project 2024M0308)
+C240342ZMM,C 240342 ZMM,1,2024-10-16cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024M0139,Core+suffix matches ZAP entry 240342ZMM (project 2024M0139)
+C240343ZSM,C 240343 ZSM,1,2024-10-16cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024M0139,Core+suffix matches ZAP entry 240343ZSM (project 2024M0139)
+C240349ZSM,C 240349 ZSM,1,2024-11-20cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024M0134,Core+suffix matches ZAP entry 240349ZSM (project 2024M0134)
+C240353ZSM,C 240353 ZSM,2,2024-09-11cal.pdf;2024-10-16cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024M0270,Core+suffix matches ZAP entry 240353ZSM (project 2024M0270)
+C240363ZMQ,C 240363 ZMQ,1,2024-10-16cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023Q0224,Core+suffix matches ZAP entry 240363ZMQ (project 2023Q0224)
+C240369ZMM,C 240369 ZMM,1,2024-10-16cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024M0158,Core+suffix matches ZAP entry 240369ZMM (project 2024M0158)
+C240370ZSM,C 240370 ZSM,1,2024-10-16cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024M0158,Core+suffix matches ZAP entry 240370ZSM (project 2024M0158)
+C240372PPM,C 240372 PPM,1,2024-10-16cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024M0158,Core+suffix matches ZAP entry 240372PPM (project 2024M0158)
+C240373PCM,C 240373 PCM,1,2024-10-16cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024M0158,Core+suffix matches ZAP entry 240373PCM (project 2024M0158)
+C240375ZMK,C 240375 ZMK,1,2025-07-30cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023K0359,Core+suffix matches ZAP entry 240375ZMK (project 2023K0359)
+C240376ZRK,C 240376 ZRK,1,2025-07-30cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023K0359,Core+suffix matches ZAP entry 240376ZRK (project 2023K0359)
+C240385MMM,C 240385 MMM,2,2024-11-20cal.pdf;2025-01-22cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023M0160,Core+suffix matches ZAP entry 240385MMM (project 2023M0160)
+C240386ZMM,C 240386 ZMM,2,2024-11-20cal.pdf;2025-01-22cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2022M0328,Core+suffix matches ZAP entry 240386ZMM (project 2022M0328)
+C240387HAM,C 240387 HAM,2,2024-11-20cal.pdf;2025-01-22cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2022M0328,Core+suffix matches ZAP entry 240387HAM (project 2022M0328)
+C240390ZSM,C 240390 ZSM,1,2024-10-16cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+C240391PQM,C 240391 PQM,1,2024-10-16cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+C240399ZMK,C 240399 ZMK,2,2025-03-05cal.pdf;2025-05-07cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023K0128,Core+suffix matches ZAP entry 240399ZMK (project 2023K0128)
+C240400ZSK,C 240400 ZSK,2,2025-03-05cal.pdf;2025-05-07cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023K0128,Core+suffix matches ZAP entry 240400ZSK (project 2023K0128)
+C240402HAK,C 240402 HAK,2,2024-11-20cal.pdf;2025-01-22cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2019K0456,Core+suffix matches ZAP entry 240402HAK (project 2019K0456)
+C240403ZMK,C 240403 ZMK,2,2024-11-20cal.pdf;2025-01-22cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2019K0456,Core+suffix matches ZAP entry 240403ZMK (project 2019K0456)
+C240406ZMK,C 240406 ZMK,2,2025-03-05cal.pdf;2025-04-09cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023K0181,Core+suffix matches ZAP entry 240406ZMK (project 2023K0181)
+C250003ZMQ,C 250003 ZMQ,1,2026-12-02cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2022Q0248,Core+suffix matches ZAP entry 250003ZMQ (project 2022Q0248)
+C250014ZMK,C 250014 ZMK,1,2025-01-22cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2022K0436,Core+suffix matches ZAP entry 250014ZMK (project 2022K0436)
+C250016HAK,C 250016 HAK,1,2025-01-22cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2022K0436,Core+suffix matches ZAP entry 250016HAK (project 2022K0436)
+C250017HAK,C 250017 HAK,1,2025-01-22cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2022K0436,Core+suffix matches ZAP entry 250017HAK (project 2022K0436)
+C250018PQK,C 250018 PQK,1,2025-01-22cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2022K0436,Core+suffix matches ZAP entry 250018PQK (project 2022K0436)
+C250019PQK,C 250019 PQK,1,2025-01-22cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2022K0436,Core+suffix matches ZAP entry 250019PQK (project 2022K0436)
+C250020PQK,C 250020 PQK,1,2025-01-22cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2022K0436,Core+suffix matches ZAP entry 250020PQK (project 2022K0436)
+C250021PPK,C 250021 PPK,1,2025-01-22cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2022K0436,Core+suffix matches ZAP entry 250021PPK (project 2022K0436)
+C250022PPK,C 250022 PPK,1,2025-01-22cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2022K0436,Core+suffix matches ZAP entry 250022PPK (project 2022K0436)
+C250023PPK,C 250023 PPK,1,2025-01-22cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2022K0436,Core+suffix matches ZAP entry 250023PPK (project 2022K0436)
+C250024MMM,C 250024 MMM,1,2025-04-09cal.pdf,MATCHED,,2024M0282,Exact match after removing whitespace
+C250029PCK,C 250029 PCK,1,2024-10-16cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024K0330,Core+suffix matches ZAP entry 250029PCK (project 2024K0330)
+C250030ZMK,C 250030 ZMK,2,2025-05-07cal.pdf;2025-06-18cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024K0146,Core+suffix matches ZAP entry 250030ZMK (project 2024K0146)
+C250033MMK,C 250033 MMK,1,2025-10-08cal.pdf,MATCHED,,2023K0411,Exact match after removing whitespace
+C250036HAK,C 250036 HAK,2,2025-01-08cal.pdf;2025-01-22cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2020K0484,Core+suffix matches ZAP entry 250036HAK (project 2020K0484)
+C250037ZMK,C 250037 ZMK,2,2025-01-08cal.pdf;2025-01-22cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2020K0484,Core+suffix matches ZAP entry 250037ZMK (project 2020K0484)
+C250042ZMK,C 250042 ZMK,1,2026-12-02cal.pdf,MATCHED,,2023K0368,Exact match after removing whitespace
+C250044ZMQ,C 250044 ZMQ,1,2025-07-16cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+C250046ZMQ,C 250046 ZMQ,1,2025-01-08cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024Q0218,Core+suffix matches ZAP entry 250046ZMQ (project 2024Q0218)
+C250047MMQ,C 250047 MMQ,1,2025-01-08cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024Q0218,Core+suffix matches ZAP entry 250047MMQ (project 2024Q0218)
+C250050ZMK,C 250050 ZMK,2,2025-05-07cal.pdf;2025-06-18cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024K0211,Core+suffix matches ZAP entry 250050ZMK (project 2024K0211)
+C250053MMQ,C 250053 MMQ,1,2026-03-04cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023Q0315,Core+suffix matches ZAP entry 250053MMQ (project 2023Q0315)
+C250056ZMK,C 250056 ZMK,1,2025-07-30cal.pdf,MATCHED,,2023K0205,Exact match after removing whitespace
+C250061ZSR,C 250061 ZSR,2,2025-06-18cal.pdf;2025-07-30cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2022R0315,Core+suffix matches ZAP entry 250061ZSR (project 2022R0315)
+C250064ZMK,C 250064 ZMK,1,2025-07-16cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024K0268,Core+suffix matches ZAP entry 250064ZMK (project 2024K0268)
+C250065ZSM,C 250065 ZSM,1,2026-03-04cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+C250068MMQ,C 250068 MMQ,2,2025-12-03cal.pdf;2026-01-21cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023Q0430,Core+suffix matches ZAP entry 250068MMQ (project 2023Q0430)
+C250069MMQ,C 250069 MMQ,1,2026-01-21cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+C250079PQR,C 250079 PQR,2,2025-04-09cal.pdf;2025-05-07cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023R0429,Core+suffix matches ZAP entry 250079PQR (project 2023R0429)
+C250085MMX,C 250085 MMX,2,2025-04-09cal.pdf;2025-06-18cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024X0237,Core+suffix matches ZAP entry 250085MMX (project 2024X0237)
+C250086ZMX,C 250086 ZMX,2,2025-04-09cal.pdf;2025-06-18cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024X0237,Core+suffix matches ZAP entry 250086ZMX (project 2024X0237)
+C250090ZMK,C 250090 ZMK,1,2025-07-16cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024K0263,Core+suffix matches ZAP entry 250090ZMK (project 2024K0263)
+C250091HAX,C 250091 HAX,1,2025-01-08cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023X0327,Core+suffix matches ZAP entry 250091HAX (project 2023X0327)
+C250093PPX,C 250093 PPX,2,2025-04-09cal.pdf;2025-06-18cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+C250094ZMK,C 250094 ZMK,2,2026-03-04cal.pdf;2026-04-01cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024K0280,Core+suffix matches ZAP entry 250094ZMK (project 2024K0280)
+C250099ZSM,C 250099 ZSM,1,2025-04-09cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+C250108MMK,C 250108 MMK,2,2025-03-05cal.pdf;2025-05-07cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024K0230,Core+suffix matches ZAP entry 250108MMK (project 2024K0230)
+C250112ZMQ,C 250112 ZMQ,1,2026-12-02cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023Q0303,Core+suffix matches ZAP entry 250112ZMQ (project 2023Q0303)
+C250115ZMM,C 250115 ZMM,1,2025-03-05cal.pdf,MATCHED,,2023M0297,Exact match after removing whitespace
+C250117ZSM,C 250117 ZSM,1,2025-03-05cal.pdf,MATCHED,,2023M0297,Exact match after removing whitespace
+C250121ZMK,C 250121 ZMK,1,2025-07-30cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023K0264,Core+suffix matches ZAP entry 250121ZMK (project 2023K0264)
+C250122ZRK,C 250122 ZRK,1,2025-07-30cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023K0264,Core+suffix matches ZAP entry N250122ZRK (project 2023K0264)
+C250125ZMQ,C 250125 ZMQ,1,2026-06-03cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023Q0125,Core+suffix matches ZAP entry 250125ZMQ (project 2023Q0125)
+C250148ZMM,C 250148 ZMM,1,2025-05-07cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023M0142,Core+suffix matches ZAP entry 250148ZMM (project 2023M0142)
+C250149PPM,C 250149 PPM,1,2025-05-07cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023M0142,Core+suffix matches ZAP entry 250149PPM (project 2023M0142)
+C250150PQM,C 250150 PQM,1,2025-05-07cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023M0142,Core+suffix matches ZAP entry 250150PQM (project 2023M0142)
+C250151ZMM,C 250151 ZMM,1,2025-05-07cal.pdf,MATCHED,,P2017M0299,Exact match after removing whitespace
+C250153ZSM,C 250153 ZSM,1,2025-05-07cal.pdf,MATCHED,,P2017M0299,Exact match after removing whitespace
+C250171HAQ,C 250171 HAQ,1,2025-06-18cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+C250172ZMQ,C 250172 ZMQ,1,2025-06-18cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+C250175HAQ,C 250175 HAQ,3,2025-07-16cal.pdf;2025-07-30cal.pdf;2025-09-03cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+C250176ZMQ,C 250176 ZMQ,3,2025-07-16cal.pdf;2025-07-30cal.pdf;2025-09-03cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+C250178PCQ,C 250178 PCQ,3,2025-07-16cal.pdf;2025-07-30cal.pdf;2025-09-03cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+C250179PPQ,C 250179 PPQ,3,2025-07-16cal.pdf;2025-07-30cal.pdf;2025-09-03cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+C250180PPQ,C 250180 PPQ,3,2025-07-16cal.pdf;2025-07-30cal.pdf;2025-09-03cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+C250185ZMM,C 250185 ZMM,2,2025-05-07cal.pdf;2025-06-18cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024M0142,Core+suffix matches ZAP entry 250185ZMM (project 2024M0142)
+C250187MMQ,C 250187 MMQ,1,2025-06-18cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2025Q0151,Core+suffix matches ZAP entry 250187MMQ (project 2025Q0151)
+C250188ZSM,C 250188 ZSM,2,2025-09-03cal.pdf;2025-10-08cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024M0216,Core+suffix matches ZAP entry 250188ZSM (project 2024M0216)
+C250194ZMK,C 250194 ZMK,2,2025-09-03cal.pdf;2025-10-08cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024K0346,Core+suffix matches ZAP entry 250194ZMK (project 2024K0346)
+C250197ZSM,C 250197 ZSM,2,2025-06-18cal.pdf;2025-07-16cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024M0321,Core+suffix matches ZAP entry 250197ZSM (project 2024M0321)
+C250198ZSM,C 250198 ZSM,2,2025-06-18cal.pdf;2025-07-16cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024M0321,Core+suffix matches ZAP entry 250198ZSM (project 2024M0321)
+C250207HAQ,C 250207 HAQ,3,2025-07-16cal.pdf;2025-07-30cal.pdf;2025-09-03cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024Q0177,Core+suffix matches ZAP entry 250207HAQ (project 2024Q0177)
+C250208ZMQ,C 250208 ZMQ,3,2025-07-16cal.pdf;2025-07-30cal.pdf;2025-09-03cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024Q0177,Core+suffix matches ZAP entry 250208ZMQ (project 2024Q0177)
+C250215ZSK,C 250215 ZSK,2,2026-04-29cal.pdf;2026-06-03cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023K0183,Core+suffix matches ZAP entry 250215ZSK (project 2023K0183)
+C250220HAX,C 250220 HAX,1,2025-07-16cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2022X0427,Core+suffix matches ZAP entry 250220HAX (project 2022X0427)
+C250221ZMX,C 250221 ZMX,1,2025-07-16cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2022X0427,Core+suffix matches ZAP entry 250221ZMX (project 2022X0427)
+C250224MMQ,C 250224 MMQ,3,2025-07-16cal.pdf;2025-07-30cal.pdf;2025-09-03cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024Q0424,Core+suffix matches ZAP entry 250224MMQ (project 2024Q0424)
+C250245ZMX,C 250245 ZMX,1,2026-04-29cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024X0132,Core+suffix matches ZAP entry 250245ZMX (project 2024X0132)
+C250248ZMK,C 250248 ZMK,2,2026-04-29cal.pdf;2026-06-03cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023K0183,Core+suffix matches ZAP entry 250248ZMK (project 2023K0183)
+C250250ZSK,C 250250 ZSK,2,2026-04-29cal.pdf;2026-06-03cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023K0183,Core+suffix matches ZAP entry 250250ZSK (project 2023K0183)
+C250252ZMQ,C 250252 ZMQ,1,2025-11-05cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024Q0192,Core+suffix matches ZAP entry 250252ZMQ (project 2024Q0192)
+C250253ZMQ,C 250253 ZMQ,2,2026-04-29cal.pdf;2026-06-03cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024Q0113,Core+suffix matches ZAP entry 250253ZMQ (project 2024Q0113)
+C250263PCK,C 250263 PCK,1,2025-07-30cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2025K0339,Core+suffix matches ZAP entry 250263PCK (project 2025K0339)
+C250264PSK,C 250264 PSK,1,2025-07-30cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2025K0339,Core+suffix matches ZAP entry 250264PSK (project 2025K0339)
+C250265PSK,C 250265 PSK,1,2025-07-30cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2025K0339,Core+suffix matches ZAP entry 250265PSK (project 2025K0339)
+C250266PPK,C 250266 PPK,1,2025-07-30cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2025K0339,Core+suffix matches ZAP entry 250266PPK (project 2025K0339)
+C250268ZMQ,C 250268 ZMQ,1,2025-11-05cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+C250272ZMQ,C 250272 ZMQ,1,2025-10-08cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2022Q0387,Core+suffix matches ZAP entry 250272ZMQ (project 2022Q0387)
+C250276ZSK,C 250276 ZSK,3,2025-07-16cal.pdf;2025-07-30cal.pdf;2025-09-03cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+C250278ZSK,C 250278 ZSK,3,2025-07-16cal.pdf;2025-07-30cal.pdf;2025-09-03cal.pdf,MATCHED,,2024K0344,Exact match after removing whitespace
+C250285ZMK,C 250285 ZMK,1,2025-10-08cal.pdf,MATCHED,,2021K0450,Exact match after removing whitespace
+C250286ZSK,C 250286 ZSK,1,2025-10-08cal.pdf,UNMATCHED,different_suffix,2021K0450,6-digit core matches ZAP entry with different suffix: C250286AZSK (project 2021K0450)
+C250287ZSK,C 250287 ZSK,1,2025-10-08cal.pdf,MATCHED,,2021K0450,Exact match after removing whitespace
+C250288PCK,C 250288 PCK,1,2025-10-08cal.pdf,MATCHED,,2021K0450,Exact match after removing whitespace
+C250290ZMQ,C 250290 ZMQ,2,2026-04-29cal.pdf;2026-06-03cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024Q0164,Core+suffix matches ZAP entry 250290ZMQ (project 2024Q0164)
+C250292ZSX,C 250292 ZSX,2,2025-07-16cal.pdf;2025-07-30cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2025X0262,Core+suffix matches ZAP entry 250292ZSX (project 2025X0262)
+C250293PPX,C 250293 PPX,2,2025-07-16cal.pdf;2025-07-30cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2025X0262,Core+suffix matches ZAP entry 250293PPX (project 2025X0262)
+C250294ZMX,C 250294 ZMX,2,2025-07-16cal.pdf;2025-07-30cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2025X0262,Core+suffix matches ZAP entry 250294ZMX (project 2025X0262)
+C250295ZSX,C 250295 ZSX,2,2025-07-16cal.pdf;2025-07-30cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2025X0262,Core+suffix matches ZAP entry 250295ZSX (project 2025X0262)
+C250297PCQ,C 250297 PCQ,2,2025-09-03cal.pdf;2025-10-08cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2025Q0307,Core+suffix matches ZAP entry 250297PCQ (project 2025Q0307)
+C250298PCK,C 250298 PCK,2,2025-09-03cal.pdf;2025-10-08cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2025K0315,Core+suffix matches ZAP entry 250298PCK (project 2025K0315)
+C250300ZMM,C 250300 ZMM,2,2025-09-03cal.pdf;2025-10-08cal.pdf,MATCHED,,2024M0432,Exact match after removing whitespace
+C250302ZMQ,C 250302 ZMQ,1,2026-03-04cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024Q0232,Core+suffix matches ZAP entry 250302ZMQ (project 2024Q0232)
+C250304PQK,C 250304 PQK,1,2025-11-05cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2025K0278,Core+suffix matches ZAP entry 250304PQK (project 2025K0278)
+C250306MMM,C 250306 MMM,2,2026-01-07cal.pdf;2026-01-21cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023M0452,Core+suffix matches ZAP entry 250306MMM (project 2023M0452)
+C250312HAK,C 250312 HAK,1,2025-11-05cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2025K0236,Core+suffix matches ZAP entry 250312HAK (project 2025K0236)
+C250313HAK,C 250313 HAK,1,2025-11-05cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2025K0238,Core+suffix matches ZAP entry 250313HAK (project 2025K0238)
+C250314HAK,C 250314 HAK,1,2025-11-05cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2025K0237,Core+suffix matches ZAP entry 250314HAK (project 2025K0237)
+C250315HAK,C 250315 HAK,1,2025-11-05cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2025K0235,Core+suffix matches ZAP entry 250315HAK (project 2025K0235)
+C250318ZMR,C 250318 ZMR,3,2026-01-07cal.pdf;2026-01-21cal.pdf;2026-03-04cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023R0189,Core+suffix matches ZAP entry 250318ZMR (project 2023R0189)
+C250323MMQ,C 250323 MMQ,1,2025-12-03cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2025Q0327,Core+suffix matches ZAP entry 250323MMQ (project 2025Q0327)
+C250324PCQ,C 250324 PCQ,1,2025-12-03cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023Q0415,Core+suffix matches ZAP entry 250324PCQ (project 2023Q0415)
+C250326MMK,C 250326 MMK,1,2026-03-04cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2025K0287,Core+suffix matches ZAP entry 250326MMK (project 2025K0287)
+C250329ZMQ,C 250329 ZMQ,2,2026-07-29cal.pdf;2026-08-26cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024Q0219,Core+suffix matches ZAP entry 250329ZMQ (project 2024Q0219)
+C250331ZMQ,C 250331 ZMQ,1,2026-06-03cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024Q0419,Core+suffix matches ZAP entry 250331ZMQ (project 2024Q0419)
+C250332ZMK,C 250332 ZMK,2,2025-11-05cal.pdf;2025-12-03cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+C250335PQR,C 250335 PQR,1,2026-01-07cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024R0212,Core+suffix matches ZAP entry 250335PQR (project 2024R0212)
+C250336ZSM,C 250336 ZSM,2,2026-06-03cal.pdf;2026-07-01cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023M0116,Core+suffix matches ZAP entry 250336ZSM (project 2023M0116)
+C260012PPK,C 260012 PPK,2,2025-12-03cal.pdf;2026-01-07cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023K0261,Core+suffix matches ZAP entry 260012PPK (project 2023K0261)
+C260013ZMM,C 260013 ZMM,1,2026-04-01cal.pdf,MATCHED,,2024M0244,Exact match after removing whitespace
+C260015ZSM,C 260015 ZSM,1,2026-04-01cal.pdf,MATCHED,,2024M0244,Exact match after removing whitespace
+C260026ZSK,C 260026 ZSK,2,2025-12-03cal.pdf;2026-01-07cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023K0261,Core+suffix matches ZAP entry 260026ZSK (project 2023K0261)
+C260027PPK,C 260027 PPK,2,2025-12-03cal.pdf;2026-01-07cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023K0261,Core+suffix matches ZAP entry 260027PPK (project 2023K0261)
+C260029PQK,C 260029 PQK,2,2025-12-03cal.pdf;2026-01-07cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023K0261,Core+suffix matches ZAP entry 260029PQK (project 2023K0261)
+C260038ZMK,C 260038 ZMK,1,2025-11-05cal.pdf,MATCHED,,2025K0295,Exact match after removing whitespace
+C260040PPK,C 260040 PPK,1,2025-11-05cal.pdf,MATCHED,,2025K0295,Exact match after removing whitespace
+C260041HUK,C 260041 HUK,1,2025-11-05cal.pdf,MATCHED,,2025K0295,Exact match after removing whitespace
+C260041PCK,C 260041 PCK,1,2025-11-05cal.pdf,UNMATCHED,different_suffix,2025K0295,6-digit core matches ZAP entry with different suffix: C260041HUK (project 2025K0295)
+C260042PCK,C 260042 PCK,1,2025-11-05cal.pdf,MATCHED,,2025K0295,Exact match after removing whitespace
+C260048ZMK,C 260048 ZMK,2,2026-03-04cal.pdf;2026-04-01cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2025K0219,Core+suffix matches ZAP entry 260048ZMK (project 2025K0219)
+C260060ZMM,C 260060 ZMM,1,2026-04-01cal.pdf,MATCHED,,2023M0213,Exact match after removing whitespace
+C260061ZSM,C 260061 ZSM,1,2026-04-01cal.pdf,MATCHED,,2023M0213,Exact match after removing whitespace
+C260063PCY,C 260063 PCY,1,2026-01-07cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2025Y0129,Core+suffix matches ZAP entry 260063PCY (project 2025Y0129)
+C260064PSY,C 260064 PSY,1,2026-01-07cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2025Y0129,Core+suffix matches ZAP entry 260064PSY (project 2025Y0129)
+C260065ZSM,C 260065 ZSM,1,2026-04-01cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2025M0261,Core+suffix matches ZAP entry 260065ZSM (project 2025M0261)
+C260071HAM,C 260071 HAM,1,2026-01-07cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2025M0424,Core+suffix matches ZAP entry 260071HAM (project 2025M0424)
+C260087ZMK,C 260087 ZMK,1,2026-07-01cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024K0240,Core+suffix matches ZAP entry 260087ZMK (project 2024K0240)
+C260089PCQ,C 260089 PCQ,2,2026-06-03cal.pdf;2026-07-01cal.pdf,MATCHED,,2025Q0316,Exact match after removing whitespace
+C260105ZMK,C 260105 ZMK,1,2026-03-04cal.pdf,MATCHED,,2024K0358,Exact match after removing whitespace
+C260107ZSK,C 260107 ZSK,1,2026-03-04cal.pdf,MATCHED,,2024K0358,Exact match after removing whitespace
+C260109ZSK,C 260109 ZSK,1,2026-03-04cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+C260115ZMK,C 260115 ZMK,2,2026-10-28cal.pdf;2026-12-02cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024K0274,Core+suffix matches ZAP entry 260115ZMK (project 2024K0274)
+C260123MCM,C 260123 MCM,2,2026-06-03cal.pdf;2026-07-01cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2025M0252,Core+suffix matches ZAP entry 260123MCM (project 2025M0252)
+C260132ZMK,C 260132 ZMK,2,2026-10-28cal.pdf;2026-12-02cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024K0369,Core+suffix matches ZAP entry 260132ZMK (project 2024K0369)
+C260135ZMK,C 260135 ZMK,2,2026-07-01cal.pdf;2026-07-29cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024K0196,Core+suffix matches ZAP entry 260135ZMK (project 2024K0196)
+C260146MMQ,C 260146 MMQ,1,2026-12-02cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023Q0424,Core+suffix matches ZAP entry 260146MMQ (project 2023Q0424)
+C260147ZMQ,C 260147 ZMQ,2,2026-06-03cal.pdf;2026-07-01cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2025Q0142,Core+suffix matches ZAP entry 260147ZMQ (project 2025Q0142)
+C260149ZMK,C 260149 ZMK,2,2026-06-03cal.pdf;2026-07-01cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024K0286,Core+suffix matches ZAP entry 260149ZMK (project 2024K0286)
+C260155ZMQ,C 260155 ZMQ,2,2026-04-29cal.pdf;2026-06-03cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2022Q0449,Core+suffix matches ZAP entry 260155ZMQ (project 2022Q0449)
+C260162ZMK,C 260162 ZMK,1,2026-04-29cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2025K0154,Core+suffix matches ZAP entry 260162ZMK (project 2025K0154)
+C260169ZMR,C 260169 ZMR,1,2026-04-01cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024R0300,Core+suffix matches ZAP entry 260169ZMR (project 2024R0300)
+C260171ZMQ,C 260171 ZMQ,1,2026-06-03cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2025Q0155,Core+suffix matches ZAP entry 260171ZMQ (project 2025Q0155)
+C260184ZMQ,C 260184 ZMQ,1,2026-07-29cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023Q0450,Core+suffix matches ZAP entry 260184ZMQ (project 2023Q0450)
+C260186ZMQ,C 260186 ZMQ,1,2026-07-01cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2025Q0247,Core+suffix matches ZAP entry 260186ZMQ (project 2025Q0247)
+C260190ZSX,C 260190 ZSX,2,2026-09-23cal.pdf;2026-10-28cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2022X0393,Core+suffix matches ZAP entry 260190ZSX (project 2022X0393)
+C260193HAX,C 260193 HAX,2,2026-09-23cal.pdf;2026-10-28cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2022X0393,Core+suffix matches ZAP entry 260193HAX (project 2022X0393)
+C260212ZSM,C 260212 ZSM,1,2026-08-26cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024M0193,Core+suffix matches ZAP entry 260212ZSM (project 2024M0193)
+C260217PCR,C 260217 PCR,2,2026-04-29cal.pdf;2026-06-03cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2025R0257,Core+suffix matches ZAP entry 260217PCR (project 2025R0257)
+C260226MMQ,C 260226 MMQ,1,2026-06-03cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2026Q0210,Core+suffix matches ZAP entry 260226MMQ (project 2026Q0210)
+C260227PSR,C 260227 PSR,2,2026-06-03cal.pdf;2026-07-01cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2025R0137,Core+suffix matches ZAP entry 260227PSR (project 2025R0137)
+C260230ZMQ,C 260230 ZMQ,1,2026-12-02cal.pdf,MATCHED,,2024Q0325,Exact match after removing whitespace
+C260234ZMQ,C 260234 ZMQ,2,2026-07-29cal.pdf;2026-08-26cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024Q0292,Core+suffix matches ZAP entry 260234ZMQ (project 2024Q0292)
+C260238ZMK,C 260238 ZMK,1,2026-07-01cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2025K0284,Core+suffix matches ZAP entry 260238ZMK (project 2025K0284)
+C260246ZMK,C 260246 ZMK,1,2026-12-02cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024K0233,Core+suffix matches ZAP entry 260246ZMK (project 2024K0233)
+C260248PCR,C 260248 PCR,2,2026-06-03cal.pdf;2026-07-01cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2026R0186,Core+suffix matches ZAP entry 260248PCR (project 2026R0186)
+C260262ZMQ,C 260262 ZMQ,2,2026-10-28cal.pdf;2026-12-02cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023Q0211,Core+suffix matches ZAP entry 260262ZMQ (project 2023Q0211)
+C260267ZMQ,C 260267 ZMQ,2,2026-10-28cal.pdf;2026-12-02cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2025Q0304,Core+suffix matches ZAP entry 260267ZMQ (project 2025Q0304)
+C260269ZMK,C 260269 ZMK,2,2026-10-28cal.pdf;2026-12-02cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023K0231,Core+suffix matches ZAP entry 260269ZMK (project 2023K0231)
+C260282ZSM,C 260282 ZSM,1,2026-10-28cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2025M0395,Core+suffix matches ZAP entry 260282ZSM (project 2025M0395)
+C260309PPK,C 260309 PPK,2,2026-07-29cal.pdf;2026-08-26cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+C260315ZMK,C 260315 ZMK,1,2026-10-28cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2022K0416,Core+suffix matches ZAP entry 260315ZMK (project 2022K0416)
+C260330PQR,C 260330 PQR,2,2026-07-01cal.pdf;2026-07-29cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2026R0127,Core+suffix matches ZAP entry 260330PQR (project 2026R0127)
+C260333ZMM,C 260333 ZMM,1,2026-12-02cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2025M0360,Core+suffix matches ZAP entry 260333ZMM (project 2025M0360)
+C260337ZMR,C 260337 ZMR,1,2026-10-28cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024R0332,Core+suffix matches ZAP entry 260337ZMR (project 2024R0332)
+C260348ZMQ,C 260348 ZMQ,2,2026-10-28cal.pdf;2026-12-02cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2025Q0331,Core+suffix matches ZAP entry 260348ZMQ (project 2025Q0331)
+C260395ZMK,C 260395 ZMK,1,2026-10-28cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2026K0233,Core+suffix matches ZAP entry 260395ZMK (project 2026K0233)
+C260397ZSK,C 260397 ZSK,1,2026-10-28cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2026K0233,Core+suffix matches ZAP entry 260397ZSK (project 2026K0233)
+C260409ZMK,C 260409 ZMK,1,2026-12-02cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2026K0123,Core+suffix matches ZAP entry 260409ZMK (project 2026K0123)
+M210229LDQ,M 210229 LDQ,2,2024-01-03cal.pdf;2024-01-24cal.pdf,MATCHED,,P2012Q0315,Exact match after removing whitespace
+M240240LDM,M 240240 LDM,1,2024-08-07cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2022M0359,Core+suffix matches ZAP entry 240240LDM (project 2022M0359)
+M240241ZSM,M 240241 ZSM,1,2024-08-07cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2022M0359,Core+suffix matches ZAP entry 240241ZSM (project 2022M0359)
+M250100LDM,M 250100 LDM,1,2025-04-09cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+N200293ZRK,N 200293 ZRK,2,2024-02-21cal.pdf;2024-03-20cal.pdf,MATCHED,,2019K0060,Exact match after removing whitespace
+N210341ZRK,N 210341 ZRK,2,2024-08-07cal.pdf;2024-09-11cal.pdf,MATCHED,,2020K0143,Exact match after removing whitespace
+N210396ZRK,N 210396 ZRK,1,2026-12-02cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+N220027ZRK,N 220027 ZRK,1,2026-12-02cal.pdf,MATCHED,,2019K0147,Exact match after removing whitespace
+N220416ZRQ,N 220416 ZRQ,1,2026-03-04cal.pdf,MATCHED,,2020Q0129,Exact match after removing whitespace
+N220434ZRM,N 220434 ZRM,3,2024-01-03cal.pdf;2024-01-24cal.pdf;2024-03-20cal.pdf,MATCHED,,2021M0262,Exact match after removing whitespace
+N220450ZRK,N 220450 ZRK,2,2026-07-29cal.pdf;2026-08-26cal.pdf,MATCHED,,2020K0276,Exact match after removing whitespace
+N230023ZRQ,N 230023 ZRQ,1,2024-06-12cal.pdf,MATCHED,,2021Q0290,Exact match after removing whitespace
+N230065ZRK,N 230065 ZRK,1,2025-04-09cal.pdf,MATCHED,,2019K0270,Exact match after removing whitespace
+N230127ZRQ,N 230127 ZRQ,1,2024-01-24cal.pdf,MATCHED,,2022Q0107,Exact match after removing whitespace
+N230129ZRK,N 230129 ZRK,2,2025-01-22cal.pdf;2025-03-05cal.pdf,MATCHED,,2018K0354,Exact match after removing whitespace
+N230147ZRK,N 230147 ZRK,2,2024-02-21cal.pdf;2024-03-20cal.pdf,MATCHED,,2021K0145,Exact match after removing whitespace
+N230175ZAR,N 230175 ZAR,1,2024-01-24cal.pdf,MATCHED,,2022R0349,Exact match after removing whitespace
+N230176ZAR,N 230176 ZAR,1,2024-01-24cal.pdf,MATCHED,,2022R0349,Exact match after removing whitespace
+N230183ZRK,N 230183 ZRK,1,2024-08-07cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+N230207ZRM,N 230207 ZRM,1,2024-07-10cal.pdf,MATCHED,,2022M0159,Exact match after removing whitespace
+N230226RAR,N 230226 RAR,1,2024-06-12cal.pdf,MATCHED,,2022R0232,Exact match after removing whitespace
+N230227ZRR,N 230227 ZRR,2,2024-04-17cal.pdf;2024-06-12cal.pdf,MATCHED,,2022R0232,Exact match after removing whitespace
+N230229RAR,N 230229 RAR,1,2024-06-12cal.pdf,MATCHED,,2022R0232,Exact match after removing whitespace
+N230242ZRM,N 230242 ZRM,1,2024-01-03cal.pdf,MATCHED,,2021M0354,Exact match after removing whitespace
+N230249ZRK,N 230249 ZRK,2,2024-10-16cal.pdf;2024-11-20cal.pdf,MATCHED,,2022K0167,Exact match after removing whitespace
+N230251ZRQ,N 230251 ZRQ,1,2024-07-10cal.pdf,MATCHED,,2022Q0133,Exact match after removing whitespace
+N230256ZRK,N 230256 ZRK,1,2024-01-03cal.pdf,MATCHED,,2021K0449,Exact match after removing whitespace
+N230259ZRK,N 230259 ZRK,2,2024-06-12cal.pdf;2024-07-10cal.pdf,MATCHED,,2022K0109,Exact match after removing whitespace
+N230265ZAR,N 230265 ZAR,1,2024-01-24cal.pdf,MATCHED,,2023R0101,Exact match after removing whitespace
+N230266ZAR,N 230266 ZAR,1,2024-01-24cal.pdf,MATCHED,,2023R0101,Exact match after removing whitespace
+N230308ZRQ,N 230308 ZRQ,1,2024-01-24cal.pdf,MATCHED,,2022Q0265,Exact match after removing whitespace
+N230315ZRK,N 230315 ZRK,2,2025-09-03cal.pdf;2025-10-08cal.pdf,MATCHED,,2020K0454,Exact match after removing whitespace
+N230324ZRK,N 230324 ZRK,2,2024-02-21cal.pdf;2024-03-20cal.pdf,MATCHED,,2022K0343,Exact match after removing whitespace
+N230338ZRK,N 230338 ZRK,3,2024-01-03cal.pdf;2024-01-24cal.pdf;2024-02-21cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2020K0477,Core+suffix matches ZAP entry 230338ZRK (project 2020K0477)
+N230352ZRK,N 230352 ZRK,2,2024-04-17cal.pdf;2024-05-15cal.pdf,MATCHED,,2021K0194,Exact match after removing whitespace
+N230355ZRK,N 230355 ZRK,1,2024-06-12cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+N230357ZRK,N 230357 ZRK,1,2024-08-07cal.pdf,UNMATCHED,different_suffix,2022K0423,6-digit core matches ZAP entry with different suffix: N230357AZRK (project 2022K0423)
+N230382ZRK,N 230382 ZRK,1,2024-01-24cal.pdf,MATCHED,,2023K0165,Exact match after removing whitespace
+N240010ZRY,N 240010 ZRY,2,2024-01-03cal.pdf;2024-01-24cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+N240011ZRY,N 240011 ZRY,2,2024-01-03cal.pdf;2024-01-24cal.pdf,MATCHED,,2024Y0161,Exact match after removing whitespace
+N240013PXK,N 240013 PXK,1,2024-01-24cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+N240016ZRX,N 240016 ZRX,1,2024-05-15cal.pdf,MATCHED,,2022X0431,Exact match after removing whitespace
+N240025ZAR,N 240025 ZAR,1,2024-01-03cal.pdf,MATCHED,,2021R0146,Exact match after removing whitespace
+N240031ZRK,N 240031 ZRK,1,2024-01-24cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2021K0255,Core+suffix matches ZAP entry 240031ZRK (project 2021K0255)
+N240045PXR,N 240045 PXR,1,2024-02-21cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+N240065ZCR,N 240065 ZCR,1,2024-01-24cal.pdf,MATCHED,,2024R0117,Exact match after removing whitespace
+N240071ZAR,N 240071 ZAR,1,2024-04-17cal.pdf,MATCHED,,2023R0174,Exact match after removing whitespace
+N240080ZRQ,N 240080 ZRQ,1,2025-11-05cal.pdf,MATCHED,,2021Q0193,Exact match after removing whitespace
+N240091ZCR,N 240091 ZCR,1,2024-03-20cal.pdf,MATCHED,,2023R0375,Exact match after removing whitespace
+N240093ZRQ,N 240093 ZRQ,2,2024-01-03cal.pdf;2024-01-24cal.pdf,MATCHED,,2023Q0251,Exact match after removing whitespace
+N240105ZRX,N 240105 ZRX,1,2024-10-16cal.pdf,MATCHED,,2022X0152,Exact match after removing whitespace
+N240108ZAR,N 240108 ZAR,1,2024-04-17cal.pdf,MATCHED,,2022R0434,Exact match after removing whitespace
+N240109ZAR,N 240109 ZAR,1,2024-04-17cal.pdf,MATCHED,,2022R0434,Exact match after removing whitespace
+N240110ZAR,N 240110 ZAR,1,2024-04-17cal.pdf,MATCHED,,2022R0434,Exact match after removing whitespace
+N240111ZAR,N 240111 ZAR,1,2024-04-17cal.pdf,MATCHED,,2022R0434,Exact match after removing whitespace
+N240119ZCR,N 240119 ZCR,1,2024-01-24cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+N240120ZRR,N 240120 ZRR,2,2024-06-12cal.pdf;2024-07-10cal.pdf,MATCHED,,2024R0266,Exact match after removing whitespace
+N240132ZRK,N 240132 ZRK,1,2024-05-15cal.pdf,MATCHED,,2023K0172,Exact match after removing whitespace
+N240133RAR,N 240133 RAR,1,2024-07-10cal.pdf,MATCHED,,2022R0249,Exact match after removing whitespace
+N240134ZCR,N 240134 ZCR,1,2024-03-20cal.pdf,MATCHED,,2023R0136,Exact match after removing whitespace
+N240135ZCR,N 240135 ZCR,1,2024-03-20cal.pdf,MATCHED,,2023R0136,Exact match after removing whitespace
+N240136ZAR,N 240136 ZAR,1,2024-03-20cal.pdf,MATCHED,,2023R0136,Exact match after removing whitespace
+N240137ZAR,N 240137 ZAR,1,2024-04-17cal.pdf,MATCHED,,2023R0254,Exact match after removing whitespace
+N240146ZRQ,N 240146 ZRQ,1,2025-11-05cal.pdf,MATCHED,,2022Q0154,Exact match after removing whitespace
+N240154ZAR,N 240154 ZAR,1,2025-01-08cal.pdf,MATCHED,,2021R0350,Exact match after removing whitespace
+N240155ZAR,N 240155 ZAR,1,2025-01-08cal.pdf,MATCHED,,2021R0350,Exact match after removing whitespace
+N240156ZAR,N 240156 ZAR,1,2025-01-08cal.pdf,MATCHED,,2021R0350,Exact match after removing whitespace
+N240179ZRY,N 240179 ZRY,2,2024-01-24cal.pdf;2024-03-20cal.pdf,MATCHED,,2024Y0197,Exact match after removing whitespace
+N240185ZRK,N 240185 ZRK,1,2025-03-05cal.pdf,MATCHED,,2021K0221,Exact match after removing whitespace
+N240187ZRQ,N 240187 ZRQ,2,2024-11-20cal.pdf;2025-01-08cal.pdf,MATCHED,,2021Q0283,Exact match after removing whitespace
+N240192ZAM,N 240192 ZAM,1,2024-06-12cal.pdf,MATCHED,,2021M0355,Exact match after removing whitespace
+N240194ZAR,N 240194 ZAR,1,2024-04-17cal.pdf,MATCHED,,2023R0313,Exact match after removing whitespace
+N240207ZRX,N 240207 ZRX,1,2026-07-01cal.pdf,MATCHED,,2023X0149,Exact match after removing whitespace
+N240217ZRX,N 240217 ZRX,1,2026-12-02cal.pdf,MATCHED,,2023X0146,Exact match after removing whitespace
+N240219ZRK,N 240219 ZRK,1,2026-07-01cal.pdf,MATCHED,,2022K0430,Exact match after removing whitespace
+N240224ZRQ,N 240224 ZRQ,2,2025-05-07cal.pdf;2025-06-18cal.pdf,MATCHED,,2023Q0190,Exact match after removing whitespace
+N240228ZCX,N 240228 ZCX,1,2024-03-20cal.pdf,MATCHED,,2024X0209,Exact match after removing whitespace
+N240238ZRM,N 240238 ZRM,2,2024-06-12cal.pdf;2024-08-07cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2022M0359,Core+suffix matches ZAP entry 240238ZRM (project 2022M0359)
+N240239ZAM,N 240239 ZAM,1,2024-08-07cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2022M0359,Core+suffix matches ZAP entry 240239ZAM (project 2022M0359)
+N240242ZCM,N 240242 ZCM,1,2024-08-07cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2022M0359,Core+suffix matches ZAP entry 240242ZCM (project 2022M0359)
+N240247ZRM,N 240247 ZRM,2,2025-06-18cal.pdf;2025-07-16cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+N240247ZSM,N 240247 ZSM,1,2025-06-18cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+N240251ZRQ,N 240251 ZRQ,3,2025-01-08cal.pdf;2025-01-22cal.pdf;2025-03-05cal.pdf,MATCHED,,2023Q0289,Exact match after removing whitespace
+N240253ZRK,N 240253 ZRK,2,2025-06-18cal.pdf;2025-07-16cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2022K0408,Core+suffix matches ZAP entry 240253ZRK (project 2022K0408)
+N240256ZCR,N 240256 ZCR,1,2024-05-15cal.pdf,MATCHED,,2024R0153,Exact match after removing whitespace
+N240261ZAR,N 240261 ZAR,1,2025-12-03cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023R0384,Core+suffix matches ZAP entry 240261ZAR (project 2023R0384)
+N240262ZAR,N 240262 ZAR,1,2025-12-03cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023R0384,Core+suffix matches ZAP entry 240262ZAR (project 2023R0384)
+N240266BDK,N 240266 BDK,1,2024-02-21cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024K0253,Core+suffix matches ZAP entry 240266BDK (project 2024K0253)
+N240267BDQ,N 240267 BDQ,1,2024-02-21cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024Q0254,Core+suffix matches ZAP entry 240267BDQ (project 2024Q0254)
+N240268ZAR,N 240268 ZAR,1,2024-08-07cal.pdf,MATCHED,,2023R0156,Exact match after removing whitespace
+N240272ZRK,N 240272 ZRK,1,2026-01-07cal.pdf,MATCHED,,2020K0444,Exact match after removing whitespace
+N240276ZRK,N 240276 ZRK,2,2025-05-07cal.pdf;2025-06-18cal.pdf,MATCHED,,2022K0179,Exact match after removing whitespace
+N240279ZRX,N 240279 ZRX,2,2025-06-18cal.pdf;2025-07-16cal.pdf,MATCHED,,2022X0156,Exact match after removing whitespace
+N240281ZRK,N 240281 ZRK,1,2024-10-16cal.pdf,MATCHED,,2021K0375,Exact match after removing whitespace
+N240284ZRK,N 240284 ZRK,1,2026-06-03cal.pdf,MATCHED,,2019K0190,Exact match after removing whitespace
+N240290ZRY,N 240290 ZRY,1,2024-07-10cal.pdf,MATCHED,,2023Y0427,Exact match after removing whitespace
+N240295ZRK,N 240295 ZRK,2,2025-03-05cal.pdf;2025-04-09cal.pdf,MATCHED,,2023K0118,Exact match after removing whitespace
+N240298ZRQ,N 240298 ZRQ,1,2025-11-05cal.pdf,MATCHED,,2023Q0180,Exact match after removing whitespace
+N240303ZRM,N 240303 ZRM,1,2025-12-03cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+N240312ZRQ,N 240312 ZRQ,2,2024-11-20cal.pdf;2025-01-08cal.pdf,MATCHED,,2023Q0366,Exact match after removing whitespace
+N240313ZAX,N 240313 ZAX,1,2024-10-16cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024X0245,Core+suffix matches ZAP entry 240313ZAX (project 2024X0245)
+N240314ZAX,N 240314 ZAX,1,2024-10-16cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024X0245,Core+suffix matches ZAP entry 240314ZAX (project 2024X0245)
+N240317ZRQ,N 240317 ZRQ,2,2026-10-28cal.pdf;2026-12-02cal.pdf,MATCHED,,2023Q0177,Exact match after removing whitespace
+N240321ZAM,N 240321 ZAM,1,2025-03-05cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+N240327HIX,N 240327 HIX,1,2024-06-12cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+N240329ZRQ,N 240329 ZRQ,2,2024-08-07cal.pdf;2024-09-11cal.pdf,MATCHED,,2019Q0302,Exact match after removing whitespace
+N240335ZRQ,N 240335 ZRQ,2,2025-12-03cal.pdf;2026-01-07cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023Q0166,Core+suffix matches ZAP entry 240335ZRQ (project 2023Q0166)
+N240344ZRM,N 240344 ZRM,1,2024-10-16cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024M0139,Core+suffix matches ZAP entry 240344ZRM (project 2024M0139)
+N240354ZRM,N 240354 ZRM,2,2024-09-11cal.pdf;2024-10-16cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024M0270,Core+suffix matches ZAP entry 240354ZRM (project 2024M0270)
+N240367ZAR,N 240367 ZAR,1,2025-01-08cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024R0213,Core+suffix matches ZAP entry 240367ZAR (project 2024R0213)
+N240371ZRM,N 240371 ZRM,1,2024-10-16cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024M0158,Core+suffix matches ZAP entry 240371ZRM (project 2024M0158)
+N240374HIM,N 240374 HIM,1,2024-07-10cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+N240376ZRK,N 240376 ZRK,1,2025-07-30cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023K0359,Core+suffix matches ZAP entry 240376ZRK (project 2023K0359)
+N240382ZAQ,N 240382 ZAQ,1,2025-01-22cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023Q0336,Core+suffix matches ZAP entry 240382ZAQ (project 2023Q0336)
+N240388ZRM,N 240388 ZRM,2,2024-11-20cal.pdf;2025-01-22cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2022M0328,Core+suffix matches ZAP entry 240388ZRM (project 2022M0328)
+N240396HIM,N 240396 HIM,1,2024-08-07cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+N240398ZRK,N 240398 ZRK,2,2025-03-05cal.pdf;2025-05-07cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023K0128,Core+suffix matches ZAP entry 240398ZRK (project 2023K0128)
+N240404ZRK,N 240404 ZRK,2,2024-11-20cal.pdf;2025-01-22cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2019K0456,Core+suffix matches ZAP entry 240404ZRK (project 2019K0456)
+N240407ZRK,N 240407 ZRK,2,2025-03-05cal.pdf;2025-04-09cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023K0181,Core+suffix matches ZAP entry 240407ZRK (project 2023K0181)
+N240409HIK,N 240409 HIK,1,2024-08-07cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+N240410HIR,N 240410 HIR,1,2024-08-07cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+N250001ZAR,N 250001 ZAR,1,2025-01-08cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2020R0467,Core+suffix matches ZAP entry 250001ZAR (project 2020R0467)
+N250004ZRQ,N 250004 ZRQ,1,2026-12-02cal.pdf,MATCHED,,2022Q0248,Exact match after removing whitespace
+N250006HKK,N 250006 HKK,1,2024-08-07cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+N250008PXM,N 250008 PXM,1,2024-09-11cal.pdf,MATCHED,,2025M0110,Exact match after removing whitespace
+N250009PXM,N 250009 PXM,1,2024-10-16cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+N250015ZRK,N 250015 ZRK,1,2025-01-22cal.pdf,MATCHED,,2022K0436,Exact match after removing whitespace
+N250026ZAX,N 250026 ZAX,1,2025-01-08cal.pdf,MATCHED,,2024X0323,Exact match after removing whitespace
+N250032ZRK,N 250032 ZRK,2,2025-05-07cal.pdf;2025-06-18cal.pdf,MATCHED,,2024K0146,Exact match after removing whitespace
+N250038ZRK,N 250038 ZRK,2,2025-01-08cal.pdf;2025-01-22cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2020K0484,Core+suffix matches ZAP entry 250038ZRK (project 2020K0484)
+N250039ZCX,N 250039 ZCX,1,2024-10-16cal.pdf,MATCHED,,2024X0357,Exact match after removing whitespace
+N250043ZRK,N 250043 ZRK,1,2026-12-02cal.pdf,MATCHED,,2023K0368,Exact match after removing whitespace
+N250045ZRQ,N 250045 ZRQ,1,2025-07-16cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+N250051ZRK,N 250051 ZRK,2,2025-05-07cal.pdf;2025-06-18cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024K0211,Core+suffix matches ZAP entry 250051ZRK (project 2024K0211)
+N250057ZRK,N 250057 ZRK,1,2025-07-30cal.pdf,MATCHED,,2023K0205,Exact match after removing whitespace
+N250060ZAM,N 250060 ZAM,1,2024-10-16cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024M0252,Core+suffix matches ZAP entry 250060ZAM (project 2024M0252)
+N250071ZAR,N 250071 ZAR,1,2025-04-09cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024R0343,Core+suffix matches ZAP entry 250071ZAR (project 2024R0343)
+N250072ZAR,N 250072 ZAR,1,2025-04-09cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024R0343,Core+suffix matches ZAP entry 250072ZAR (project 2024R0343)
+N250073ZAR,N 250073 ZAR,1,2025-04-09cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024R0343,Core+suffix matches ZAP entry 250073ZAR (project 2024R0343)
+N250075ZAR,N 250075 ZAR,1,2025-05-07cal.pdf,MATCHED,,2023R0121,Exact match after removing whitespace
+N250076ZAR,N 250076 ZAR,1,2025-05-07cal.pdf,MATCHED,,2023R0121,Exact match after removing whitespace
+N250077ZAR,N 250077 ZAR,1,2025-05-07cal.pdf,MATCHED,,2023R0121,Exact match after removing whitespace
+N250080ZAR,N 250080 ZAR,1,2025-04-09cal.pdf,MATCHED,,2024R0338,Exact match after removing whitespace
+N250081ZAR,N 250081 ZAR,1,2025-04-09cal.pdf,MATCHED,,2024R0338,Exact match after removing whitespace
+N250092PXQ,N 250092 PXQ,1,2025-01-22cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+N250095ZRK,N 250095 ZRK,2,2026-03-04cal.pdf;2026-04-01cal.pdf,MATCHED,,2024K0280,Exact match after removing whitespace
+N250098ZRM,N 250098 ZRM,1,2025-04-09cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+N250105PXQ,N 250105 PXQ,1,2025-01-22cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+N250113ZRQ,N 250113 ZRQ,1,2026-12-02cal.pdf,MATCHED,,2023Q0303,Exact match after removing whitespace
+N250114BDM,N 250114 BDM,1,2025-01-08cal.pdf,MATCHED,,2025M0253,Exact match after removing whitespace
+N250116ZRM,N 250116 ZRM,1,2025-03-05cal.pdf,MATCHED,,2023M0297,Exact match after removing whitespace
+N250122ZRK,N 250122 ZRK,1,2025-07-30cal.pdf,MATCHED,,2023K0264,Exact match after removing whitespace
+N250126ZRQ,N 250126 ZRQ,1,2026-06-03cal.pdf,MATCHED,,2023Q0125,Exact match after removing whitespace
+N250147ZRM,N 250147 ZRM,1,2025-05-07cal.pdf,MATCHED,,2023M0142,Exact match after removing whitespace
+N250152ZRM,N 250152 ZRM,1,2025-05-07cal.pdf,MATCHED,,P2017M0299,Exact match after removing whitespace
+N250154ZAM,N 250154 ZAM,1,2025-07-16cal.pdf,MATCHED,,P2017M0299,Exact match after removing whitespace
+N250168PXM,N 250168 PXM,1,2025-03-05cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+N250169PXQ,N 250169 PXQ,1,2025-03-05cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+N250173ZRQ,N 250173 ZRQ,1,2025-06-18cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+N250177ZRQ,N 250177 ZRQ,3,2025-07-16cal.pdf;2025-07-30cal.pdf;2025-09-03cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+N250186ZRM,N 250186 ZRM,2,2025-05-07cal.pdf;2025-06-18cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024M0142,Core+suffix matches ZAP entry 250186ZRM (project 2024M0142)
+N250189ZRM,N 250189 ZRM,2,2025-09-03cal.pdf;2025-10-08cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024M0216,Core+suffix matches ZAP entry 250189ZRM (project 2024M0216)
+N250195ZRK,N 250195 ZRK,2,2025-09-03cal.pdf;2025-10-08cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024K0346,Core+suffix matches ZAP entry 250195ZRK (project 2024K0346)
+N250209ZRQ,N 250209 ZRQ,3,2025-07-16cal.pdf;2025-07-30cal.pdf;2025-09-03cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024Q0177,Core+suffix matches ZAP entry 250209ZRQ (project 2024Q0177)
+N250217ZRK,N 250217 ZRK,1,2025-09-03cal.pdf,MATCHED,,2025K0404,Exact match after removing whitespace
+N250222ZRX,N 250222 ZRX,1,2025-07-16cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2022X0427,Core+suffix matches ZAP entry 250222ZRX (project 2022X0427)
+N250223ZCR,N 250223 ZCR,1,2025-05-07cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023R0121,Core+suffix matches ZAP entry 250223ZCR (project 2023R0121)
+N250236RAR,N 250236 RAR,1,2025-07-16cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2022R0399,Core+suffix matches ZAP entry 250236RAR (project 2022R0399)
+N250246ZRX,N 250246 ZRX,1,2026-04-29cal.pdf,MATCHED,,2024X0132,Exact match after removing whitespace
+N250249ZRK,N 250249 ZRK,2,2026-04-29cal.pdf;2026-06-03cal.pdf,MATCHED,,2023K0183,Exact match after removing whitespace
+N250254ZRQ,N 250254 ZRQ,2,2026-04-29cal.pdf;2026-06-03cal.pdf,MATCHED,,2024Q0113,Exact match after removing whitespace
+N250269ZRQ,N 250269 ZRQ,1,2025-11-05cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+N250270ZAK,N 250270 ZAK,1,2025-11-05cal.pdf,MATCHED,,2025K0112,Exact match after removing whitespace
+N250271ZAK,N 250271 ZAK,1,2025-10-08cal.pdf,MATCHED,,2025K0117,Exact match after removing whitespace
+N250275ZRK,N 250275 ZRK,3,2025-07-16cal.pdf;2025-07-30cal.pdf;2025-09-03cal.pdf,MATCHED,,2024K0344,Exact match after removing whitespace
+N250276ZRK,N 250276 ZRK,1,2025-07-16cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+N250279ZAR,N 250279 ZAR,1,2026-03-04cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023R0353,Core+suffix matches ZAP entry 250279ZAR (project 2023R0353)
+N250284ZRK,N 250284 ZRK,1,2025-10-08cal.pdf,MATCHED,,2021K0450,Exact match after removing whitespace
+N250291ZRQ,N 250291 ZRQ,2,2026-04-29cal.pdf;2026-06-03cal.pdf,MATCHED,,2024Q0164,Exact match after removing whitespace
+N250296ZRX,N 250296 ZRX,2,2025-07-16cal.pdf;2025-07-30cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2025X0262,Core+suffix matches ZAP entry 250296ZRX (project 2025X0262)
+N250301ZRM,N 250301 ZRM,2,2025-09-03cal.pdf;2025-10-08cal.pdf,MATCHED,,2024M0432,Exact match after removing whitespace
+N250307ZRM,N 250307 ZRM,2,2026-01-07cal.pdf;2026-01-21cal.pdf,MATCHED,,2023M0452,Exact match after removing whitespace
+N250310HIM,N 250310 HIM,1,2025-07-16cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+N250311HIM,N 250311 HIM,1,2025-07-16cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+N250320ZRR,N 250320 ZRR,3,2026-01-07cal.pdf;2026-01-21cal.pdf;2026-03-04cal.pdf,MATCHED,,2023R0189,Exact match after removing whitespace
+N250330ZRQ,N 250330 ZRQ,2,2026-07-29cal.pdf;2026-08-26cal.pdf,MATCHED,,2024Q0219,Exact match after removing whitespace
+N250333ZRK,N 250333 ZRK,2,2025-11-05cal.pdf;2025-12-03cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+N260001ZAR,N 260001 ZAR,1,2026-01-21cal.pdf,MATCHED,,2025R0286,Exact match after removing whitespace
+N260011PXX,N 260011 PXX,1,2025-09-03cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+N260014ZRM,N 260014 ZRM,1,2026-04-01cal.pdf,MATCHED,,2024M0244,Exact match after removing whitespace
+N260019PXK,N 260019 PXK,1,2025-12-03cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+N260028ZRK,N 260028 ZRK,2,2025-12-03cal.pdf;2026-01-07cal.pdf,MATCHED,,2023K0261,Exact match after removing whitespace
+N260039ZRK,N 260039 ZRK,1,2025-11-05cal.pdf,MATCHED,,2025K0295,Exact match after removing whitespace
+N260045HNQ,N 260045 HNQ,1,2025-10-08cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2022Q0198,Core+suffix matches ZAP entry 260045HNQ (project 2022Q0198)
+N260046ZAR,N 260046 ZAR,1,2026-01-21cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024R0359,Core+suffix matches ZAP entry 260046ZAR (project 2024R0359)
+N260047ZCR,N 260047 ZCR,1,2026-01-21cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024R0359,Core+suffix matches ZAP entry 260047ZCR (project 2024R0359)
+N260049ZRK,N 260049 ZRK,2,2026-03-04cal.pdf;2026-04-01cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2025K0219,Core+suffix matches ZAP entry 260049ZRK (project 2025K0219)
+N260054ZAR,N 260054 ZAR,1,2026-01-07cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023R0457,Core+suffix matches ZAP entry 260054ZAR (project 2023R0457)
+N260058ZAR,N 260058 ZAR,1,2026-07-01cal.pdf,MATCHED,,2024R0137,Exact match after removing whitespace
+N260059ZAR,N 260059 ZAR,1,2026-07-01cal.pdf,MATCHED,,2024R0137,Exact match after removing whitespace
+N260062ZRM,N 260062 ZRM,1,2026-04-01cal.pdf,MATCHED,,2023M0213,Exact match after removing whitespace
+N260074BDK,N 260074 BDK,1,2025-10-08cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2026K0149,Core+suffix matches ZAP entry 260074BDK (project 2026K0149)
+N260077HIM,N 260077 HIM,1,2025-10-08cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+N260078HIM,N 260078 HIM,1,2025-10-08cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+N260079HIM,N 260079 HIM,1,2025-10-08cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+N260080HIM,N 260080 HIM,1,2025-10-08cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+N260081HIM,N 260081 HIM,1,2025-10-08cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+N260084ZAR,N 260084 ZAR,1,2026-01-07cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024R0319,Core+suffix matches ZAP entry 260084ZAR (project 2024R0319)
+N260085ZAR,N 260085 ZAR,1,2026-01-07cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024R0319,Core+suffix matches ZAP entry 260085ZAR (project 2024R0319)
+N260088ZRK,N 260088 ZRK,1,2026-07-01cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024K0240,Core+suffix matches ZAP entry 260088ZRK (project 2024K0240)
+N260106ZRK,N 260106 ZRK,1,2026-03-04cal.pdf,MATCHED,,2024K0358,Exact match after removing whitespace
+N260116ZRK,N 260116 ZRK,2,2026-10-28cal.pdf;2026-12-02cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024K0274,Core+suffix matches ZAP entry 260116ZRK (project 2024K0274)
+N260117ZAR,N 260117 ZAR,1,2026-06-03cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+N260133ZRK,N 260133 ZRK,2,2026-10-28cal.pdf;2026-12-02cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024K0369,Core+suffix matches ZAP entry 260133ZRK (project 2024K0369)
+N260136ZRK,N 260136 ZRK,2,2026-07-01cal.pdf;2026-07-29cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024K0196,Core+suffix matches ZAP entry 260136ZRK (project 2024K0196)
+N260141ZAK,N 260141 ZAK,1,2026-04-01cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+N260145ZAK,N 260145 ZAK,1,2026-04-01cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+N260148ZRQ,N 260148 ZRQ,2,2026-06-03cal.pdf;2026-07-01cal.pdf,MATCHED,,2025Q0142,Exact match after removing whitespace
+N260150ZRK,N 260150 ZRK,2,2026-06-03cal.pdf;2026-07-01cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024K0286,Core+suffix matches ZAP entry 260150ZRK (project 2024K0286)
+N260156ZRQ,N 260156 ZRQ,2,2026-04-29cal.pdf;2026-06-03cal.pdf,MATCHED,,2022Q0449,Exact match after removing whitespace
+N260163ZRK,N 260163 ZRK,1,2026-04-29cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2025K0154,Core+suffix matches ZAP entry 260163ZRK (project 2025K0154)
+N260168ZCR,N 260168 ZCR,1,2026-06-03cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2025R0440,Core+suffix matches ZAP entry 260168ZCR (project 2025R0440)
+N260170ZRR,N 260170 ZRR,1,2026-04-01cal.pdf,MATCHED,,2024R0300,Exact match after removing whitespace
+N260172ZRQ,N 260172 ZRQ,1,2026-06-03cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2025Q0155,Core+suffix matches ZAP entry 260172ZRQ (project 2025Q0155)
+N260176ZAR,N 260176 ZAR,1,2026-06-03cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2025R0320,Core+suffix matches ZAP entry 260176ZAR (project 2025R0320)
+N260177ZAR,N 260177 ZAR,1,2026-06-03cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2025R0320,Core+suffix matches ZAP entry 260177ZAR (project 2025R0320)
+N260178ZCR,N 260178 ZCR,1,2026-06-03cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2025R0320,Core+suffix matches ZAP entry 260178ZCR (project 2025R0320)
+N260181CMR,N 260181 CMR,1,2026-09-23cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2026R0189,Core+suffix matches ZAP entry 260181CMR (project 2026R0189)
+N260182ZAM,N 260182 ZAM,1,2026-04-29cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2025M0291,Core+suffix matches ZAP entry 260182ZAM (project 2025M0291)
+N260183ZAM,N 260183 ZAM,1,2026-04-29cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2025M0291,Core+suffix matches ZAP entry 260183ZAM (project 2025M0291)
+N260185ZRQ,N 260185 ZRQ,1,2026-07-29cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023Q0450,Core+suffix matches ZAP entry 260185ZRQ (project 2023Q0450)
+N260187ZRQ,N 260187 ZRQ,1,2026-07-01cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2025Q0247,Core+suffix matches ZAP entry 260187ZRQ (project 2025Q0247)
+N260209HKK,N 260209 HKK,2,2026-01-07cal.pdf;2026-01-21cal.pdf,MATCHED,,2026K0289,Exact match after removing whitespace
+N260210HKK,N 260210 HKK,2,2026-01-07cal.pdf;2026-01-21cal.pdf,MATCHED,,2026K0290,Exact match after removing whitespace
+N260211ZRM,N 260211 ZRM,1,2026-08-26cal.pdf,MATCHED,,2024M0193,Exact match after removing whitespace
+N260220ZCR,N 260220 ZCR,1,2026-07-01cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2025R0285,Core+suffix matches ZAP entry 260220ZCR (project 2025R0285)
+N260221ZAR,N 260221 ZAR,1,2026-07-01cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2025R0285,Core+suffix matches ZAP entry 260221ZAR (project 2025R0285)
+N260222ZAR,N 260222 ZAR,1,2026-07-01cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2025R0285,Core+suffix matches ZAP entry 260222ZAR (project 2025R0285)
+N260223ZAR,N 260223 ZAR,1,2026-07-01cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2025R0285,Core+suffix matches ZAP entry 260223ZAR (project 2025R0285)
+N260224ZAR,N 260224 ZAR,1,2026-07-01cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2025R0285,Core+suffix matches ZAP entry 260224ZAR (project 2025R0285)
+N260225ZAR,N 260225 ZAR,1,2026-07-01cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2025R0285,Core+suffix matches ZAP entry 260225ZAR (project 2025R0285)
+N260231ZRQ,N 260231 ZRQ,1,2026-12-02cal.pdf,MATCHED,,2024Q0325,Exact match after removing whitespace
+N260235ZRQ,N 260235 ZRQ,2,2026-07-29cal.pdf;2026-08-26cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024Q0292,Core+suffix matches ZAP entry 260235ZRQ (project 2024Q0292)
+N260239ZRK,N 260239 ZRK,1,2026-07-01cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2025K0284,Core+suffix matches ZAP entry 260239ZRK (project 2025K0284)
+N260242CMR,N 260242 CMR,1,2026-09-23cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2026R0189,Core+suffix matches ZAP entry 260242CMR (project 2026R0189)
+N260242ZMR,N 260242 ZMR,1,2026-09-23cal.pdf,UNMATCHED,different_suffix,2026R0189,6-digit core matches ZAP entry with different suffix: 260242CMR (project 2026R0189)
+N260247ZRK,N 260247 ZRK,1,2026-12-02cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024K0233,Core+suffix matches ZAP entry 260247ZRK (project 2024K0233)
+N260258ZAK,N 260258 ZAK,1,2026-06-03cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2025K0419,Core+suffix matches ZAP entry 260258ZAK (project 2025K0419)
+N260263ZRQ,N 260263 ZRQ,2,2026-10-28cal.pdf;2026-12-02cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2023Q0211,Core+suffix matches ZAP entry 260263ZRQ (project 2023Q0211)
+N260268ZRQ,N 260268 ZRQ,2,2026-10-28cal.pdf;2026-12-02cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2025Q0304,Core+suffix matches ZAP entry 260268ZRQ (project 2025Q0304)
+N260278ZAX,N 260278 ZAX,1,2026-06-03cal.pdf,MATCHED,,2026X0130,Exact match after removing whitespace
+N260279ZCX,N 260279 ZCX,1,2026-06-03cal.pdf,MATCHED,,2026X0130,Exact match after removing whitespace
+N260283ZRM,N 260283 ZRM,1,2026-10-28cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2025M0395,Core+suffix matches ZAP entry 260283ZRM (project 2025M0395)
+N260285PXK,N 260285 PXK,1,2026-04-01cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+N260289ZAX,N 260289 ZAX,1,2026-06-03cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024X0436,Core+suffix matches ZAP entry 260289ZAX (project 2024X0436)
+N260290ZAX,N 260290 ZAX,1,2026-06-03cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2024X0436,Core+suffix matches ZAP entry 260290ZAX (project 2024X0436)
+N260291ZAR,N 260291 ZAR,1,2026-07-01cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2026R0166,Core+suffix matches ZAP entry 260291ZAR (project 2026R0166)
+N260292ZAR,N 260292 ZAR,1,2026-07-01cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2026R0166,Core+suffix matches ZAP entry 260292ZAR (project 2026R0166)
+N260293ZAR,N 260293 ZAR,1,2026-07-01cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2026R0166,Core+suffix matches ZAP entry 260293ZAR (project 2026R0166)
+N260294ZCR,N 260294 ZCR,1,2026-07-01cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2026R0166,Core+suffix matches ZAP entry 260294ZCR (project 2026R0166)
+N260310ZCR,N 260310 ZCR,1,2026-12-02cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+N260316ZRK,N 260316 ZRK,1,2026-10-28cal.pdf,MATCHED,,2022K0416,Exact match after removing whitespace
+N260318ZAR,N 260318 ZAR,1,2026-07-01cal.pdf,MATCHED,,2026R0137,Exact match after removing whitespace
+N260319ZAR,N 260319 ZAR,1,2026-07-01cal.pdf,MATCHED,,2026R0137,Exact match after removing whitespace
+N260334ZRM,N 260334 ZRM,1,2026-12-02cal.pdf,MATCHED,,2025M0360,Exact match after removing whitespace
+N260338HIM,N 260338 HIM,1,2026-06-03cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+N260339HIM,N 260339 HIM,1,2026-06-03cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+N260340HIK,N 260340 HIK,1,2026-06-03cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+N260349ZRQ,N 260349 ZRQ,2,2026-10-28cal.pdf;2026-12-02cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2025Q0331,Core+suffix matches ZAP entry 260349ZRQ (project 2025Q0331)
+N260362ZRR,N 260362 ZRR,3,2026-07-29cal.pdf;2026-08-26cal.pdf;2026-09-23cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2026R0319,Core+suffix matches ZAP entry 260362ZRR (project 2026R0319)
+N260378CMR,N 260378 CMR,1,2026-09-23cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2026R0468,Core+suffix matches ZAP entry 260378CMR (project 2026R0468)
+N260379CMR,N 260379 CMR,1,2026-09-23cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2026R0468,Core+suffix matches ZAP entry 260379CMR (project 2026R0468)
+N260385ZRM,N 260385 ZRM,1,2026-12-02cal.pdf,UNMATCHED,project_not_in_zap,,"No matching ULURP number, prefix-variant, or 6-digit core in zap_projects.csv"
+N260392CMR,N 260392 CMR,1,2026-09-23cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2026R0468,Core+suffix matches ZAP entry 260392CMR (project 2026R0468)
+N260396ZRK,N 260396 ZRK,1,2026-10-28cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2026K0233,Core+suffix matches ZAP entry 260396ZRK (project 2026K0233)
+N260410ZRK,N 260410 ZRK,1,2026-12-02cal.pdf,MATCHED,,2026K0123,Exact match after removing whitespace
+N270144BDK,N 270144 BDK,1,2026-12-02cal.pdf,UNMATCHED,format_difference_prefix_mismatch,2027K0210,Core+suffix matches ZAP entry 270144BDK (project 2027K0210)

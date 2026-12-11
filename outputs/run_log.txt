@@ -1,0 +1,144 @@
+# Run Log — Local Government Data Intelligence Tracker (NYC)
+# Working Directory: C:\Users\rashm\Downloads\Local Government Data Intelligence Tracker
+
+[2026-12-11T13:33:50+05:30] CMD: Get-ChildItem -Force
+  RESULT: Listed root files: City_Record_Online.csv (508,401,745 B), nyc_pluto_26v3_csv/ (dir + zip), PLUTOChangeFile26v3/ (dir + zip; ignored per instructions), zapprojectbbls_20261109csv.zip (1,791,380 B), zapprojects_datadictionary.xlsx (180,951 B).
+  NOTE/WARNING: nyc-gov-data-tracker.zip not present in workspace; ZAP Project Data CSV not present in workspace.
+
+[2026-12-11T13:33:59+05:30] CMD: python --version; Get-ChildItem nyc_pluto_26v3_csv; New-Item -ItemType Directory -Force -Path outputs, scripts | Out-Null
+  RESULT: Python 3.12.0; pluto_26v3.csv (435,494,596 B), pluto_datadictionary.pdf, pluto_readme.pdf; created outputs/ and scripts/.
+
+[2026-12-11T13:34:10+05:30] CMD: Expand-Archive -Path zapprojectbbls_20261109csv.zip -DestinationPath zapprojectbbls_20261109csv -Force; Get-ChildItem zapprojectbbls_20261109csv; python -m venv .venv
+  RESULT: Extracted zap_projectbbls.csv (11,652,792 B) and zapprojectbbls_datadictionary.xlsx (176,469 B); created .venv.
+
+[2026-12-11T13:34:45+05:30] CMD: .\.venv\Scripts\python.exe -m pip install --upgrade pip; .\.venv\Scripts\python.exe -m pip install requests beautifulsoup4 pandas pdfplumber openpyxl
+  RESULT: Exit 0. Installed requests==2.34.2, beautifulsoup4==4.15.0, pandas==3.1.2, pdfplumber==0.11.11, openpyxl==3.1.5 (plus dependencies).
+
+[2026-12-11T13:37:00+05:30] CMD: .\.venv\Scripts\python.exe -c "...check versions and xlsx data dictionaries..."
+  RESULT: Exit 0. Recorded exact Python (3.12.0) and library versions.
+  WARNING: openpyxl UserWarning: Data Validation extension is not supported and will be removed (on zapprojects_datadictionary.xlsx).
+
+[2026-12-11T13:35:24+05:30] CMD: Get-Content -Path City_Record_Online.csv -TotalCount 3; ... zap_projectbbls.csv ...; ... pluto_26v3.csv ...
+  RESULT: Inspected real column headers and first 2 data rows for all 3 CSVs before writing any processing code.
+
+[2026-12-11T13:37:37+05:30] CMD: .\.venv\Scripts\python.exe scripts/probe_sources.py
+  RESULT: Exit 0. Probed 12 candidate NYC URLs politely (robots.txt + 2.5s delay).
+  FINDINGS/ERRORS:
+    - HTTP 404 on https://www.nyc.gov/site/planning/about/calendar.page
+    - HTTP 404 on https://www.nyc.gov/site/bsa/public-hearings/upcoming-hearings.page
+    - possible_js_shell (0 links) on commission-meetings.page, dwn-zap.page, dwn-pluto-mappluto.page
+    - Static HTML PDFs confirmed on lpc_hearings (8 PDFs), bk_cb1 (10 PDFs), crol_portal (1 PDF).
+
+[2026-12-11T13:38:31+05:30] CMD: .\.venv\Scripts\python.exe -c "...inspect robots.txt and CPC/BSA pages..."
+  RESULT: Exit 0. www.nyc.gov/robots.txt (Disallow: /html/misc/); confirmed bsa/index.page and upcoming-hearing-info.page expose static PDF links.
+
+[2026-12-11T13:39:10+05:30] CMD: .\.venv\Scripts\python.exe -c "...list links on content/planning/pages/calendar and bsa/public-hearings..."
+  RESULT: Exit 0.
+
+[2026-12-11T13:39:32+05:30] CMD: .\.venv\Scripts\python.exe -c "...check 2026-calendar-archive and bsa/index.page..."
+  RESULT: Exit 0. Confirmed 2026-calendar-archive has 0 static <main> body links.
+
+[2026-12-11T13:39:47+05:30] CMD: .\.venv\Scripts\python.exe -c "...inspect 2026-calendar-archive and upcoming-hearing-info.page..."
+  RESULT: Exit 0. Confirmed upcoming-hearing-info.page has 4 PDFs; 2026-calendar-archive is 15,438-byte boilerplate shell.
+
+[2026-12-11T13:40:02+05:30] CMD: .\.venv\Scripts\python.exe -c "...inspect scripts in 2026-calendar-archive..."
+  RESULT: Exit 0. Confirmed client-side JS content loading via /assets/home/js/content-api/content-loader.js.
+
+[2026-12-11T13:08:13Z..13:10:39Z] CMD: .\.venv\Scripts\python.exe -u scripts/profile_datasets.py
+  RESULT: Exit 0. Streamed in 50,000-row chunks:
+    - city_record: 1,122,889 rows, 37 cols, 0 exact dups (52.14s)
+    - zap_bbl: 136,006 rows, 10 cols, 17 exact dups (2.04s)
+    - pluto: 858,312 rows, 99 cols, 0 exact dups (88.78s)
+    - ZAP Project Data CSV candidates: [] (missing).
+
+[2026-12-11T13:40:50+05:30] CMD: .\.venv\Scripts\python.exe -u scripts/crosscheck_bbl_pluto.py
+  RESULT: Exit 0 (8.5s). PLUTO float_trailing_zeros=858,312; ZAP vs PLUTO row match=119,190/136,006 (87.6358%), unique match=88,893/101,579 (87.5112%).
+
+[2026-12-11T13:41:13+05:30] CMD: .\.venv\Scripts\python.exe -u scripts/crosscheck_city_record.py
+  RESULT: Exit 0 (20.23s). Audited 1,122,889 rows: 0 duplicate RequestIDs, 983,098 StartDate>EndDate, 477 CPC hearings, 401 BSA hearings, 97 sentinel DueDates, 0 missing months.
+
+[2026-12-11T13:42:07+05:30] CMD: .\.venv\Scripts\python.exe -u tracker.py  (Run 1 - baseline)
+  RESULT: Exit 0 (08:12:09Z..08:13:20Z). 14 sources checked, 24 documents cataloged, 5 PDFs downloaded to downloaded_pdfs/, 7 tracker flags (5 JS_ONLY_SOURCE, 2 HTTP_404).
+
+[2026-12-11T13:43:19+05:30] CMD: .\.venv\Scripts\python.exe -u scripts/audit_extra_anomalies.py
+  RESULT: Exit 0. Found 290 validated=True rows with empty BBL, 49,068 empty validated flags, 101,180 PLUTO appbbl float suffixes, 361 lotarea=0.
+
+[2026-12-11T13:43:34+05:30] CMD: .\.venv\Scripts\python.exe -u scripts/parse_pdfs_ulurp.py
+  RESULT: Exit 0. Parsed 5 PDFs with pdfplumber: 0 ULURP numbers (CPC pages JS-only), 14 BSA dockets, 16 LPC dockets; ZAP cross-check skipped (missing ZAP Project Data CSV).
+
+[2026-12-11T13:45:02+05:30] CMD: Get-Date -Format o; Copy-Item -Path tracker.py -Destination scripts/tracker.py -Force
+  RESULT: Exit 0. Copied tracker.py into scripts/ for complete runnable script archive.
+
+[2026-12-11T13:45:11+05:30] CMD: Get-ChildItem outputs | Select-Object Name, Length | Format-Table -AutoSize
+  RESULT: Exit 0. Verified all output files are well under 1 MB (largest 49,581 B).
+
+[2026-12-11T13:47:24+05:30] CMD: .\.venv\Scripts\python.exe -u tracker.py  (Run 2 - change detection)
+  RESULT: Exit 0 (08:17:26Z..08:18:13Z, ~5 minutes after Run 1 start). 14 sources checked, 24 documents cataloged, 0 changes detected (all 14 sources UNCHANGED).
+
+[2026-12-11T13:48:17+05:30] CMD: .\.venv\Scripts\python.exe -u scripts/generate_qa_and_summary.py
+  RESULT: Exit 0. Generated outputs/qa_report_2026-12-11.md, outputs/flags.csv (19 flags), and outputs/run_summary.json.
+
+[2026-12-11T14:00:47+05:30] CMD: .\.venv\Scripts\python.exe -u scripts/build_chart_data_and_metrics.py
+  RESULT: Exit 0. Generated 5 chart CSVs under outputs/charts/ (flags_by_type.csv [14 rows], source_status.csv [14 rows], crosscheck_match_rates.csv [6 rows], cityrecord_notices_by_month.csv [161 rows], null_rates_top10.csv [10 rows]) and verified exact metrics for outputs/REPORT_INPUTS.md (105 lines).
+
+# === PHASE 2: COMPLETION, HYPOTHESIS TESTS, ULURP CROSS-CHECK, AND MONITORING ===
+
+[2026-12-11T14:09:40+05:30] CMD: Get-ChildItem PLUTOChangeFile26v3; where.exe tesseract; pip install holidays playwright
+  RESULT: Exit 0. Installed holidays==0.110, playwright==1.66.0; confirmed C:\Program Files\Tesseract-OCR\tesseract.exe present.
+
+[2026-12-11T14:10:16+05:30] CMD: Inspect PLUTOChangeFile26v3/plutochangefile_readme.pdf & DCP content-config.js / content-loader.js
+  RESULT: Exit 0. Discovered official endpoints apps.nyc.gov/content-api/v1/content/planning/...
+
+[2026-12-11T14:10:34+05:30] CMD: .\.venv\Scripts\python.exe -u scripts/fetch_zap_and_meta.py
+  RESULT: Exit 0. Downloaded zap_projects.csv (9,237,218 B), Socrata metadata dg92-zbpx and hgx4-8ukb, and catalog searches (DTM Condo/Sub/Air, PAD).
+
+[2026-12-11T14:11:05+05:30] CMD: pip install pytesseract; playwright install chromium
+  RESULT: Exit 0. Installed pytesseract==0.3.13, Chromium v1259 + headless shell.
+
+[2026-12-11T14:12:11+05:30] CMD: .\.venv\Scripts\python.exe -u scripts/profile_datasets.py zap_projects
+  RESULT: Exit 0 (1.49s). zap_projects: 33,014 rows, 35 cols, 0 exact dups; identified project_id and ulurp_numbers columns.
+
+[2026-12-11T14:13:34+05:30] CMD: Inspect calendar.js & past-meetings.js; fetch dcp_calendar.json (142 items) and dcp_disposition_sheets.json (2,114 items)
+  RESULT: Exit 0. Discovered 68 candidate 2024-2026 YYYY-MM-DDcal.pdf URLs.
+
+[2026-12-11T14:15:51+05:30] CMD: Copy-Item tracker.py scripts/tracker.py -Force; .\.venv\Scripts\python.exe -u tracker.py --mode daily  (Run 3)
+  RESULT: Exit 0 (08:45:53Z..08:49:47Z). 13 active sources, 2 retired STALE_SOURCE_URLs, 121 docs (date_precision applied), 49 doc link checks (0 broken), 0 changes on existing sources.
+
+[2026-12-11T14:17:00+05:30] CMD: .\.venv\Scripts\python.exe -u scripts/test_5a_cityrecord_dates.py; .\.venv\Scripts\python.exe -u scripts/test_5c_holidays.py
+  RESULT: Exit 0. 5a CONFIRMED (983,223/983,223 verbatim Effective Date match); 5c CONFIRMED (79/79 holidays: 72 US Federal, 7 NY State).
+
+[2026-12-11T14:17:38+05:30] CMD: .\.venv\Scripts\python.exe -u scripts/test_5d_zap_contradictions.py; .\.venv\Scripts\python.exe -u scripts/test_5f_agency_norm.py
+  RESULT: Exit 0. 5d PARTLY EXPLAINED (49,068 & 1,131 in 2018 LUCATS migration; 161/290 in 3 BID/property projects); 5f CONFIRMED (313 -> 262 agencies, -16.29%).
+
+[2026-12-11T14:19:01+05:30] CMD: .\.venv\Scripts\python.exe -u scripts/test_5b_unmatched_bbls.py
+  RESULT: Exit 0. 5b PARTLY EXPLAINED: 6,163/16,816 (36.65%) explained (4,995 condo/unit, 1,153 empty, 12 PLUTO removed, 3 sub/air); 9,989/10,653 remainder in active PLUTO blocks.
+
+[2026-12-11T14:19:56+05:30] CMD: .\.venv\Scripts\python.exe -u scripts/task2_cpc_pdfs_and_ulurp.py  (Attempt 1)
+  ERROR: Exit 1 on 10th PDF (2024-09-11cal.pdf) with requests.exceptions.ConnectionError / ReadTimeoutError at timeout=30. Cached 68/68 HEAD=200 checks and first 9 PDFs.
+
+[2026-12-11T14:20:31+05:30] CMD: .\.venv\Scripts\python.exe -u scripts/test_5e_playwright_dcp.py; .\.venv\Scripts\python.exe -u scripts/task3d_date_validation.py
+  RESULT: Exit 0. Playwright headless got HTTP 403 Access Denied on 5/5 DCP HTML pages (Akamai WAF); 30-doc date validation passed at 27/30 (90.0%).
+
+[2026-12-11T14:21:50+05:30] CMD: .\.venv\Scripts\python.exe -u scripts/finalize_5e_dcp_evidence.py
+  RESULT: Exit 0. Verified 6/6 official DCP backend content/JSON APIs return HTTP 200.
+
+[2026-12-11T14:27:00+05:30] CMD: .\.venv\Scripts\python.exe -u tracker.py --mode daily  (Run 4)
+  RESULT: Exit 0 (08:57:00Z..09:00:14Z, >7m after Run 3). 13 active sources, 121 docs, 49 link checks (0 broken), 0 changes.
+
+[2026-12-11T14:27:00+05:30] CMD: .\.venv\Scripts\python.exe -u scripts/task2_cpc_pdfs_and_ulurp.py  (Attempt 2 with timeout=90 + 3x retry)
+  RESULT: Exit 0. Processed 36/36 PDFs (0 image-only), 1,636 mentions, 598 unique ULURPs, 172/598 (28.7625%) exact match; unmatched: 340 prefix mismatch, 82 not in ZAP, 4 diff suffix; CPC cadence median 14.0d.
+
+[2026-12-11T14:32:52+05:30] CMD: .\.venv\Scripts\python.exe -u scripts/extract_2027_calendar_cadence.py
+  RESULT: Exit 0. Extracted 42 BSA 2027 dates (median 1.0d, mean 8.22d) and 41 LPC 2027 dates (median 7.0d, mean 8.57d).
+
+[2026-12-11T14:33:30+05:30] CMD: Move-Item outputs/socrata_dtm_*.csv cache/ -Force
+  RESULT: Exit 0. Moved 8.3 MB Socrata DTM cache out of outputs/ to keep outputs/ compact.
+
+[2026-12-11T14:35:41+05:30] CMD: .\.venv\Scripts\python.exe -u tracker.py --mode daily  (Run 5)
+  RESULT: Exit 0 (09:05:41Z..09:08:46Z, >5m after Run 4). 13 active sources, 121 docs, 49 link checks (0 broken), 0 changes.
+
+[2026-12-11T14:38:53+05:30] CMD: .\.venv\Scripts\python.exe -u scripts/generate_qa_and_summary.py; .\.venv\Scripts\python.exe -u scripts/build_chart_data_and_metrics.py
+  RESULT: Exit 0. Regenerated run_summary.json, qa_report_2026-12-11.md, flags.csv (19), profile_overview.json, and all 10 chart CSVs.
+
+[2026-12-11T14:39:27+05:30] CMD: .\.venv\Scripts\python.exe -u scripts/verify_numbers.py
+  RESULT: Exit 0. VERIFICATION PASSED: 16/16 assertions matched exactly.

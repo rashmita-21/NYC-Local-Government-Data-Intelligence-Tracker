@@ -1,0 +1,460 @@
+{
+  "generated_at_utc": "2026-12-11T09:08:57.902900+00:00",
+  "environment": {
+    "python_version": "3.12.0",
+    "os": "nt",
+    "packages": {
+      "requests": "2.34.2",
+      "beautifulsoup4": "4.15.0",
+      "pandas": "3.1.2",
+      "pdfplumber": "0.11.11",
+      "openpyxl": "3.1.5",
+      "holidays": "0.110",
+      "playwright": "1.66.0",
+      "pytesseract": "5.5.0.20241111"
+    }
+  },
+  "tracker": {
+    "active_sources_total": 13,
+    "retired_sources_total": 2,
+    "sources_verified_yes": 13,
+    "sources_http_200": 13,
+    "sources_js_only": 5,
+    "stale_source_urls": 2,
+    "doc_links_checked_latest": 49,
+    "broken_doc_links_latest": 0,
+    "documents_cataloged_latest_run": 121,
+    "unique_documents_in_db": 121,
+    "catalog_date_precision_counts": {
+      "day": 106,
+      "year": 5,
+      "none": 10
+    },
+    "date_validation_30_docs": {
+      "sample_size": 30,
+      "correct_count": 27,
+      "accuracy_pct": 90.0
+    },
+    "runs": [
+      {
+        "run_id": 1,
+        "started_at": "2026-12-11T08:12:09.228754+00:00",
+        "finished_at": "2026-12-11T08:13:20.510376+00:00",
+        "sources_checked": 14,
+        "docs_found": 24,
+        "changes_detected": 0
+      },
+      {
+        "run_id": 2,
+        "started_at": "2026-12-11T08:17:26.198443+00:00",
+        "finished_at": "2026-12-11T08:18:13.889276+00:00",
+        "sources_checked": 14,
+        "docs_found": 24,
+        "changes_detected": 0
+      },
+      {
+        "run_id": 3,
+        "started_at": "2026-12-11T08:45:53.813830+00:00",
+        "finished_at": "2026-12-11T08:49:47.234153+00:00",
+        "sources_checked": 13,
+        "docs_found": 121,
+        "changes_detected": 0
+      },
+      {
+        "run_id": 4,
+        "started_at": "2026-12-11T08:57:00.508709+00:00",
+        "finished_at": "2026-12-11T09:00:14.949076+00:00",
+        "sources_checked": 13,
+        "docs_found": 121,
+        "changes_detected": 0
+      },
+      {
+        "run_id": 5,
+        "started_at": "2026-12-11T09:05:41.475684+00:00",
+        "finished_at": "2026-12-11T09:08:46.611793+00:00",
+        "sources_checked": 13,
+        "docs_found": 121,
+        "changes_detected": 0
+      }
+    ],
+    "change_events_count": 15
+  },
+  "datasets": {
+    "city_record": {
+      "row_count": 1122889,
+      "column_count": 37,
+      "file_size_bytes": 508401745,
+      "exact_duplicate_rows": 0,
+      "key_duplicate_rows": 0,
+      "start_date_range": [
+        "2003-01-02T00:00:00",
+        "2026-12-10T00:00:00"
+      ],
+      "profiling_seconds": 52.14
+    },
+    "zap_projects": {
+      "row_count": 33014,
+      "column_count": 35,
+      "file_size_bytes": 9237218,
+      "exact_duplicate_rows": 0,
+      "key_duplicate_rows": 0,
+      "certified_referred_range": [
+        "1970-04-21T00:00:00",
+        "2026-10-05T00:00:00"
+      ],
+      "completed_date_range": [
+        "1976-07-19T00:00:00",
+        "2026-10-08T00:00:00"
+      ],
+      "profiling_seconds": 1.49
+    },
+    "zap_bbl": {
+      "row_count": 136006,
+      "column_count": 10,
+      "file_size_bytes": 11652792,
+      "exact_duplicate_rows": 17,
+      "key_duplicate_rows": 8181,
+      "validated_date_range": [
+        "2018-04-10T04:00:00+00:00",
+        "2026-10-30T18:42:08+00:00"
+      ],
+      "profiling_seconds": 2.04
+    },
+    "pluto": {
+      "row_count": 858312,
+      "column_count": 99,
+      "file_size_bytes": 435494596,
+      "exact_duplicate_rows": 0,
+      "key_duplicate_rows": 0,
+      "appdate_range": [
+        "1984-12-05T00:00:00",
+        "2026-10-23T00:00:00"
+      ],
+      "profiling_seconds": 88.78
+    }
+  },
+  "crosschecks": {
+    "ulurp_vs_zap": {
+      "candidate_urls": 68,
+      "confirmed_http_200_urls": 68,
+      "pdfs_processed": 36,
+      "image_only_pdfs_count": 0,
+      "ocr_applied_pdfs_count": 0,
+      "total_ulurp_mentions_extracted": 1636,
+      "unique_ulurps_extracted": 598,
+      "matched_count": 172,
+      "unmatched_count": 426,
+      "match_rate_pct": 28.7625,
+      "unmatched_categories": {
+        "format_difference_prefix_mismatch": 340,
+        "project_not_in_zap": 82,
+        "different_suffix": 4
+      },
+      "cadence": {
+        "cpc_confirmed_2024_2026": {
+          "count": 68,
+          "intervals_count": 67,
+          "min_days": 14,
+          "p25_days": 14.0,
+          "median_days": 14.0,
+          "mean_days": 16.09,
+          "p75_days": 14.0,
+          "max_days": 35,
+          "all_intervals_days": [
+            21,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            21,
+            14,
+            21,
+            21,
+            14,
+            14,
+            35,
+            14,
+            28,
+            14,
+            14,
+            21,
+            14,
+            14,
+            14,
+            28,
+            14,
+            14,
+            14,
+            14,
+            21,
+            14,
+            21,
+            14,
+            14,
+            14,
+            14,
+            14,
+            21,
+            14,
+            28,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            21,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            21,
+            21,
+            14,
+            14
+          ]
+        },
+        "bsa_posted_doc_dates": {
+          "count": 4,
+          "intervals_count": 3,
+          "min_days": 106,
+          "p25_days": 140.0,
+          "median_days": 174.0,
+          "mean_days": 550.67,
+          "p75_days": 773.0,
+          "max_days": 1372,
+          "all_intervals_days": [
+            106,
+            1372,
+            174
+          ]
+        },
+        "bsa_2027_calendar_dates": {
+          "count": 42,
+          "intervals_count": 41,
+          "min_days": 1,
+          "p25_days": 1.0,
+          "median_days": 1.0,
+          "mean_days": 8.22,
+          "p75_days": 13.0,
+          "max_days": 34,
+          "all_intervals_days": [
+            1,
+            13,
+            1,
+            13,
+            1,
+            13,
+            1,
+            13,
+            1,
+            27,
+            1,
+            13,
+            1,
+            13,
+            1,
+            13,
+            1,
+            20,
+            1,
+            6,
+            1,
+            27,
+            1,
+            13,
+            1,
+            13,
+            1,
+            34,
+            1,
+            13,
+            1,
+            20,
+            1,
+            20,
+            1,
+            13,
+            1,
+            13,
+            1,
+            6,
+            1
+          ]
+        },
+        "lpc_posted_doc_dates": {
+          "count": 1,
+          "intervals_count": 0,
+          "min_days": null,
+          "p25_days": null,
+          "median_days": null,
+          "mean_days": null,
+          "p75_days": null,
+          "max_days": null
+        },
+        "lpc_2027_calendar_dates": {
+          "count": 41,
+          "intervals_count": 40,
+          "min_days": 1,
+          "p25_days": 6.0,
+          "median_days": 7.0,
+          "mean_days": 8.57,
+          "p75_days": 13.25,
+          "max_days": 28,
+          "all_intervals_days": [
+            7,
+            2,
+            7,
+            5,
+            2,
+            5,
+            2,
+            5,
+            9,
+            5,
+            6,
+            1,
+            13,
+            1,
+            7,
+            6,
+            8,
+            7,
+            14,
+            7,
+            14,
+            7,
+            14,
+            7,
+            14,
+            14,
+            7,
+            7,
+            14,
+            7,
+            28,
+            7,
+            7,
+            7,
+            14,
+            7,
+            14,
+            7,
+            21,
+            7
+          ]
+        },
+        "city_record_monthly_hearings": {
+          "months_covered": 161,
+          "cpc_min_per_month": 0,
+          "cpc_median_per_month": 3.0,
+          "cpc_mean_per_month": 2.96,
+          "cpc_max_per_month": 10,
+          "bsa_min_per_month": 0,
+          "bsa_median_per_month": 2.0,
+          "bsa_mean_per_month": 2.49,
+          "bsa_max_per_month": 7
+        }
+      }
+    },
+    "zap_bbl_vs_pluto": {
+      "row_match_all": {
+        "numerator": 119190,
+        "denominator": 136006,
+        "rate_pct": 87.6358
+      },
+      "row_match_valid_format": {
+        "numerator": 119190,
+        "denominator": 134853,
+        "rate_pct": 88.3851
+      },
+      "row_match_validated_true": {
+        "numerator": 81826,
+        "denominator": 84943,
+        "rate_pct": 96.3305
+      },
+      "row_match_validated_false_or_empty": {
+        "numerator": 37364,
+        "denominator": 51063,
+        "rate_pct": 73.1724
+      },
+      "unique_bbl_match": {
+        "numerator": 88893,
+        "denominator": 101579,
+        "rate_pct": 87.5112
+      },
+      "unmatched_breakdown": {
+        "condo_unit_or_billing_lot": 4995,
+        "empty_or_invalid_bbl_in_zap": 1153,
+        "unexplained_remainder_block_in_pluto": 9989,
+        "unexplained_remainder_block_missing": 664,
+        "pluto_removed_or_merged_lot": 12,
+        "subterranean_or_air_lot": 3
+      },
+      "elapsed_seconds": 8.5
+    },
+    "city_record_audit": {
+      "raw_unique_agencies": 313,
+      "normalized_unique_agencies": 262,
+      "unique_sections": 9,
+      "cpc_public_hearing_notices": 477,
+      "bsa_public_hearing_notices": 401,
+      "start_gt_end_total": 983098,
+      "sentinel_duedate_count": 97,
+      "missing_months_count": 0,
+      "missing_weekdays_2020_2026_classified": {
+        "US_Federal_Holiday": 72,
+        "NY_State_Holiday": 7
+      },
+      "elapsed_seconds": 20.23
+    }
+  },
+  "hypothesis_verdicts": {
+    "5a_cityrecord_startdate_gt_enddate": "CONFIRMED: EndDate stores Effective Date (not notice end date) in Changes in Personnel. 983223/983223 (100.0%) Changes in Personnel rows with 'Effective Date:' match EndDate verbatim, and 983096/983223 (99.9871%) have StartDate > EndDate vs 2/139666 (0.0014%) across all other 8 sections.",
+    "5b_unmatched_zap_bbls": "PARTLY EXPLAINED: 6163/16816 (36.65%) unmatched rows are explained by empty BBLs (1153), PLUTO 26v3 removed/merged records (12), condo unit/billing lots (4995), and subterranean/air lots (3); 10653/16816 (63.35%) remain unexplained by those tables, of which 9989/10653 (93.77%) share an active tax block in PLUTO 26v3 (indicating lot-level renumbering/merger prior to 26v3) and 9949/10653 (93.39%) belong to pre-2018 projects.",
+    "5c_missing_weekdays_holidays": "CONFIRMED: 100% (79/79) of missing weekdays are US Federal (72) or NY State (7) holidays.",
+    "5d_zap_validated_contradictions": "PARTLY EXPLAINED: (1) Among 290 rows with validated=True & empty BBL, 289/290 exist in zap_projects (mostly active/completed Non-ULURP/ULURP projects filed in recent years where unverified_block/lot exist [290/290] but BBL lookup failed/was omitted); (2) Among 1132 rows with validated=False & non-empty BBL, 1130/1132 exist in zap_projects; (3) Among 49068 rows with empty validated flag, {'2018': 49068} validated_dates cluster heavily in 2018-2020 legacy/LUCATS migration records.",
+    "5e_js_only_dcp_pages": "PARTLY EXPLAINED / BLOCKED IN HEADLESS CHROMIUM: (1) Static HTTP requests return HTTP 200 JS-only shells (0 doc links, content-loader.js); (2) Headless Playwright Chromium is REJECTED/BLOCKED with HTTP 403 'Access Denied' on all 5/5 DCP HTML pages (Akamai WAF); (3) Official DCP backend feeds referenced by content-loader.js and calendar.js return HTTP 200 with live content (calendar.json=142 items, disposition-sheets.json=2,114 items, participate-and-comment=36,261 chars). Manual verification step: open the 5 DCP URLs in an interactive desktop browser to inspect rendered HTML past WAF.",
+    "5f_agency_name_fragmentation": "CONFIRMED: 313 raw AgencyName strings collapse into 262 normalized agencies (-51 variants, 16.29% reduction) across 47 multi-variant agency groups."
+  },
+  "flags": {
+    "total_flags": 19,
+    "by_severity": {
+      "medium": 7,
+      "high": 10,
+      "low": 2
+    },
+    "by_type": {
+      "STALE_SOURCE_URL": 2,
+      "JS_ONLY_SOURCE": 5,
+      "UNMATCHED_ULURP_NUMBER": 1,
+      "DATE_ORDER_INVERSION": 1,
+      "SENTINEL_OR_FUTURE_DUEDATE": 1,
+      "MISSING_HEARING_METADATA": 1,
+      "AGENCY_NAME_FRAGMENTATION": 1,
+      "SCHEMA_TYPO_AND_EMPTY_COLS": 1,
+      "FLOAT_FORMATTED_BBL_ID": 1,
+      "EMPTY_COLUMNS_AND_ZERO_LOTAREA": 1,
+      "UNMATCHED_BBL_IN_PLUTO": 1,
+      "INCONSISTENT_VALIDATED_FLAG": 1,
+      "DUPLICATE_PROJECT_BBL_AND_EXACT_DUPS": 1,
+      "UNPADDED_BLOCK_LOT_FIELDS": 1
+    }
+  }
+}

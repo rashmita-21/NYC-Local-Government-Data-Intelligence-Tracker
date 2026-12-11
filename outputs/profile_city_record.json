@@ -1,0 +1,625 @@
+{
+  "dataset": "city_record",
+  "path": "City_Record_Online.csv",
+  "exists": true,
+  "file_size_bytes": 508401745,
+  "row_count": 1122889,
+  "column_count": 37,
+  "columns": [
+    {
+      "column": "RequestID",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "int",
+      "sample_type_counts": {
+        "int": 46000
+      },
+      "null_or_empty_count": 0,
+      "null_or_empty_pct": 0.0
+    },
+    {
+      "column": "StartDate",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 46000
+      },
+      "null_or_empty_count": 0,
+      "null_or_empty_pct": 0.0
+    },
+    {
+      "column": "EndDate",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 46000
+      },
+      "null_or_empty_count": 0,
+      "null_or_empty_pct": 0.0
+    },
+    {
+      "column": "AgencyName",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 46000
+      },
+      "null_or_empty_count": 0,
+      "null_or_empty_pct": 0.0
+    },
+    {
+      "column": "TypeOfNoticeDescription",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 41825
+      },
+      "null_or_empty_count": 983223,
+      "null_or_empty_pct": 87.5619
+    },
+    {
+      "column": "CategoryDescription",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 35923
+      },
+      "null_or_empty_count": 1016373,
+      "null_or_empty_pct": 90.5141
+    },
+    {
+      "column": "ShortTitle",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 46000
+      },
+      "null_or_empty_count": 0,
+      "null_or_empty_pct": 0.0
+    },
+    {
+      "column": "SelectionMethodDescription",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 35878
+      },
+      "null_or_empty_count": 1016626,
+      "null_or_empty_pct": 90.5366
+    },
+    {
+      "column": "SectionName",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 46000
+      },
+      "null_or_empty_count": 0,
+      "null_or_empty_pct": 0.0
+    },
+    {
+      "column": "SpecialCaseReasonDescription",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 24190
+      },
+      "null_or_empty_count": 1097749,
+      "null_or_empty_pct": 97.7611
+    },
+    {
+      "column": "PIN",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "mixed/str",
+      "sample_type_counts": {
+        "str": 27455,
+        "int": 8212,
+        "float": 1
+      },
+      "null_or_empty_count": 1017508,
+      "null_or_empty_pct": 90.6152
+    },
+    {
+      "column": "DueDate",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 30153
+      },
+      "null_or_empty_count": 1070922,
+      "null_or_empty_pct": 95.372
+    },
+    {
+      "column": "AddressToRequest",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 29062
+      },
+      "null_or_empty_count": 1073061,
+      "null_or_empty_pct": 95.5625
+    },
+    {
+      "column": "ContactName",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 32767
+      },
+      "null_or_empty_count": 1065301,
+      "null_or_empty_pct": 94.8714
+    },
+    {
+      "column": "ContactPhone",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "mixed/str",
+      "sample_type_counts": {
+        "int": 26056,
+        "str": 5688
+      },
+      "null_or_empty_count": 1042889,
+      "null_or_empty_pct": 92.8755
+    },
+    {
+      "column": "Email",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 31611
+      },
+      "null_or_empty_count": 1081352,
+      "null_or_empty_pct": 96.3009
+    },
+    {
+      "column": "ContractAmount",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "float",
+      "sample_type_counts": {
+        "float": 29487
+      },
+      "null_or_empty_count": 1061898,
+      "null_or_empty_pct": 94.5684
+    },
+    {
+      "column": "ContactFax",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "int",
+      "sample_type_counts": {
+        "int": 12135
+      },
+      "null_or_empty_count": 1110754,
+      "null_or_empty_pct": 98.9193
+    },
+    {
+      "column": "AdditionalDescription1",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 46000
+      },
+      "null_or_empty_count": 50290,
+      "null_or_empty_pct": 4.4786
+    },
+    {
+      "column": "AdditionalDesctription2",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 328
+      },
+      "null_or_empty_count": 1122561,
+      "null_or_empty_pct": 99.9708
+    },
+    {
+      "column": "AdditionalDescription3",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 51
+      },
+      "null_or_empty_count": 1122838,
+      "null_or_empty_pct": 99.9955
+    },
+    {
+      "column": "OtherInfo1",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "mixed/str",
+      "sample_type_counts": {
+        "str": 25548,
+        "int": 5
+      },
+      "null_or_empty_count": 1094174,
+      "null_or_empty_pct": 97.4428
+    },
+    {
+      "column": "OtherInfo2",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "empty",
+      "sample_type_counts": {},
+      "null_or_empty_count": 1122889,
+      "null_or_empty_pct": 100.0
+    },
+    {
+      "column": "OtherInfo3",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "empty",
+      "sample_type_counts": {},
+      "null_or_empty_count": 1122889,
+      "null_or_empty_pct": 100.0
+    },
+    {
+      "column": "VendorName",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 29286
+      },
+      "null_or_empty_count": 1070108,
+      "null_or_empty_pct": 95.2995
+    },
+    {
+      "column": "VendorAddress",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "mixed/str",
+      "sample_type_counts": {
+        "str": 29284,
+        "int": 1
+      },
+      "null_or_empty_count": 1070106,
+      "null_or_empty_pct": 95.2994
+    },
+    {
+      "column": "Printout1",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 29015
+      },
+      "null_or_empty_count": 1051921,
+      "null_or_empty_pct": 93.6799
+    },
+    {
+      "column": "Printout2",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "empty",
+      "sample_type_counts": {},
+      "null_or_empty_count": 1122889,
+      "null_or_empty_pct": 100.0
+    },
+    {
+      "column": "Printout3",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "empty",
+      "sample_type_counts": {},
+      "null_or_empty_count": 1122889,
+      "null_or_empty_pct": 100.0
+    },
+    {
+      "column": "DocumentLinks",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 7249
+      },
+      "null_or_empty_count": 1106539,
+      "null_or_empty_pct": 98.5439
+    },
+    {
+      "column": "EventDate",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 16827
+      },
+      "null_or_empty_count": 1105489,
+      "null_or_empty_pct": 98.4504
+    },
+    {
+      "column": "EventBuildingName",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 1737
+      },
+      "null_or_empty_count": 1121152,
+      "null_or_empty_pct": 99.8453
+    },
+    {
+      "column": "EventStreetAddress1",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "mixed/str",
+      "sample_type_counts": {
+        "str": 14580,
+        "int": 2
+      },
+      "null_or_empty_count": 1106386,
+      "null_or_empty_pct": 98.5303
+    },
+    {
+      "column": "EventStreetAddress2",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "mixed/str",
+      "sample_type_counts": {
+        "str": 5450,
+        "int": 3
+      },
+      "null_or_empty_count": 1117436,
+      "null_or_empty_pct": 99.5144
+    },
+    {
+      "column": "EventCity",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "mixed/str",
+      "sample_type_counts": {
+        "str": 7984,
+        "int": 2
+      },
+      "null_or_empty_count": 1114903,
+      "null_or_empty_pct": 99.2888
+    },
+    {
+      "column": "EventStateCode",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 7986
+      },
+      "null_or_empty_count": 1114903,
+      "null_or_empty_pct": 99.2888
+    },
+    {
+      "column": "EventZipCode",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "mixed/str",
+      "sample_type_counts": {
+        "int": 7976,
+        "str": 10
+      },
+      "null_or_empty_count": 1114903,
+      "null_or_empty_pct": 99.2888
+    }
+  ],
+  "exact_duplicate_rows": 0,
+  "key_columns": [
+    "RequestID"
+  ],
+  "key_duplicate_rows_non_empty": 0,
+  "unique_non_empty_keys": 1122889,
+  "date_ranges": {
+    "StartDate": {
+      "min": "2003-01-02T00:00:00",
+      "max": "2026-12-10T00:00:00",
+      "valid_count": 1122889,
+      "invalid_count": 0
+    },
+    "EndDate": {
+      "min": "2000-01-01T00:00:00",
+      "max": "2027-05-03T00:00:00",
+      "valid_count": 1122889,
+      "invalid_count": 0
+    },
+    "DueDate": {
+      "min": "2003-01-09T00:00:00",
+      "max": "9999-09-19T16:00:00",
+      "valid_count": 51967,
+      "invalid_count": 0
+    },
+    "EventDate": {
+      "min": "2013-08-27T19:00:00",
+      "max": "2027-12-08T09:30:00",
+      "valid_count": 17400,
+      "invalid_count": 0
+    }
+  },
+  "categorical_value_counts": {
+    "SectionName": {
+      "unique_count": 9,
+      "top_20": [
+        {
+          "value": "Changes in Personnel",
+          "count": 983223
+        },
+        {
+          "value": "Procurement",
+          "count": 106512
+        },
+        {
+          "value": "Contract Award Hearings",
+          "count": 10510
+        },
+        {
+          "value": "Public Hearings and Meetings",
+          "count": 9147
+        },
+        {
+          "value": "Special Materials",
+          "count": 8433
+        },
+        {
+          "value": "Agency Rules",
+          "count": 3123
+        },
+        {
+          "value": "Public Comment on Contract Awards",
+          "count": 1538
+        },
+        {
+          "value": "Property Disposition",
+          "count": 244
+        },
+        {
+          "value": "Court Notices",
+          "count": 159
+        }
+      ]
+    },
+    "AgencyName": {
+      "unique_count": 313,
+      "top_20": [
+        {
+          "value": "BOARD OF ELECTION POLL WORKERS",
+          "count": 279416
+        },
+        {
+          "value": "POLICE DEPARTMENT",
+          "count": 119074
+        },
+        {
+          "value": "DEPARTMENT OF EDUCATION ADMIN",
+          "count": 72560
+        },
+        {
+          "value": "DEPT OF PARKS & RECREATION",
+          "count": 52282
+        },
+        {
+          "value": "FIRE DEPARTMENT",
+          "count": 49986
+        },
+        {
+          "value": "DEPARTMENT OF SANITATION",
+          "count": 41287
+        },
+        {
+          "value": "HRA/DEPT OF SOCIAL SERVICES",
+          "count": 34505
+        },
+        {
+          "value": "DEPT OF HEALTH/MENTAL HYGIENE",
+          "count": 26982
+        },
+        {
+          "value": "DEPARTMENT OF CORRECTION",
+          "count": 26886
+        },
+        {
+          "value": "Citywide Administrative Services",
+          "count": 22463
+        },
+        {
+          "value": "DEPT OF ENVIRONMENT PROTECTION",
+          "count": 19611
+        },
+        {
+          "value": "DEPARTMENT OF TRANSPORTATION",
+          "count": 18547
+        },
+        {
+          "value": "COMMUNITY COLLEGE (MANHATTAN)",
+          "count": 17758
+        },
+        {
+          "value": "COMMUNITY COLLEGE (LAGUARDIA)",
+          "count": 11952
+        },
+        {
+          "value": "DEPT OF CITYWIDE ADMIN SVCS",
+          "count": 10555
+        },
+        {
+          "value": "HOUSING PRESERVATION & DVLPMNT",
+          "count": 9797
+        },
+        {
+          "value": "COMMUNITY COLLEGE (KINGSBORO)",
+          "count": 9695
+        },
+        {
+          "value": "DISTRICT ATTORNEY-MANHATTAN",
+          "count": 9365
+        },
+        {
+          "value": "COMMUNITY COLLEGE (BRONX)",
+          "count": 8948
+        },
+        {
+          "value": "DEPT. OF HOMELESS SERVICES",
+          "count": 8776
+        }
+      ]
+    },
+    "TypeOfNoticeDescription": {
+      "unique_count": 11,
+      "top_20": [
+        {
+          "value": "<EMPTY>",
+          "count": 983223
+        },
+        {
+          "value": "Award",
+          "count": 54193
+        },
+        {
+          "value": "Solicitation",
+          "count": 45383
+        },
+        {
+          "value": "Public Hearings",
+          "count": 15457
+        },
+        {
+          "value": "Notice",
+          "count": 14068
+        },
+        {
+          "value": "Intent to Award",
+          "count": 6642
+        },
+        {
+          "value": "Meeting",
+          "count": 2659
+        },
+        {
+          "value": "Public Comment",
+          "count": 917
+        },
+        {
+          "value": "Vendor List",
+          "count": 294
+        },
+        {
+          "value": "Sale",
+          "count": 52
+        },
+        {
+          "value": "Intent to Negotiate",
+          "count": 1
+        }
+      ]
+    },
+    "CategoryDescription": {
+      "unique_count": 7,
+      "top_20": [
+        {
+          "value": "<EMPTY>",
+          "count": 1016373
+        },
+        {
+          "value": "Goods",
+          "count": 28136
+        },
+        {
+          "value": "Services (other than human services)",
+          "count": 23169
+        },
+        {
+          "value": "Human Services/Client Services",
+          "count": 20448
+        },
+        {
+          "value": "Construction/Construction Services",
+          "count": 17908
+        },
+        {
+          "value": "Goods and Services",
+          "count": 11432
+        },
+        {
+          "value": "Construction Related Services",
+          "count": 5423
+        }
+      ]
+    }
+  },
+  "sample_file": "outputs/sample_city_record.csv",
+  "elapsed_seconds": 52.14
+}

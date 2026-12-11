@@ -1,0 +1,235 @@
+{
+  "validated_true_empty_bbl": {
+    "count": 290,
+    "in_zap_projects_count": 289,
+    "project_status_top10": {
+      "Complete": 271,
+      "Active": 10,
+      "Terminated-Applicant Unresponsive": 4,
+      "Withdrawn-Other": 3,
+      "On-Hold": 1,
+      "<NOT_IN_ZAP_PROJECTS>": 1
+    },
+    "applicant_type_top10": {
+      "Other Public Agency": 196,
+      "Private": 55,
+      "DCP": 38,
+      "<NOT_IN_ZAP_PROJECTS>": 1
+    },
+    "ulurp_non_counts": {
+      "Non-ULURP": 164,
+      "ULURP": 125,
+      "<NOT_IN_ZAP_PROJECTS>": 1
+    },
+    "validated_year_top10": {
+      "2024": 93,
+      "2018": 79,
+      "2020": 36,
+      "2021": 20,
+      "2019": 18,
+      "2023": 17,
+      "2022": 11,
+      "2026": 8,
+      "2025": 8
+    },
+    "app_filed_year_top10": {
+      "<EMPTY>": 108,
+      "2024": 85,
+      "2020": 30,
+      "2023": 18,
+      "2025": 16,
+      "2021": 13,
+      "2022": 9,
+      "2026": 7,
+      "2019": 3,
+      "2018": 1
+    },
+    "unverified_block_nonempty": 290,
+    "unverified_lot_nonempty": 290
+  },
+  "validated_true_empty_bbl_unverified_lot_top10": {
+    "1": 14,
+    "26": 7,
+    "30": 6,
+    "13": 5,
+    "21": 5,
+    "14": 5,
+    "31": 5,
+    "22": 5,
+    "3": 5,
+    "15": 4
+  },
+  "validated_true_empty_bbl_top_projects": {
+    "2024Q0254": 73,
+    "P1986K0855": 62,
+    "2021M0260": 26,
+    "2018K0382": 9,
+    "2023Q0251": 8,
+    "2026K0149": 5,
+    "2025M0253": 5,
+    "2020M0408": 5,
+    "2022R0404": 4,
+    "2023Q0381": 4
+  },
+  "validated_true_empty_bbl_top_project_details": [
+    {
+      "project_id": "P1986K0855",
+      "project_name": "C-O-P",
+      "project_brief": "DISPOSITION OF CITY-OWNED PROPERTY, 45 PARCELS."
+    },
+    {
+      "project_id": "2018K0382",
+      "project_name": "Gowanus Neighborhood Plan",
+      "project_brief": "The Gowanus Neighborhood Plan is a shared, long-term vision for a thriving neighborhood. It looks to identify strategies for an equitable, resilient and sustainable Gowanus, with more local jobs and housing. The Plan supports community goals like cleanup of the Gowanus Canal and surrounding area, creating permanently affordable housing and diverse job opportunities and building and supporting schools, parks and other community resources and infrastructure."
+    },
+    {
+      "project_id": "2024Q0254",
+      "project_name": "Long Island City BID Expansion",
+      "project_brief": "An application from the Small Business Services (SBS) on behalf of the Long Island City Business Improvement District (BID) to modify the existing plan and expand the BID in Community Districts 1 and 2 of Queens."
+    },
+    {
+      "project_id": "2023Q0251",
+      "project_name": "Willets Point Phase II",
+      "project_brief": "Co-applicants Queens Development Group, LLC, City Football Stadium Group, LLC and the New York City Economic Development Corporation request a series of land use actions to facilitate a 2 million square-foot mixed-use development that would consist of 1,400 units of 100 percent affordable housing, local retail, a 250-room hotel, a 25,000-seat soccer stadium and approximately 2.8 acres of publicly-accessible open space at multiple sites in the Willets Point Special District, CD 7, Queens."
+    },
+    {
+      "project_id": "2021M0260",
+      "project_name": "Flatiron BID Expansion",
+      "project_brief": "An application from the Small Business Services (SBS) on behalf of the Flatiron Business Improvement District (BID) to modify the existing plan and expand the BID in Community Districts 4 and 5 of Manhattan."
+    }
+  ],
+  "validated_false_nonempty_bbl": {
+    "count": 1132,
+    "in_zap_projects_count": 1130,
+    "project_status_top10": {
+      "Complete": 1015,
+      "Withdrawn-Other": 83,
+      "On-Hold": 10,
+      "Terminated-Applicant Unresponsive": 10,
+      "Terminated": 8,
+      "Active": 4,
+      "<NOT_IN_ZAP_PROJECTS>": 2
+    },
+    "applicant_type_top10": {
+      "Private": 766,
+      "Other Public Agency": 334,
+      "DCP": 26,
+      "": 4,
+      "<NOT_IN_ZAP_PROJECTS>": 2
+    },
+    "ulurp_non_counts": {
+      "ULURP": 602,
+      "Non-ULURP": 527,
+      "<NOT_IN_ZAP_PROJECTS>": 2,
+      "": 1
+    },
+    "validated_year_top10": {
+      "2018": 1131,
+      "<EMPTY>": 1
+    },
+    "app_filed_year_top10": {
+      "<EMPTY>": 1122,
+      "2022": 10
+    },
+    "unverified_block_nonempty": 1107,
+    "unverified_lot_nonempty": 1092
+  },
+  "validated_empty_nonempty_bbl": {
+    "count": 49068,
+    "in_zap_projects_count": 49068,
+    "project_status_top10": {
+      "Complete": 43868,
+      "Withdrawn-Other": 3721,
+      "Terminated": 1288,
+      "On-Hold": 91,
+      "Terminated-Applicant Unresponsive": 66,
+      "Active": 33,
+      "Record Closed": 1
+    },
+    "applicant_type_top10": {
+      "Private": 29660,
+      "Other Public Agency": 15744,
+      "DCP": 1940,
+      "": 1724
+    },
+    "ulurp_non_counts": {
+      "Non-ULURP": 28373,
+      "ULURP": 18906,
+      "": 1789
+    },
+    "validated_year_top10": {
+      "2018": 49068
+    },
+    "app_filed_year_top10": {
+      "<EMPTY>": 49064,
+      "2020": 2,
+      "2017": 1,
+      "2021": 1
+    },
+    "unverified_block_nonempty": 47107,
+    "unverified_lot_nonempty": 44521
+  },
+  "validated_empty_val_years": {
+    "2018": 49068
+  },
+  "validated_empty_app_filed_years": {
+    "2017": 1,
+    "2020": 2,
+    "2021": 1,
+    "<EMPTY>": 49064
+  },
+  "validated_true_nonempty_bbl_baseline": {
+    "count": 84653,
+    "in_zap_projects_count": 84588,
+    "project_status_top10": {
+      "Complete": 78184,
+      "Active": 5178,
+      "On-Hold": 611,
+      "Withdrawn-Other": 465,
+      "<NOT_IN_ZAP_PROJECTS>": 65,
+      "Terminated-Applicant Unresponsive": 63,
+      "Terminated": 45,
+      "Record Closed": 42
+    },
+    "applicant_type_top10": {
+      "DCP": 63275,
+      "Other Public Agency": 15930,
+      "Private": 5382,
+      "<NOT_IN_ZAP_PROJECTS>": 65,
+      "": 1
+    },
+    "ulurp_non_counts": {
+      "Non-ULURP": 54498,
+      "ULURP": 30079,
+      "<NOT_IN_ZAP_PROJECTS>": 65,
+      "ELURP": 10,
+      "": 1
+    },
+    "validated_year_top10": {
+      "2023": 41576,
+      "2019": 15960,
+      "2024": 7217,
+      "2020": 6218,
+      "2021": 3894,
+      "2026": 3868,
+      "2018": 2587,
+      "2025": 2030,
+      "2022": 1303
+    },
+    "app_filed_year_top10": {
+      "2023": 40816,
+      "<EMPTY>": 24149,
+      "2025": 5679,
+      "2026": 4152,
+      "2024": 3930,
+      "2020": 2595,
+      "2021": 1912,
+      "2022": 800,
+      "2019": 432,
+      "2018": 187
+    },
+    "unverified_block_nonempty": 84511,
+    "unverified_lot_nonempty": 84511
+  },
+  "verdict": "PARTLY EXPLAINED: (1) Among 290 rows with validated=True & empty BBL, 289/290 exist in zap_projects (mostly active/completed Non-ULURP/ULURP projects filed in recent years where unverified_block/lot exist [290/290] but BBL lookup failed/was omitted); (2) Among 1132 rows with validated=False & non-empty BBL, 1130/1132 exist in zap_projects; (3) Among 49068 rows with empty validated flag, {'2018': 49068} validated_dates cluster heavily in 2018-2020 legacy/LUCATS migration records."
+}

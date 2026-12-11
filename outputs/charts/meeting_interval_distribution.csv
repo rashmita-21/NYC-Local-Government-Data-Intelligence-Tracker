@@ -1,0 +1,6 @@
+series,dates_count,intervals_count,min_days,p25_days,median_days,mean_days,p75_days,max_days
+CPC_confirmed_2024_2026_meetings,68,67,14.0,14.0,14.0,16.09,14.0,35.0
+BSA_posted_docs,4,3,106.0,140.0,174.0,550.67,773.0,1372.0
+BSA_2027_calendar,42,41,1.0,1.0,1.0,8.22,13.0,34.0
+LPC_posted_docs,1,0,,,,,,
+LPC_2027_calendar,41,40,1.0,6.0,7.0,8.57,13.25,28.0

@@ -1,0 +1,51 @@
+[
+  {
+    "flag_id": "TRK-cpc_calendar_legacy-STALE",
+    "source_or_dataset": "cpc_calendar_legacy",
+    "severity": "medium",
+    "flag_type": "STALE_SOURCE_URL",
+    "details": "Retired source URL returned HTTP 404: https://www.nyc.gov/site/planning/about/calendar.page (replacement: https://www.nyc.gov/content/planning/pages/calendar)"
+  },
+  {
+    "flag_id": "TRK-bsa_upcoming_legacy-STALE",
+    "source_or_dataset": "bsa_upcoming_legacy",
+    "severity": "medium",
+    "flag_type": "STALE_SOURCE_URL",
+    "details": "Retired source URL returned HTTP 404: https://www.nyc.gov/site/bsa/public-hearings/upcoming-hearings.page (replacement: https://www.nyc.gov/site/bsa/public-hearings/upcoming-hearing-info.page)"
+  },
+  {
+    "flag_id": "TRK-cpc_meetings-JSONLY",
+    "source_or_dataset": "cpc_meetings",
+    "severity": "high",
+    "flag_type": "JS_ONLY_SOURCE",
+    "details": "HTTP 200 returned shell with 0 links and 0 doc links (client-side JS rendering): https://www.nyc.gov/site/planning/about/commission-meetings.page"
+  },
+  {
+    "flag_id": "TRK-cpc_calendar_v2-JSONLY",
+    "source_or_dataset": "cpc_calendar_v2",
+    "severity": "high",
+    "flag_type": "JS_ONLY_SOURCE",
+    "details": "HTTP 200 returned shell with 53 links and 0 doc links (client-side JS rendering): https://www.nyc.gov/content/planning/pages/calendar"
+  },
+  {
+    "flag_id": "TRK-cpc_2026_archive-JSONLY",
+    "source_or_dataset": "cpc_2026_archive",
+    "severity": "high",
+    "flag_type": "JS_ONLY_SOURCE",
+    "details": "HTTP 200 returned shell with 53 links and 0 doc links (client-side JS rendering): https://www.nyc.gov/content/planning/pages/commission/2026-calendar-archive"
+  },
+  {
+    "flag_id": "TRK-dcp_zap_download-JSONLY",
+    "source_or_dataset": "dcp_zap_download",
+    "severity": "high",
+    "flag_type": "JS_ONLY_SOURCE",
+    "details": "HTTP 200 returned shell with 0 links and 0 doc links (client-side JS rendering): https://www.nyc.gov/site/planning/data-maps/open-data/dwn-zap.page"
+  },
+  {
+    "flag_id": "TRK-dcp_pluto_download-JSONLY",
+    "source_or_dataset": "dcp_pluto_download",
+    "severity": "high",
+    "flag_type": "JS_ONLY_SOURCE",
+    "details": "HTTP 200 returned shell with 0 links and 0 doc links (client-side JS rendering): https://www.nyc.gov/site/planning/data-maps/open-data/dwn-pluto-mappluto.page"
+  }
+]

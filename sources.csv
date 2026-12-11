@@ -1,0 +1,14 @@
+id,agency,name,url,source_type,verified,notes
+cpc_meetings,NYC Department of City Planning,City Planning Commission Meetings & Dispositions,https://www.nyc.gov/site/planning/about/commission-meetings.page,commission_meetings,yes,Official nyc.gov page; HTTP 200 JS-rendered shell
+cpc_calendar_v2,NYC Department of City Planning,NYC Planning Calendar Portal,https://www.nyc.gov/content/planning/pages/calendar,calendar,yes,Official nyc.gov page; HTTP 200 JS-rendered shell (loads calendar.json)
+cpc_2026_archive,NYC Department of City Planning,CPC 2026 Calendar Archive,https://www.nyc.gov/content/planning/pages/commission/2026-calendar-archive,calendar_archive,yes,Official nyc.gov page; HTTP 200 JS-rendered shell
+dcp_calendar_json,NYC Department of City Planning,DCP Calendar Official JSON Feed,https://www.nyc.gov/assets/planning/json/content/calendar/calendar.json,calendar_api,yes,Official DCP JSON feed backing /content/planning/pages/calendar
+bsa_index,NYC Board of Standards and Appeals,BSA Home & Public Hearing Notices,https://www.nyc.gov/site/bsa/index.page,agency_home,yes,Official nyc.gov page; HTTP 200 static HTML with admin notice PDF
+bsa_upcoming,NYC Board of Standards and Appeals,BSA Upcoming Hearing Info,https://www.nyc.gov/site/bsa/public-hearings/upcoming-hearing-info.page,public_hearings,yes,Official nyc.gov page; HTTP 200 static HTML with hearing lineup and calendar PDFs
+dcas_city_record,NYC DCAS,DCAS The City Record Information,https://www.nyc.gov/site/dcas/about/city-record.page,official_journal,yes,Official nyc.gov page; HTTP 200 static HTML
+crol_portal,NYC DCAS,The City Record Online (CROL) Portal,https://a856-cityrecord.nyc.gov/,portal,yes,Official nyc.gov subdomain; HTTP 200 static HTML with User Guide PDF
+dcp_zap_download,NYC Department of City Planning,DCP ZAP Open Data Download Page,https://www.nyc.gov/site/planning/data-maps/open-data/dwn-zap.page,open_data,yes,Official nyc.gov page; HTTP 200 JS-rendered shell
+dcp_pluto_download,NYC Department of City Planning,DCP PLUTO Open Data Download Page,https://www.nyc.gov/site/planning/data-maps/open-data/dwn-pluto-mappluto.page,open_data,yes,Official nyc.gov page; HTTP 200 JS-rendered shell
+lpc_hearings,NYC Landmarks Preservation Commission,LPC Public Hearings & Meeting Calendar,https://www.nyc.gov/site/lpc/hearings/hearings.page,public_hearings,yes,Added confirmed official NYC source; HTTP 200 static HTML with hearing & calendar PDFs
+bk_cb1,Brooklyn Community Board 1,Brooklyn Community Board 1 Home & Documents,https://www.nyc.gov/site/brooklyncb1/index.page,community_board,yes,Added confirmed official NYC source; HTTP 200 static HTML with CB1 PDFs
+qn_cb1,Queens Community Board 1,Queens Community Board 1 Home,https://www.nyc.gov/site/queenscb1/index.page,community_board,yes,Added confirmed official NYC source; HTTP 200 static HTML

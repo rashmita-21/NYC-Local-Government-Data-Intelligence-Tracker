@@ -1,0 +1,3 @@
+id,agency,url,http_status,flag_type,replacement_url
+cpc_calendar_legacy,NYC Department of City Planning,https://www.nyc.gov/site/planning/about/calendar.page,404,STALE_SOURCE_URL,https://www.nyc.gov/content/planning/pages/calendar
+bsa_upcoming_legacy,NYC Board of Standards and Appeals,https://www.nyc.gov/site/bsa/public-hearings/upcoming-hearings.page,404,STALE_SOURCE_URL,https://www.nyc.gov/site/bsa/public-hearings/upcoming-hearing-info.page

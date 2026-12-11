@@ -1,0 +1,204 @@
+{
+  "dataset": "zap_bbl",
+  "path": "zapprojectbbls_20261109csv/zap_projectbbls.csv",
+  "exists": true,
+  "file_size_bytes": 11652792,
+  "row_count": 136006,
+  "column_count": 10,
+  "columns": [
+    {
+      "column": "project_id",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 6000
+      },
+      "null_or_empty_count": 0,
+      "null_or_empty_pct": 0.0
+    },
+    {
+      "column": "bbl",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "int",
+      "sample_type_counts": {
+        "int": 6000
+      },
+      "null_or_empty_count": 1153,
+      "null_or_empty_pct": 0.8478
+    },
+    {
+      "column": "validated_borough",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 6000
+      },
+      "null_or_empty_count": 291,
+      "null_or_empty_pct": 0.214
+    },
+    {
+      "column": "validated_block",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "int",
+      "sample_type_counts": {
+        "int": 6000
+      },
+      "null_or_empty_count": 291,
+      "null_or_empty_pct": 0.214
+    },
+    {
+      "column": "validated_lot",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "int",
+      "sample_type_counts": {
+        "int": 6000
+      },
+      "null_or_empty_count": 291,
+      "null_or_empty_pct": 0.214
+    },
+    {
+      "column": "validated",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "bool",
+      "sample_type_counts": {
+        "bool": 6000
+      },
+      "null_or_empty_count": 49068,
+      "null_or_empty_pct": 36.0778
+    },
+    {
+      "column": "validated_date",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 6000
+      },
+      "null_or_empty_count": 864,
+      "null_or_empty_pct": 0.6353
+    },
+    {
+      "column": "unverified_borough",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "str",
+      "sample_type_counts": {
+        "str": 6000
+      },
+      "null_or_empty_count": 142,
+      "null_or_empty_pct": 0.1044
+    },
+    {
+      "column": "unverified_block",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "int",
+      "sample_type_counts": {
+        "int": 6000
+      },
+      "null_or_empty_count": 2128,
+      "null_or_empty_pct": 1.5646
+    },
+    {
+      "column": "unverified_lot",
+      "pandas_read_dtype": "str (object)",
+      "inferred_value_type": "int",
+      "sample_type_counts": {
+        "int": 6000
+      },
+      "null_or_empty_count": 4729,
+      "null_or_empty_pct": 3.4771
+    }
+  ],
+  "exact_duplicate_rows": 17,
+  "key_columns": [
+    "project_id",
+    "bbl"
+  ],
+  "key_duplicate_rows_non_empty": 8181,
+  "unique_non_empty_keys": 126672,
+  "date_ranges": {
+    "validated_date": {
+      "min": "2018-04-10T04:00:00+00:00",
+      "max": "2026-10-30T18:42:08+00:00",
+      "valid_count": 135142,
+      "invalid_count": 0
+    }
+  },
+  "categorical_value_counts": {
+    "validated_borough": {
+      "unique_count": 6,
+      "top_20": [
+        {
+          "value": "Staten Island",
+          "count": 56227
+        },
+        {
+          "value": "Brooklyn",
+          "count": 31559
+        },
+        {
+          "value": "Manhattan",
+          "count": 27079
+        },
+        {
+          "value": "Queens",
+          "count": 14908
+        },
+        {
+          "value": "Bronx",
+          "count": 5942
+        },
+        {
+          "value": "<EMPTY>",
+          "count": 291
+        }
+      ]
+    },
+    "validated": {
+      "unique_count": 3,
+      "top_20": [
+        {
+          "value": "True",
+          "count": 84943
+        },
+        {
+          "value": "<EMPTY>",
+          "count": 49068
+        },
+        {
+          "value": "False",
+          "count": 1995
+        }
+      ]
+    },
+    "unverified_borough": {
+      "unique_count": 6,
+      "top_20": [
+        {
+          "value": "Staten Island",
+          "count": 56185
+        },
+        {
+          "value": "Brooklyn",
+          "count": 31659
+        },
+        {
+          "value": "Manhattan",
+          "count": 27135
+        },
+        {
+          "value": "Queens",
+          "count": 14957
+        },
+        {
+          "value": "Bronx",
+          "count": 5928
+        },
+        {
+          "value": "<EMPTY>",
+          "count": 142
+        }
+      ]
+    }
+  },
+  "sample_file": "outputs/sample_zap_bbl.csv",
+  "elapsed_seconds": 2.04
+}

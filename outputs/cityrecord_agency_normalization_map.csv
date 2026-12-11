@@ -1,0 +1,314 @@
+raw_agency_name,normalized_agency,notice_count,group_variant_count
+BOARD OF ELECTION POLL WORKERS,board of election poll workers,279416,1
+POLICE DEPARTMENT,police department,119074,2
+Police Department,police department,1688,2
+DEPARTMENT OF EDUCATION ADMIN,department of education,72560,2
+Education,department of education,3374,2
+DEPT OF PARKS & RECREATION,department of department of parks and recreation,52282,1
+FIRE DEPARTMENT,fire department,49986,2
+Fire Department,fire department,1470,2
+DEPARTMENT OF SANITATION,department of sanitation,41287,2
+Sanitation,department of sanitation,1523,2
+HRA/DEPT OF SOCIAL SERVICES,hra dept of social services,34505,1
+DEPARTMENT OF CORRECTION,department of correction,26886,2
+Correction,department of correction,1503,2
+DEPT OF HEALTH/MENTAL HYGIENE,department of health mental hygiene,26982,1
+Citywide Administrative Services,department of citywide administrative services,22463,1
+DEPARTMENT OF TRANSPORTATION,department of transportation,18547,2
+Transportation,department of transportation,3634,2
+DEPT OF ENVIRONMENT PROTECTION,department of department of environmental protection,19611,1
+COMMUNITY COLLEGE (MANHATTAN),community college (manhattan),17758,1
+ADMIN FOR CHILDREN'S SERVICES,administration for childrens services,6880,5
+Administration for Children's Services,administration for childrens services,4890,5
+ADMIN FOR CHILDREN'S SVCS,administration for childrens services,3987,5
+ADMIN FOR CHILDRENS SVCS,administration for childrens services,1993,5
+ADMIN FOR CHILDRENS SERVICES,administration for childrens services,1,5
+HOUSING PRESERVATION & DVLPMNT,department of housing preservation and development,9797,2
+Housing Preservation and Development,department of housing preservation and development,3871,2
+COMMUNITY COLLEGE (LAGUARDIA),community college (laguardia),11952,1
+DEPT OF CITYWIDE ADMIN SVCS,department of citywide administration services,10555,1
+Design and Construction,department of design and construction,6774,2
+DESIGN AND CONSTRUCTION,department of design and construction,3226,2
+COMMUNITY COLLEGE (KINGSBORO),community college (kingsboro),9695,1
+DISTRICT ATTORNEY-MANHATTAN,district attorney manhattan,9365,1
+COMMUNITY COLLEGE (BRONX),community college (bronx),8948,1
+DEPT. OF HOMELESS SERVICES,department of department of homeless services,8776,1
+DEPARTMENT OF FINANCE,department of finance,7708,2
+Finance,department of finance,992,2
+COMMUNITY COLLEGE (QUEENSBORO),community college (queensboro),8450,1
+DEPARTMENT OF BUILDINGS,department of buildings,7660,2
+Buildings,department of buildings,696,2
+Parks and Recreation,department of parks and recreation,8109,1
+Health and Mental Hygiene,department of health and mental hygiene,7979,1
+Housing Authority,new york city housing authority,7773,1
+LAW DEPARTMENT,law department,7174,2
+Law Department,law department,472,2
+OFFICE OF THE MAYOR,office of the mayor,5153,2
+Office of the Mayor,office of the mayor,2101,2
+DEPARTMENT FOR THE AGING,department for the aging,3738,2
+Aging,department for the aging,2982,2
+DISTRICT ATTORNEY QNS COUNTY,district attorney qns county,6678,1
+COMMUNITY COLLEGE (HOSTOS),community college (hostos),6409,1
+Environmental Protection,environmental protection,6137,1
+BRONX DISTRICT ATTORNEY,bronx district attorney,6045,1
+NYC Health + Hospitals,nyc health + hospitals,5846,1
+Dept. of Social Svcs/Human Resources Administration,department of social services human resources administration,5839,1
+CITY COUNCIL,city council,5000,2
+City Council,city council,445,2
+DISTRICT ATTORNEY KINGS COUNTY,district attorney kings county,5354,2
+District Attorney - Kings County,district attorney kings county,55,2
+DEPT OF INFO TECH & TELECOMM,department of information technology and telecomm,5343,1
+DEPARTMENT OF PROBATION,department of probation,4116,2
+Probation,department of probation,688,2
+Mayor's Office of Contract Services,mayors office of contract services,3391,2
+MAYORS OFFICE OF CONTRACT SVCS,mayors office of contract services,1230,2
+BOARD OF ELECTION,board of election,4100,1
+Youth and Community Development,department of youth and community development,3757,1
+OFFICE OF THE COMPTROLLER,office of the comptroller,3697,1
+TAXI & LIMOUSINE COMMISSION,taxi and limousine commission,3102,2
+Taxi and Limousine Commission,taxi and limousine commission,386,2
+DEPT. OF DESIGN & CONSTRUCTION,department of department of design and construction,3352,1
+DEPT OF YOUTH & COMM DEV SRVS,department of youth and commission development srvs,3243,1
+Homeless Services,department of homeless services,3204,1
+DEPARTMENT OF CITY PLANNING,department of city planning,1948,3
+City Planning,department of city planning,690,3
+City Planning Commission,department of city planning,304,3
+OFFICE OF MANAGEMENT & BUDGET,office of management and budget,2628,2
+OFFICE OF MANAGEMENT AND BUDGET,office of management and budget,7,2
+ADMIN TRIALS AND HEARINGS,administration trials and hearings,2498,1
+GUTTMAN COMMUNITY COLLEGE,guttman community college,2480,1
+School Construction Authority,school construction authority,2358,1
+NYC EMPLOYEES RETIREMENT SYS,nyc employees retirement sys,2266,1
+Information Technology and Telecommunications,information technology and telecommunications,2204,1
+PUBLIC SERVICE CORPS,public service corps,2073,1
+Comptroller,comptroller,1981,1
+TEACHERS RETIREMENT SYSTEM,teachers retirement system,1827,2
+Teachers' Retirement System,teachers retirement system,102,2
+TECHNOLOGY & INNOVATION,technology and innovation,1847,1
+CIVILIAN COMPLAINT REVIEW BD,civilian complaint review bd,1838,1
+CONSUMER AND WORKER PROTECTION,department of consumer and worker protection,909,2
+Consumer and Worker Protection,department of consumer and worker protection,868,2
+FINANCIAL INFO SVCS AGENCY,financial information services agency,1149,2
+Financial Information Services Agency,financial information services agency,550,2
+DEPARTMENT OF BUSINESS SERV.,department of business serv,1675,1
+DEPARTMENT OF INVESTIGATION,department of investigation,1515,2
+Investigation,department of investigation,132,2
+CONSUMER AFFAIRS,consumer affairs,1554,1
+DISTRICT ATTORNEY RICHMOND COU,district attorney richmond county,1481,2
+District Attorney - Richmond County,district attorney richmond county,25,2
+HUNTER COLLEGE HIGH SCHOOL,hunter college high school,1421,1
+Economic Development Corporation,economic development corporation,1333,1
+Human Resources Administration,human resources administration,1209,1
+City University,city university,1190,1
+OFFICE OF EMERGENCY MANAGEMENT,office of emergency management,1134,1
+OFFICE OF LABOR RELATIONS,office of labor relations,706,2
+Office of Labor Relations,office of labor relations,377,2
+Landmarks Preservation Commission,landmarks preservation commission,725,2
+LANDMARKS PRESERVATION COMM,landmarks preservation commission,346,2
+Community Boards,community boards,1066,1
+Small Business Services,department of small business services,1042,1
+CAMPAIGN FINANCE BOARD,campaign finance board,784,2
+Campaign Finance Board,campaign finance board,238,2
+DISTRICT ATTORNEY-SPECIAL NARC,district attorney special narc,1000,1
+Triborough Bridge and Tunnel Authority,triborough bridge and tunnel authority,902,1
+HUMAN RIGHTS COMMISSION,human rights commission,775,1
+PUBLIC ADVOCATE,public advocate,667,2
+Public Advocate,public advocate,4,2
+BOROUGH PRESIDENT-QUEENS,borough president queens,395,2
+Borough President - Queens,borough president queens,266,2
+Employees' Retirement System,employees retirement system,637,1
+Mayor's Office of Criminal Justice,mayors office of criminal justice,620,1
+Board Meetings,board meetings,612,1
+BOROUGH PRESIDENT-BROOKLYN,borough president brooklyn,429,2
+Borough President - Brooklyn,borough president brooklyn,171,2
+Chief Medical Examiner,chief medical examiner,590,1
+CUNY CENTRAL OFFICE,cuny central office,554,1
+Emergency Management,emergency management,541,1
+BUSINESS INTEGRITY COMMISSION,business integrity commission,397,2
+Business Integrity Commission,business integrity commission,121,2
+OFF OF PAYROLL ADMINISTRATION,off of payroll administration,471,1
+Port Authority of New York and New Jersey,port authority of new york and new jersey,460,1
+CULTURAL AFFAIRS,department of cultural affairs,268,2
+Cultural Affairs,department of cultural affairs,156,2
+Board of Standards and Appeals,board of standards and appeals,408,1
+PRESIDENT BOROUGH OF MANHATTAN,president borough of manhattan,398,1
+BOROUGH PRESIDENT-BRONX,borough president bronx,287,2
+Borough President - Bronx,borough president bronx,103,2
+Management and Budget,management and budget,337,1
+INDEPENDENT BUDGET OFFICE,independent budget office,258,2
+Independent Budget Office,independent budget office,47,2
+Brooklyn Navy Yard Development Corp.,brooklyn navy yard development corp,304,1
+BOARD OF CORRECTION,board of correction,152,2
+Board of Correction,board of correction,149,2
+CITY CLERK,city clerk,262,2
+City Clerk,city clerk,36,2
+DEPT OF RECORDS & INFO SERVICE,department of records and information service,295,1
+Administrative Trials and Hearings,administrative trials and hearings,278,1
+Conflicts of Interest Board,conflicts of interest board,152,2
+CONFLICTS OF INTEREST BOARD,conflicts of interest board,117,2
+Board of Elections,board of elections,262,1
+Office of Collective Bargaining,office of collective bargaining,259,1
+Board of Education Retirement System,board of education retirement system,256,1
+TAX COMMISSION,tax commission,235,2
+Tax Commission,tax commission,14,2
+District Attorney - New York County,district attorney new york county,233,1
+BOROUGH PRESIDENT-STATEN IS,borough president staten is,225,1
+OFFICE OF THE ACTUARY,office of the actuary,203,2
+Office of The Actuary,office of the actuary,17,2
+Off Track Betting Corp.,off track betting corp,183,1
+Changes in Personnel,changes in personnel,169,1
+Public Design Commission,public design commission,168,1
+OFFICE OF CRIMINAL JUSTICE,office of criminal justice,163,1
+Rent Guidelines Board,rent guidelines board,158,1
+Supreme Court,supreme court,156,1
+City Record,city record,154,1
+Public Library - Queens,public library queens,147,1
+NYC FIRE PENSION FUND,nyc fire pension fund,140,1
+Environmental Remediation,environmental remediation,133,1
+Borough President - Manhattan,borough president manhattan,130,1
+Franchise and Concession Review Committee,franchise and concession review committee,123,1
+Build NYC Resource Corporation,build nyc resource corporation,119,1
+Industrial Development Agency,industrial development agency,112,1
+OFFICE OF COLLECTIVE BARGAININ,office of collective bargainin,112,1
+NYC DEPT OF VETERANS' SERVICES,nyc dept of veterans services,106,2
+NYC DEPT OF VETERANS SERVICES,nyc dept of veterans services,6,2
+Brooklyn Bridge Park,brooklyn bridge park,103,1
+Environmental Control Board,environmental control board,102,1
+Mayor's Fund to Advance New York City,mayors fund to advance new york city,101,1
+EQUAL EMPLOY PRACTICES COMM,equal employ practices commission,94,1
+PUBLIC ADMINISTRATOR-KINGS,public administrator kings,89,1
+Equal Employment Practices Commission,equal employment practices commission,88,1
+District Attorney - Bronx County,district attorney bronx county,87,1
+Mayor's Office of Environmental Coordination,mayors office of environmental coordination,81,1
+Trust for Governors Island,trust for governors island,79,1
+Payroll Administration,payroll administration,79,1
+Commission on Human Rights,commission on human rights,74,1
+Department Of Employment,department of employment,69,2
+DEPARTMENT OF EMPLOYMENT,department of employment,3,2
+Charter Revision Commission,charter revision commission,69,1
+New York City Police Pension Fund,new york city police pension fund,62,1
+Procurement Policy Board,procurement policy board,61,1
+Civic Engagement Commission,civic engagement commission,61,1
+CIVIL SERVICE COMMISSION,civil service commission,53,2
+Civil Service Commission,civil service commission,7,2
+Juvenile Justice,juvenile justice,60,1
+CRIMINAL JUSTICE COORDINATOR,criminal justice coordinator,46,2
+Criminal Justice Coordinator,criminal justice coordinator,6,2
+PUBLIC ADMINISTRATOR-NEW YORK,public administrator new york,51,1
+Records and Information Services,department of records and information services,51,1
+Hudson River Park Trust,hudson river park trust,46,1
+PUBLIC ADMINISTRATOR-BRONX,public administrator bronx,45,1
+OFFICE OF RACIAL EQUITY,office of racial equity,45,1
+New York City Fire Pension Fund,new york city fire pension fund,41,1
+QUEENS COMMUNITY BOARD #8,queens community board #8,40,1
+MANHATTAN COMMUNITY BOARD #8,manhattan community board #8,39,1
+DISTRICTING COMMISSION,districting commission,24,2
+Districting Commission,districting commission,14,2
+District Attorney - Queens County,district attorney queens county,38,1
+DEPARTMENT OF JUVENILE JUSTICE,department of juvenile justice,36,1
+COMMISSION ON RACIAL EQUITY,commission on racial equity,29,2
+Commission on Racial Equity,commission on racial equity,7,2
+Educational Construction Fund,educational construction fund,27,1
+Veterans' Services,veterans services,27,1
+MANHATTAN COMMUNITY BOARD #10,manhattan community board #10,25,1
+BRONX COMMUNITY BOARD #8,bronx community board #8,24,1
+BRONX COMMUNITY BOARD #7,bronx community board #7,23,1
+Marketing Development Corp,marketing development corp,23,1
+Upper Manhattan Empowerment Zone,upper manhattan empowerment zone,23,1
+QUEENS COMMUNITY BOARD #1,queens community board #1,22,1
+QUEENS COMMUNITY BOARD #7,queens community board #7,22,1
+MANHATTAN COMMUNITY BOARD #6,manhattan community board #6,22,1
+MANHATTAN COMMUNITY BOARD #3,manhattan community board #3,22,1
+Civilian Complaint Review Board,civilian complaint review board,22,1
+BROOKLYN COMMUNITY BOARD #2,brooklyn community board #2,21,1
+BROOKLYN COMMUNITY BOARD #10,brooklyn community board #10,20,1
+PUBLIC ADMINISTRATOR-QUEENS,public administrator queens,20,1
+MANHATTAN COMMUNITY BOARD #5,manhattan community board #5,20,1
+QUEENS COMMUNITY BOARD #9,queens community board #9,20,1
+Mayor's Office of Media and Entertainment,mayors office of media and entertainment,19,1
+ADMIN FOR CHILDREN' SVCS,administration for children services,19,1
+BROOKLYN COMMUNITY BOARD #12,brooklyn community board #12,17,1
+BRONX COMMUNITY BOARD #9,bronx community board #9,17,1
+MANHATTAN COMMUNITY BOARD #7,manhattan community board #7,17,1
+BRONX COMMUNITY BOARD #10,bronx community board #10,17,1
+MANHATTAN COMMUNITY BOARD #11,manhattan community board #11,16,1
+QUEENS COMMUNITY BOARD #3,queens community board #3,16,1
+BRONX COMMUNITY BOARD #2,bronx community board #2,16,1
+QUEENS COMMUNITY BOARD #10,queens community board #10,16,1
+Mayor's Office of Sustainability,mayors office of sustainability,16,1
+QUEENS COMMUNITY BOARD #13,queens community board #13,15,1
+QUEENS COMMUNITY BOARD #4,queens community board #4,15,1
+Office of Court Administration,office of court administration,15,1
+QUEENS COMMUNITY BOARD #11,queens community board #11,14,1
+Loft Board,loft board,14,1
+MANHATTAN COMMUNITY BOARD #1,manhattan community board #1,14,1
+BRONX COMMUNITY BOARD #6,bronx community board #6,14,1
+QUEENS COMMUNITY BOARD #12,queens community board #12,14,1
+STATEN ISLAND COMMUNITY BD #2,staten island community bd #2,14,1
+BRONX COMMUNITY BOARD #5,bronx community board #5,13,1
+BROOKLYN COMMUNITY BOARD #9,brooklyn community board #9,13,1
+BROOKLYN COMMUNITY BOARD #1,brooklyn community board #1,13,1
+Housing and Community Renewal,housing and community renewal,13,1
+Water Board,water board,13,1
+BROOKLYN COMMUNITY BOARD #17,brooklyn community board #17,13,1
+QUEENS COMMUNITY BOARD #14,queens community board #14,12,1
+BROOKLYN COMMUNITY BOARD #14,brooklyn community board #14,12,1
+BRONX COMMUNITY BOARD #12,bronx community board #12,12,1
+BROOKLYN COMMUNITY BOARD #4,brooklyn community board #4,12,1
+BROOKLYN COMMUNITY BOARD #6,brooklyn community board #6,12,1
+NYC Workforce Development Board,nyc workforce development board,12,1
+BROOKLYN COMMUNITY BOARD #13,brooklyn community board #13,11,1
+PUBLIC ADMINISTRATOR-RICHMOND,public administrator richmond,11,1
+BROOKLYN COMMUNITY BOARD #5,brooklyn community board #5,11,1
+BRONX COMMUNITY BOARD #3,bronx community board #3,11,1
+BRONX COMMUNITY BOARD #11,bronx community board #11,10,1
+BROOKLYN COMMUNITY BOARD #18,brooklyn community board #18,10,1
+BROOKLYN COMMUNITY BOARD #3,brooklyn community board #3,10,1
+QUEENS COMMUNITY BOARD #2,queens community board #2,10,1
+Commission to Strengthen Local Democracy,commission to strengthen local democracy,10,1
+MANHATTAN COMMUNITY BOARD #2,manhattan community board #2,10,1
+MANHATTAN COMMUNITY BOARD #12,manhattan community board #12,10,1
+QUEENS COMMUNITY BOARD #6,queens community board #6,10,1
+BROOKLYN COMMUNITY BOARD #15,brooklyn community board #15,10,1
+Battery Park City Authority,battery park city authority,10,1
+NYC & Company,nyc and company,9,1
+MANHATTAN COMMUNITY BOARD #4,manhattan community board #4,9,1
+BRONX COMMUNITY BOARD #4,bronx community board #4,9,1
+STATEN ISLAND COMMUNITY BD #1,staten island community bd #1,9,1
+BROOKLYN COMMUNITY BOARD #16,brooklyn community board #16,9,1
+BRONX COMMUNITY BOARD #1,bronx community board #1,9,1
+MANHATTAN COMMUNITY BOARD #9,manhattan community board #9,9,1
+Mayor's Office of Operations,mayors office of operations,8,1
+BROOKLYN COMMUNITY BOARD #8,brooklyn community board #8,8,1
+Borough Of Manhattan Community College,borough of manhattan community college,7,1
+QUEENS COMMUNITY BOARD #5,queens community board #5,7,1
+Administrative Tax Appeals,administrative tax appeals,7,1
+Borough President - Staten Island,borough president staten island,7,1
+BROOKLYN COMMUNITY BOARD #11,brooklyn community board #11,6,1
+Banking Commission,banking commission,5,1
+STATEN ISLAND COMMUNITY BD #3,staten island community bd #3,5,1
+Public Library - Brooklyn,public library brooklyn,5,1
+Staten Island Rapid Transit Operating Authority,staten island rapid transit operating authority,5,1
+Public Housing Preservation Trust,public housing preservation trust,4,1
+Lower Manhattan Development Corporation,lower manhattan development corporation,4,1
+Empire State Development,empire state development,4,1
+Office of the Special Narcotics Prosecutor,office of the special narcotics prosecutor,3,1
+Public Administrator - Richmond County,public administrator richmond county,3,1
+BROOKLYN COMMUNITY BOARD 4,brooklyn community board 4,2,1
+Office of Special Narcotics Prose,office of special narcotics prose,2,1
+City University Of NY Central Office,city university of ny central office,2,1
+Kingsborough Community College,kingsborough community college,1,1
+Public Administrator - Kings County,public administrator kings county,1,1
+QUEENS COMMUNITY BOARD 5,queens community board 5,1,1
+QUEENS COMMUNITY BOARD 14,queens community board 14,1,1
+BRONX COMMUNITY BOARD 2,bronx community board 2,1,1
+QUEENS COMMUNITY BOARD 2,queens community board 2,1,1
+Mayor's Office of Special Enforcement,mayors office of special enforcement,1,1
+Public Administrator - New York County,public administrator new york county,1,1
+Technology Development Corporation,technology development corporation,1,1
+BROOKLYN COMMUNITY BOARD #7,brooklyn community board #7,1,1
+Commission on Public Information and Communication,commission on public information and communication,1,1
+DEPT OF MH MR AND ALC SVCS,department of mh mr and alc services,1,1
+Public Administrator - Queens County,public administrator queens county,1,1
+BRONX COMMUNITY BOARD 7,bronx community board 7,1,1
+Metropolitan Transportation Authority,metropolitan transportation authority,1,1

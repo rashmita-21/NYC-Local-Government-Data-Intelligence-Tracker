@@ -1,0 +1,102 @@
+{
+  "total_assertions": 16,
+  "all_passed": true,
+  "checks": [
+    {
+      "name": "tracker_runs_count",
+      "passed": true,
+      "val_a": 5,
+      "val_b": 5
+    },
+    {
+      "name": "tracker_unique_docs_db",
+      "passed": true,
+      "val_a": 121,
+      "val_b": 121
+    },
+    {
+      "name": "catalog_rows",
+      "passed": true,
+      "val_a": 121,
+      "val_b": 121
+    },
+    {
+      "name": "catalog_no_fake_jan1_year_only",
+      "passed": true,
+      "val_a": 0,
+      "val_b": 0
+    },
+    {
+      "name": "flags_total",
+      "passed": true,
+      "val_a": 19,
+      "val_b": 19
+    },
+    {
+      "name": "flags_by_type_sum",
+      "passed": true,
+      "val_a": 19,
+      "val_b": 19
+    },
+    {
+      "name": "ulurp_unique_rows",
+      "passed": true,
+      "val_a": 598,
+      "val_b": 598
+    },
+    {
+      "name": "ulurp_matched",
+      "passed": true,
+      "val_a": 172,
+      "val_b": 172
+    },
+    {
+      "name": "ulurp_unmatched",
+      "passed": true,
+      "val_a": 426,
+      "val_b": 426
+    },
+    {
+      "name": "ulurp_unmatched_categorized",
+      "passed": true,
+      "val_a": 426,
+      "val_b": 426
+    },
+    {
+      "name": "bbl_explained_plus_unexplained",
+      "passed": true,
+      "val_a": 16816,
+      "val_b": 16816
+    },
+    {
+      "name": "bbl_total_unmatched",
+      "passed": true,
+      "val_a": 16816,
+      "val_b": 16816
+    },
+    {
+      "name": "5a_effective_match",
+      "passed": true,
+      "val_a": 983223,
+      "val_b": 983223
+    },
+    {
+      "name": "5c_holidays_total",
+      "passed": true,
+      "val_a": 79,
+      "val_b": 79
+    },
+    {
+      "name": "5f_raw_agencies",
+      "passed": true,
+      "val_a": 313,
+      "val_b": 313
+    },
+    {
+      "name": "3d_sample_size",
+      "passed": true,
+      "val_a": 30,
+      "val_b": 30
+    }
+  ]
+}

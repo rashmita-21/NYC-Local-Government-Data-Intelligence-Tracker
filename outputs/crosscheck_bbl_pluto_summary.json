@@ -1,0 +1,72 @@
+{
+  "pluto_total_rows": 858312,
+  "pluto_unique_normalized_bbls": 858312,
+  "pluto_bbl_format_counts": {
+    "float_trailing_zeros": 858312
+  },
+  "pluto_boro_counts": {
+    "4": 324444,
+    "3": 276050,
+    "1": 42550,
+    "5": 125884,
+    "2": 89384
+  },
+  "pluto_bbl_vs_constructed_mismatches": 0,
+  "zap_bbl_total_rows": 136006,
+  "zap_bbl_valid_10digit_rows": 134853,
+  "zap_bbl_format_counts": {
+    "ok": 134853,
+    "null_or_empty": 1153
+  },
+  "zap_validated_flag_counts": {
+    "True": 84943,
+    "False": 1995,
+    "<EMPTY>": 49068
+  },
+  "zap_block_lot_padding_counts": {
+    "unverified_block_unpadded": 124113,
+    "unverified_lot_unpadded": 115370,
+    "validated_block_len_ne_5": 40112,
+    "validated_lot_len_ne_4": 39597
+  },
+  "row_match_all": {
+    "numerator": 119190,
+    "denominator": 136006,
+    "rate_pct": 87.6358
+  },
+  "row_match_valid_format": {
+    "numerator": 119190,
+    "denominator": 134853,
+    "rate_pct": 88.3851
+  },
+  "row_match_validated_true": {
+    "numerator": 81826,
+    "denominator": 84943,
+    "rate_pct": 96.3305
+  },
+  "row_match_validated_false": {
+    "numerator": 37364,
+    "denominator": 51063,
+    "rate_pct": 73.1724
+  },
+  "unique_bbl_match": {
+    "numerator": 88893,
+    "denominator": 101579,
+    "rate_pct": 87.5112
+  },
+  "matched_by_boro": {
+    "2": 4425,
+    "3": 27660,
+    "1": 20524,
+    "5": 53670,
+    "4": 12911
+  },
+  "unmatched_by_boro": {
+    "3": 3900,
+    "4": 1997,
+    "1": 5692,
+    "2": 1517,
+    "5": 2557
+  },
+  "elapsed_seconds": 8.5
+}

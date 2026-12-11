@@ -1,0 +1,401 @@
+{
+  "raw_unique_agency_strings": 313,
+  "normalized_unique_agencies": 262,
+  "reduction_count": 51,
+  "reduction_pct": 16.29,
+  "multi_variant_groups_count": 47,
+  "top_25_multi_variant_groups": [
+    {
+      "normalized_agency": "police department",
+      "variant_count": 2,
+      "total_notices": 120762,
+      "variants": [
+        {
+          "raw_name": "POLICE DEPARTMENT",
+          "count": 119074
+        },
+        {
+          "raw_name": "Police Department",
+          "count": 1688
+        }
+      ]
+    },
+    {
+      "normalized_agency": "department of education",
+      "variant_count": 2,
+      "total_notices": 75934,
+      "variants": [
+        {
+          "raw_name": "DEPARTMENT OF EDUCATION ADMIN",
+          "count": 72560
+        },
+        {
+          "raw_name": "Education",
+          "count": 3374
+        }
+      ]
+    },
+    {
+      "normalized_agency": "fire department",
+      "variant_count": 2,
+      "total_notices": 51456,
+      "variants": [
+        {
+          "raw_name": "FIRE DEPARTMENT",
+          "count": 49986
+        },
+        {
+          "raw_name": "Fire Department",
+          "count": 1470
+        }
+      ]
+    },
+    {
+      "normalized_agency": "department of sanitation",
+      "variant_count": 2,
+      "total_notices": 42810,
+      "variants": [
+        {
+          "raw_name": "DEPARTMENT OF SANITATION",
+          "count": 41287
+        },
+        {
+          "raw_name": "Sanitation",
+          "count": 1523
+        }
+      ]
+    },
+    {
+      "normalized_agency": "department of correction",
+      "variant_count": 2,
+      "total_notices": 28389,
+      "variants": [
+        {
+          "raw_name": "DEPARTMENT OF CORRECTION",
+          "count": 26886
+        },
+        {
+          "raw_name": "Correction",
+          "count": 1503
+        }
+      ]
+    },
+    {
+      "normalized_agency": "department of transportation",
+      "variant_count": 2,
+      "total_notices": 22181,
+      "variants": [
+        {
+          "raw_name": "DEPARTMENT OF TRANSPORTATION",
+          "count": 18547
+        },
+        {
+          "raw_name": "Transportation",
+          "count": 3634
+        }
+      ]
+    },
+    {
+      "normalized_agency": "administration for childrens services",
+      "variant_count": 5,
+      "total_notices": 17751,
+      "variants": [
+        {
+          "raw_name": "ADMIN FOR CHILDREN'S SERVICES",
+          "count": 6880
+        },
+        {
+          "raw_name": "Administration for Children's Services",
+          "count": 4890
+        },
+        {
+          "raw_name": "ADMIN FOR CHILDREN'S SVCS",
+          "count": 3987
+        },
+        {
+          "raw_name": "ADMIN FOR CHILDRENS SVCS",
+          "count": 1993
+        },
+        {
+          "raw_name": "ADMIN FOR CHILDRENS SERVICES",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "normalized_agency": "department of housing preservation and development",
+      "variant_count": 2,
+      "total_notices": 13668,
+      "variants": [
+        {
+          "raw_name": "HOUSING PRESERVATION & DVLPMNT",
+          "count": 9797
+        },
+        {
+          "raw_name": "Housing Preservation and Development",
+          "count": 3871
+        }
+      ]
+    },
+    {
+      "normalized_agency": "department of design and construction",
+      "variant_count": 2,
+      "total_notices": 10000,
+      "variants": [
+        {
+          "raw_name": "Design and Construction",
+          "count": 6774
+        },
+        {
+          "raw_name": "DESIGN AND CONSTRUCTION",
+          "count": 3226
+        }
+      ]
+    },
+    {
+      "normalized_agency": "department of finance",
+      "variant_count": 2,
+      "total_notices": 8700,
+      "variants": [
+        {
+          "raw_name": "DEPARTMENT OF FINANCE",
+          "count": 7708
+        },
+        {
+          "raw_name": "Finance",
+          "count": 992
+        }
+      ]
+    },
+    {
+      "normalized_agency": "department of buildings",
+      "variant_count": 2,
+      "total_notices": 8356,
+      "variants": [
+        {
+          "raw_name": "DEPARTMENT OF BUILDINGS",
+          "count": 7660
+        },
+        {
+          "raw_name": "Buildings",
+          "count": 696
+        }
+      ]
+    },
+    {
+      "normalized_agency": "law department",
+      "variant_count": 2,
+      "total_notices": 7646,
+      "variants": [
+        {
+          "raw_name": "LAW DEPARTMENT",
+          "count": 7174
+        },
+        {
+          "raw_name": "Law Department",
+          "count": 472
+        }
+      ]
+    },
+    {
+      "normalized_agency": "office of the mayor",
+      "variant_count": 2,
+      "total_notices": 7254,
+      "variants": [
+        {
+          "raw_name": "OFFICE OF THE MAYOR",
+          "count": 5153
+        },
+        {
+          "raw_name": "Office of the Mayor",
+          "count": 2101
+        }
+      ]
+    },
+    {
+      "normalized_agency": "department for the aging",
+      "variant_count": 2,
+      "total_notices": 6720,
+      "variants": [
+        {
+          "raw_name": "DEPARTMENT FOR THE AGING",
+          "count": 3738
+        },
+        {
+          "raw_name": "Aging",
+          "count": 2982
+        }
+      ]
+    },
+    {
+      "normalized_agency": "city council",
+      "variant_count": 2,
+      "total_notices": 5445,
+      "variants": [
+        {
+          "raw_name": "CITY COUNCIL",
+          "count": 5000
+        },
+        {
+          "raw_name": "City Council",
+          "count": 445
+        }
+      ]
+    },
+    {
+      "normalized_agency": "district attorney kings county",
+      "variant_count": 2,
+      "total_notices": 5409,
+      "variants": [
+        {
+          "raw_name": "DISTRICT ATTORNEY KINGS COUNTY",
+          "count": 5354
+        },
+        {
+          "raw_name": "District Attorney - Kings County",
+          "count": 55
+        }
+      ]
+    },
+    {
+      "normalized_agency": "department of probation",
+      "variant_count": 2,
+      "total_notices": 4804,
+      "variants": [
+        {
+          "raw_name": "DEPARTMENT OF PROBATION",
+          "count": 4116
+        },
+        {
+          "raw_name": "Probation",
+          "count": 688
+        }
+      ]
+    },
+    {
+      "normalized_agency": "mayors office of contract services",
+      "variant_count": 2,
+      "total_notices": 4621,
+      "variants": [
+        {
+          "raw_name": "Mayor's Office of Contract Services",
+          "count": 3391
+        },
+        {
+          "raw_name": "MAYORS OFFICE OF CONTRACT SVCS",
+          "count": 1230
+        }
+      ]
+    },
+    {
+      "normalized_agency": "taxi and limousine commission",
+      "variant_count": 2,
+      "total_notices": 3488,
+      "variants": [
+        {
+          "raw_name": "TAXI & LIMOUSINE COMMISSION",
+          "count": 3102
+        },
+        {
+          "raw_name": "Taxi and Limousine Commission",
+          "count": 386
+        }
+      ]
+    },
+    {
+      "normalized_agency": "department of city planning",
+      "variant_count": 3,
+      "total_notices": 2942,
+      "variants": [
+        {
+          "raw_name": "DEPARTMENT OF CITY PLANNING",
+          "count": 1948
+        },
+        {
+          "raw_name": "City Planning",
+          "count": 690
+        },
+        {
+          "raw_name": "City Planning Commission",
+          "count": 304
+        }
+      ]
+    },
+    {
+      "normalized_agency": "office of management and budget",
+      "variant_count": 2,
+      "total_notices": 2635,
+      "variants": [
+        {
+          "raw_name": "OFFICE OF MANAGEMENT & BUDGET",
+          "count": 2628
+        },
+        {
+          "raw_name": "OFFICE OF MANAGEMENT AND BUDGET",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "normalized_agency": "teachers retirement system",
+      "variant_count": 2,
+      "total_notices": 1929,
+      "variants": [
+        {
+          "raw_name": "TEACHERS RETIREMENT SYSTEM",
+          "count": 1827
+        },
+        {
+          "raw_name": "Teachers' Retirement System",
+          "count": 102
+        }
+      ]
+    },
+    {
+      "normalized_agency": "department of consumer and worker protection",
+      "variant_count": 2,
+      "total_notices": 1777,
+      "variants": [
+        {
+          "raw_name": "CONSUMER AND WORKER PROTECTION",
+          "count": 909
+        },
+        {
+          "raw_name": "Consumer and Worker Protection",
+          "count": 868
+        }
+      ]
+    },
+    {
+      "normalized_agency": "financial information services agency",
+      "variant_count": 2,
+      "total_notices": 1699,
+      "variants": [
+        {
+          "raw_name": "FINANCIAL INFO SVCS AGENCY",
+          "count": 1149
+        },
+        {
+          "raw_name": "Financial Information Services Agency",
+          "count": 550
+        }
+      ]
+    },
+    {
+      "normalized_agency": "department of investigation",
+      "variant_count": 2,
+      "total_notices": 1647,
+      "variants": [
+        {
+          "raw_name": "DEPARTMENT OF INVESTIGATION",
+          "count": 1515
+        },
+        {
+          "raw_name": "Investigation",
+          "count": 132
+        }
+      ]
+    }
+  ],
+  "verdict": "CONFIRMED: 313 raw AgencyName strings collapse into 262 normalized agencies (-51 variants, 16.29% reduction) across 47 multi-variant agency groups."
+}

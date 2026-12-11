@@ -1,0 +1,1253 @@
+{
+  "results": [
+    {
+      "resource": {
+        "name": "Department of Finance Digital Tax Map",
+        "id": "smk3-tmxj",
+        "resource_name": null,
+        "parent_fxf": [],
+        "description": "<b>**ATTENTION USERS - This downloadable file will be retired by October 2025 **</b> \n\nThe Digital Tax Map has been republished on Open Data as a growing collection of its map layers and data tables. You can find the collection here with the latest information: <a href=\"https://data.cityofnewyork.us/browse?Data-Collection_Data-Collection=Department+of+Finance+Digital+Tax+Map&sortBy=relevance&page=1&pageSize=20\" target=\"_blank\" rel=\"noreferrer\">Digital Tax Map Collection</a>.\n\n\u2022 <strong>Updates:</strong> Data is extracted from DOF\u2019s internal system on the last Friday of each month and refreshed on ArcGIS Online on the 1st. The online map always shows the most recent version.\n\n\u2022 <strong>Accessing the Data:</strong>  \n  \u2022 <strong>Digital Tax Map on NYC Open Data:</strong> See the <a href=\"https://data.cityofnewyork.us/browse?Data-Collection_Data-Collection=Department+of+Finance+Digital+Tax+Map&sortBy=relevance&page=1&pageSize=20\" target=\"_blank\" rel=\"noreferrer\">complete collection</a>.  \n  \u2022 <strong>Individual layers:</strong> Downloadable from the <a href=\"https://services6.arcgis.com/yG5s3afENB5iO9fj/ArcGIS/rest/services/DTM_ETL_DAILY_view/FeatureServer\" target=\"_blank\" rel=\"noreferrer\">Digital Tax Map Feature Server</a>.  \n  \u2022 <strong>Complete source:</strong> Available through the <a href=\"https://services6.arcgis.com/yG5s3afENB5iO9fj/arcgis/rest/services/DTM_MONTHLY_Set_A/FeatureServer\" target=\"_blank\" rel=\"noreferrer\">Digital Tax Map service</a>, which always points to the latest monthly release.\n\n<strong>Note:</strong> To ensure reliability, the Tax Map alternates between <em>Set A</em> and <em>Set B</em> each month. If one set has issues, the previous month\u2019s copy remains online. Both sets are kept about a month apart and are available for download:  \n    &nbsp;&nbsp;&nbsp;&nbsp;\u2022 <a href=\"https://services6.arcgis.com/yG5s3afENB5iO9fj/arcgis/rest/services/DTM_MONTHLY_Set_A/FeatureServer\" target=\"_blank\" rel=\"noreferrer\">Set A link</a>  \n    &nbsp;&nbsp;&nbsp;&nbsp;\u2022 <a href=\"https://services6.arcgis.com/yG5s3afENB5iO9fj/arcgis/rest/services/DTM_MONTHLY_Set_B/FeatureServer\" target=\"_blank\" rel=\"noreferrer\">Set B link</a>\n\n\u2022 <strong>Digital Alteration Book (DAB):</strong> The DAB is the official log of map changes\u2014such as new lots, merges, or boundary shifts\u2014providing a clear record of how the Tax Map evolves. It is available through the <a href=\"https://propertyinformationportal.nyc.gov/\" target=\"_blank\" rel=\"noreferrer\">Property Information Portal</a>. Coming soon the collection on Open Data will grow to include information from the Digital Alteration Book (DAB) that will keep track of historical changes to the Digital Tax Map.\n\n<b>Disclaimer:</b>  \nThis dataset reflects formal applications submitted to DOF but may not reflect the latest changes in other City systems (e.g., exemptions or buildings data). It is provided for informational purposes only and is not guaranteed to be accurate as of today\u2019s date.",
+        "attribution": "Department of Finance (DOF)",
+        "attribution_link": null,
+        "contact_email": null,
+        "type": "file",
+        "updatedAt": "2025-09-16T17:01:10.000Z",
+        "createdAt": "2013-01-16T01:25:06.000Z",
+        "metadata_updated_at": "2025-09-16T17:01:10.000Z",
+        "data_updated_at": "2013-01-16T01:25:06.000Z",
+        "page_views": {
+          "page_views_last_week": 183,
+          "page_views_last_month": 853,
+          "page_views_total": 91817,
+          "page_views_last_week_log": 7.523561956057013,
+          "page_views_last_month_log": 9.73809225962049,
+          "page_views_total_log": 16.486489386839256
+        },
+        "columns_name": [],
+        "columns_field_name": [],
+        "columns_datatype": [],
+        "columns_description": [],
+        "columns_format": [],
+        "download_count": 32867,
+        "provenance": "official",
+        "lens_view_type": "blobby",
+        "lens_display_type": "blob",
+        "locked": false,
+        "backend": "not_a_dataset",
+        "blob_mime_type": "application/x-zip-compressed",
+        "hide_from_data_json": false,
+        "publication_date": "2013-01-16T01:25:06.000Z"
+      },
+      "classification": {
+        "categories": [],
+        "tags": [],
+        "domain_category": "Housing & Development",
+        "domain_tags": [
+          "finance",
+          "property",
+          "block",
+          "department of finance",
+          "digital tax map",
+          "dof",
+          "lot",
+          "gis"
+        ],
+        "domain_metadata": [
+          {
+            "key": "Update_Automation",
+            "value": "No"
+          },
+          {
+            "key": "Update_Date-Made-Public",
+            "value": "1/16/2013"
+          },
+          {
+            "key": "Update_Update-Frequency",
+            "value": "Historical data"
+          },
+          {
+            "key": "Dataset-Information_Agency",
+            "value": "Department of Finance (DOF)"
+          }
+        ]
+      },
+      "metadata": {
+        "domain": "data.cityofnewyork.us"
+      },
+      "permalink": "https://data.cityofnewyork.us/d/smk3-tmxj",
+      "link": "https://data.cityofnewyork.us/Housing-Development/Department-of-Finance-Digital-Tax-Map/smk3-tmxj",
+      "owner": {
+        "id": "5fuc-pqz2",
+        "user_type": "interactive",
+        "display_name": "NYC OpenData"
+      },
+      "creator": {
+        "id": "5fuc-pqz2",
+        "user_type": "interactive",
+        "display_name": "NYC OpenData"
+      }
+    },
+    {
+      "resource": {
+        "name": "Digital Tax Map: Condominiums",
+        "id": "p8u6-a6it",
+        "resource_name": null,
+        "parent_fxf": [],
+        "description": "This table represents Condominiums that exist in the <a href=\"https://data.cityofnewyork.us/browse?Data-Collection_Data-Collection=Department+of+Finance+Digital+Tax+Map&sortBy=relevance&page=1&pageSize=20\" target=\"_blank\" rel=\"noreferrer\">Digital Tax Map Collection</a>.\n\n\u2022 <strong>Updates:</strong> Data is extracted from DOF\u2019s internal system on the last Friday of each month and refreshed on ArcGIS Online on the 1st. The online map always shows the most recent version.\n\n\u2022 <strong>Accessing the Data:</strong>  \n  \u2022 <strong>Digital Tax Map on NYC Open Data:</strong> See the <a href=\"https://data.cityofnewyork.us/browse?Data-Collection_Data-Collection=Department+of+Finance+Digital+Tax+Map&sortBy=relevance&page=1&pageSize=20\" target=\"_blank\" rel=\"noreferrer\">complete collection</a>.  \n  \u2022 <strong>Individual layers:</strong> Downloadable from the <a href=\"https://services6.arcgis.com/yG5s3afENB5iO9fj/ArcGIS/rest/services/DTM_ETL_DAILY_view/FeatureServer\" target=\"_blank\" rel=\"noreferrer\">Digital Tax Map Feature Server</a>.  \n \n<strong>Note:</strong> To ensure reliability, the Tax Map alternates between <em>Set A</em> and <em>Set B</em> each month. If one set has issues, the previous month\u2019s copy remains online. Both sets are kept about a month apart and are available for download:  \n    &nbsp;&nbsp;&nbsp;&nbsp;\u2022 <a href=\"https://nyc.maps.arcgis.com/home/item.html?id=4da1c8c5f64d4771ae5861dd8ea3775c\">Set A link</a>  \n    &nbsp;&nbsp;&nbsp;&nbsp;\u2022 <a href=\"https://nyc.maps.arcgis.com/home/item.html?id=537aff653f6547cea117ccc4e8cf5ebf\">Set B link</a>\n\n\u2022 <strong>Digital Alteration Book (DAB):</strong> The DAB is the official log of map changes\u2014such as new lots, merges, or boundary shifts\u2014providing a clear record of how the Tax Map evolves. It is available through the <a href=\"https://www.nyc.gov/site/finance/property/property-digital-tax-map.page#\">Property Information Portal</a>.\n\n<b>Disclaimer:</b>  \nThis dataset reflects formal applications submitted to DOF but may not reflect the latest changes in other City systems (e.g., exemptions or buildings data). It is provided for informational purposes only and is not guaranteed to be accurate as of today\u2019s date.",
+        "attribution": "Department of Finance (DOF)",
+        "attribution_link": "https://propertyinformationportal.nyc.gov/",
+        "contact_email": null,
+        "type": "dataset",
+        "updatedAt": "2026-12-10T15:05:27.000Z",
+        "createdAt": "2024-12-13T15:12:49.000Z",
+        "metadata_updated_at": "2026-12-10T15:05:27.000Z",
+        "data_updated_at": "2026-12-01T15:08:18.000Z",
+        "page_views": {
+          "page_views_last_week": 129,
+          "page_views_last_month": 697,
+          "page_views_total": 4852,
+          "page_views_last_week_log": 7.022367813028454,
+          "page_views_last_month_log": 9.447083226209653,
+          "page_views_total_log": 12.244661144764198
+        },
+        "columns_name": [
+          "CONDO_BASE_BORO",
+          "CONDO_NAME",
+          "CONDO_NUMBER",
+          "CONDO_BASE_LOT",
+          "CONDO_BASE_BLOCK",
+          "CONDO_BILLING_BBL",
+          "CONDO_KEY",
+          "CONDO_BASE_BBL_KEY",
+          "CONDO_BASE_BBL"
+        ],
+        "columns_field_name": [
+          "condo_base_boro",
+          "condo_name",
+          "condo_number",
+          "condo_base_lot",
+          "condo_base_block",
+          "condo_billing_bbl",
+          "condo_key",
+          "condo_base_bbl_key",
+          "condo_base_bbl"
+        ],
+        "columns_datatype": [
+          "Text",
+          "Text",
+          "Number",
+          "Number",
+          "Number",
+          "Text",
+          "Number",
+          "Text",
+          "Text"
+        ],
+        "columns_description": [
+          "This is a one digit number field that identifies the borough in which the associated feature exists.",
+          "This field represents the name of the condominium.",
+          "A unique identifier for each condominium assigned at the time the condominium is created. Separated by Boro.",
+          "Lot is a four digit numeric field that identifies a unique lot within a tax block. Although DOF has a set of defined limits for different types of lots, the fact that there are exceptions to these rules makes it impossible to use a domain for validity checking of the lot numbers.",
+          "Block is a five digit numeric field that identifies the block on which the associated feature exists.",
+          "This field is the concatenation of the billing lot's (series 7501, 7502, 7503, etc.) borough, block, and lot. Each record can only have a single Billing lot",
+          "A concatenation of the Condo Boro and Condo Number Fields in a 6-digit format",
+          "A concatenation of the Condo_Base_BBL, Condo_Boro, and Condo_Number fields.",
+          "BBL is a concatenation of Boro-Block-Lot and is stored with every instance of those three fields. Although the BBL value can always be determined dynamically, this field is maintained in order to simplify indexing, searching and the use of the files by other, as yet undetermined, applications."
+        ],
+        "columns_format": [
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
+          {}
+        ],
+        "download_count": 8632,
+        "provenance": "official",
+        "lens_view_type": "tabular",
+        "lens_display_type": "table",
+        "locked": false,
+        "backend": "nbe",
+        "blob_mime_type": null,
+        "hide_from_data_json": false,
+        "publication_date": "2026-01-21T17:28:26.000Z"
+      },
+      "classification": {
+        "categories": [],
+        "tags": [],
+        "domain_category": "City Government",
+        "domain_tags": [
+          "condo",
+          "dtm_condo",
+          "condominium"
+        ],
+        "domain_metadata": [
+          {
+            "key": "Update_Automation",
+            "value": "Yes"
+          },
+          {
+            "key": "Update_Update-Frequency",
+            "value": "Weekly"
+          },
+          {
+            "key": "Update_Data-Change-Frequency",
+            "value": "Daily"
+          },
+          {
+            "key": "Update_Update-Frequency-Details",
+            "value": "DOF Tax Map Unit (TMU) makes daily edits to the Tax Map that can be observed on DOF's Property Information Portal. Note: The timing of map record updates for a given Tax Map Item may not correspond to updates in related DOF/NYC data systems not maintained by DOF Tax Map Unit (e.g., Exemptions or Buildings information, respectively)"
+          },
+          {
+            "key": "Data-Collection_Data-Collection",
+            "value": "Department of Finance Digital Tax Map"
+          },
+          {
+            "key": "Dataset-Information_Agency",
+            "value": "Department of Finance (DOF)"
+          }
+        ]
+      },
+      "metadata": {
+        "domain": "data.cityofnewyork.us"
+      },
+      "permalink": "https://data.cityofnewyork.us/d/p8u6-a6it",
+      "link": "https://data.cityofnewyork.us/City-Government/Digital-Tax-Map-Condominiums/p8u6-a6it",
+      "owner": {
+        "id": "5fuc-pqz2",
+        "user_type": "interactive",
+        "display_name": "NYC OpenData"
+      },
+      "creator": {
+        "id": "5fuc-pqz2",
+        "user_type": "interactive",
+        "display_name": "NYC OpenData"
+      }
+    },
+    {
+      "resource": {
+        "name": "Digital Tax Map: Condominium Units",
+        "id": "eguu-7ie3",
+        "resource_name": null,
+        "parent_fxf": [],
+        "description": "This table represents Condominium Units that exists in the <a href=\"https://data.cityofnewyork.us/browse?Data-Collection_Data-Collection=Department+of+Finance+Digital+Tax+Map&sortBy=relevance&page=1&pageSize=20\" target=\"_blank\" rel=\"noreferrer\">Digital Tax Map Collection</a>.\n\n\u2022 <strong>Updates:</strong> Data is extracted from DOF\u2019s internal system on the last Friday of each month and refreshed on ArcGIS Online on the 1st. The online map always shows the most recent version.\n\n\u2022 <strong>Accessing the Data:</strong>  \n  \u2022 <strong>Digital Tax Map on NYC Open Data:</strong> See the <a href=\"https://data.cityofnewyork.us/browse?Data-Collection_Data-Collection=Department+of+Finance+Digital+Tax+Map&sortBy=relevance&page=1&pageSize=20\" target=\"_blank\" rel=\"noreferrer\">complete collection</a>.  \n  \u2022 <strong>Individual layers:</strong> Downloadable from the <a href=\"https://services6.arcgis.com/yG5s3afENB5iO9fj/ArcGIS/rest/services/DTM_ETL_DAILY_view/FeatureServer\" target=\"_blank\" rel=\"noreferrer\">Digital Tax Map Feature Server</a>.  \n \n<strong>Note:</strong> To ensure reliability, the Tax Map alternates between <em>Set A</em> and <em>Set B</em> each month. If one set has issues, the previous month\u2019s copy remains online. Both sets are kept about a month apart and are available for download:  \n    &nbsp;&nbsp;&nbsp;&nbsp;\u2022 <a href=\"https://nyc.maps.arcgis.com/home/item.html?id=4da1c8c5f64d4771ae5861dd8ea3775c\">Set A link</a>  \n    &nbsp;&nbsp;&nbsp;&nbsp;\u2022 <a href=\"https://nyc.maps.arcgis.com/home/item.html?id=537aff653f6547cea117ccc4e8cf5ebf\">Set B link</a>\n\n\u2022 <strong>Digital Alteration Book (DAB):</strong> The DAB is the official log of map changes\u2014such as new lots, merges, or boundary shifts\u2014providing a clear record of how the Tax Map evolves. It is available through the <a href=\"https://www.nyc.gov/site/finance/property/property-digital-tax-map.page#\">Property Information Portal</a>.\n\n<b>Disclaimer:</b>  \nThis dataset reflects formal applications submitted to DOF but may not reflect the latest changes in other City systems (e.g., exemptions or buildings data). It is provided for informational purposes only and is not guaranteed to be accurate as of today\u2019s date.",
+        "attribution": "Department of Finance (DOF)",
+        "attribution_link": "https://propertyinformationportal.nyc.gov/",
+        "contact_email": null,
+        "type": "dataset",
+        "updatedAt": "2026-12-10T15:01:39.000Z",
+        "createdAt": "2024-12-13T17:17:18.000Z",
+        "metadata_updated_at": "2026-12-10T15:01:39.000Z",
+        "data_updated_at": "2026-12-01T15:07:32.000Z",
+        "page_views": {
+          "page_views_last_week": 143,
+          "page_views_last_month": 532,
+          "page_views_total": 6001,
+          "page_views_last_week_log": 7.169925001442313,
+          "page_views_last_month_log": 9.057991722759176,
+          "page_views_total_log": 12.551227603598289
+        },
+        "columns_name": [
+          "CONDO_BASE_BBL_KEY",
+          "MODEL",
+          "UNIT_DESIGNATION",
+          "UNIT_LOT",
+          "CONDO_BASE_BBL",
+          "CONDO_KEY",
+          "UNIT_BORO",
+          "CONDO_BASE_BORO",
+          "UNIT_BBL",
+          "CONDO_NUMBER",
+          "GEOMETRY_TYPE",
+          "FLOOR_TEXT",
+          "EFFECTIVE_TAX_YEAR",
+          "CONDO_BASE_LOT",
+          "CONDO_BASE_BLOCK",
+          "UNIT_BLOCK"
+        ],
+        "columns_field_name": [
+          "condo_base_bbl_key",
+          "model",
+          "unit_designation",
+          "unit_lot",
+          "condo_base_bbl",
+          "condo_key",
+          "unit_boro",
+          "condo_base_boro",
+          "unit_bbl",
+          "condo_number",
+          "geometry_type",
+          "floor_text",
+          "effective_tax_year",
+          "condo_base_lot",
+          "condo_base_block",
+          "unit_block"
+        ],
+        "columns_datatype": [
+          "Text",
+          "Text",
+          "Text",
+          "Number",
+          "Text",
+          "Number",
+          "Text",
+          "Text",
+          "Text",
+          "Number",
+          "Text",
+          "Text",
+          "Text",
+          "Number",
+          "Number",
+          "Number"
+        ],
+        "columns_description": [
+          "A concatenation of the Condo_Base_BBL, Condo_Boro, and Condo_Number fields.",
+          "",
+          "The official unit designation for the associated feature",
+          "Lot is a four digit numeric field that identifies a unique lot within a tax block. Although DOF has a set of defined limits for different types of lots, the fact that there are exceptions to these rules makes it impossible to use a domain for validity checking of the lot numbers.",
+          "BBL is a concatenation of Boro-Block-Lot and is stored with every instance of those three fields. Although the BBL value can always be determined dynamically, this field is maintained in order to simplify indexing, searching and the use of the files by other, as yet undetermined, applications.",
+          "A concatenation of the Condo Boro and Condo Number Fields in a 6-digit format",
+          "This is a one digit number field that identifies the borough in which the associated feature exists.",
+          "This is a one digit number field that identifies the borough in which the associated feature exists.",
+          "BBL is a concatenation of Boro-Block-Lot and is stored with every instance of those three fields. Although the BBL value can always be determined dynamically, this field is maintained in order to simplify indexing, searching and the use of the files by other, as yet undetermined, applications.",
+          "A concatenation of the Condo Boro and Condo Number Fields in a 6-digit format",
+          "",
+          "This field indicates on which building floor(s) the Condo Unit exists on",
+          "",
+          "Lot is a four digit numeric field that identifies a unique lot within a tax block. Although DOF has a set of defined limits for different types of lots, the fact that there are exceptions to these rules makes it impossible to use a domain for validity checking of the lot numbers.",
+          "Block is a five digit numeric field that identifies the block on which the associated feature exists.",
+          "Block is a five digit numeric field that identifies the block on which the associated feature exists."
+        ],
+        "columns_format": [
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
+          {}
+        ],
+        "download_count": 1727,
+        "provenance": "official",
+        "lens_view_type": "tabular",
+        "lens_display_type": "table",
+        "locked": false,
+        "backend": "nbe",
+        "blob_mime_type": null,
+        "hide_from_data_json": false,
+        "publication_date": "2026-01-21T19:13:56.000Z"
+      },
+      "classification": {
+        "categories": [],
+        "tags": [],
+        "domain_category": "City Government",
+        "domain_tags": [
+          "dtm_condo_units",
+          "condominium",
+          "condo"
+        ],
+        "domain_metadata": [
+          {
+            "key": "Update_Automation",
+            "value": "Yes"
+          },
+          {
+            "key": "Update_Update-Frequency",
+            "value": "Weekly"
+          },
+          {
+            "key": "Update_Data-Change-Frequency",
+            "value": "Daily"
+          },
+          {
+            "key": "Update_Update-Frequency-Details",
+            "value": "DOF Tax Map Unit (TMU) makes daily edits to the Tax Map that can be observed on DOF's Property Information Portal. Note: The timing of map record updates for a given Tax Map Item may not correspond to updates in related DOF/NYC data systems not maintained by DOF Tax Map Unit (e.g., Exemptions or Buildings information, respectively)"
+          },
+          {
+            "key": "Data-Collection_Data-Collection",
+            "value": "Department of Finance Digital Tax Map"
+          },
+          {
+            "key": "Dataset-Information_Agency",
+            "value": "Department of Finance (DOF)"
+          }
+        ]
+      },
+      "metadata": {
+        "domain": "data.cityofnewyork.us"
+      },
+      "permalink": "https://data.cityofnewyork.us/d/eguu-7ie3",
+      "link": "https://data.cityofnewyork.us/City-Government/Digital-Tax-Map-Condominium-Units/eguu-7ie3",
+      "owner": {
+        "id": "5fuc-pqz2",
+        "user_type": "interactive",
+        "display_name": "NYC OpenData"
+      },
+      "creator": {
+        "id": "5fuc-pqz2",
+        "user_type": "interactive",
+        "display_name": "NYC OpenData"
+      }
+    },
+    {
+      "resource": {
+        "name": "Digital Tax Map: Subterranean Lots",
+        "id": "ag5u-vnw2",
+        "resource_name": null,
+        "parent_fxf": [],
+        "description": "This table represents Subterranean Lots in the <a href=\"https://data.cityofnewyork.us/browse?Data-Collection_Data-Collection=Department+of+Finance+Digital+Tax+Map&sortBy=relevance&page=1&pageSize=20\" target=\"_blank\" rel=\"noreferrer\">Digital Tax Map Collection</a>.\n\n\u2022 <strong>Updates:</strong> Data is extracted from DOF\u2019s internal system on the last Friday of each month and refreshed on ArcGIS Online on the 1st. The online map always shows the most recent version.\n\n\u2022 <strong>Accessing the Data:</strong>  \n  \u2022 <strong>Digital Tax Map on NYC Open Data:</strong> See the <a href=\"https://data.cityofnewyork.us/browse?Data-Collection_Data-Collection=Department+of+Finance+Digital+Tax+Map&sortBy=relevance&page=1&pageSize=20\" target=\"_blank\" rel=\"noreferrer\">complete collection</a>.  \n  \u2022 <strong>Individual layers:</strong> Downloadable from the <a href=\"https://services6.arcgis.com/yG5s3afENB5iO9fj/ArcGIS/rest/services/DTM_ETL_DAILY_view/FeatureServer\" target=\"_blank\" rel=\"noreferrer\">Digital Tax Map Feature Server</a>.  \n \n<strong>Note:</strong> To ensure reliability, the Tax Map alternates between <em>Set A</em> and <em>Set B</em> each month. If one set has issues, the previous month\u2019s copy remains online. Both sets are kept about a month apart and are available for download:  \n    &nbsp;&nbsp;&nbsp;&nbsp;\u2022 <a href=\"https://nyc.maps.arcgis.com/home/item.html?id=4da1c8c5f64d4771ae5861dd8ea3775c\">Set A link</a>  \n    &nbsp;&nbsp;&nbsp;&nbsp;\u2022 <a href=\"https://nyc.maps.arcgis.com/home/item.html?id=537aff653f6547cea117ccc4e8cf5ebf\">Set B link</a>\n\n\u2022 <strong>Digital Alteration Book (DAB):</strong> The DAB is the official log of map changes\u2014such as new lots, merges, or boundary shifts\u2014providing a clear record of how the Tax Map evolves. It is available through the <a href=\"https://www.nyc.gov/site/finance/property/property-digital-tax-map.page#\">Property Information Portal</a>.\n\n<b>Disclaimer:</b>  \nThis dataset reflects formal applications submitted to DOF but may not reflect the latest changes in other City systems (e.g., exemptions or buildings data). It is provided for informational purposes only and is not guaranteed to be accurate as of today\u2019s date.",
+        "attribution": "Department of Finance (DOF)",
+        "attribution_link": "https://propertyinformationportal.nyc.gov/",
+        "contact_email": null,
+        "type": "dataset",
+        "updatedAt": "2026-12-10T15:05:39.000Z",
+        "createdAt": "2024-12-12T22:03:57.000Z",
+        "metadata_updated_at": "2026-12-10T15:05:39.000Z",
+        "data_updated_at": "2026-06-01T14:05:55.000Z",
+        "page_views": {
+          "page_views_last_week": 39,
+          "page_views_last_month": 182,
+          "page_views_total": 3098,
+          "page_views_last_week_log": 5.321928094887363,
+          "page_views_last_month_log": 7.515699838284044,
+          "page_views_total_log": 11.597587039586216
+        },
+        "columns_name": [
+          "SUB_LOT_BBL",
+          "OBJECTID",
+          "SUB_LOT_NUMBER",
+          "PARENT_BORO",
+          "PARENT_BBL",
+          "PARENT_BLOCK",
+          "EFFECTIVE_TAX_YEAR",
+          "PARENT_LOT"
+        ],
+        "columns_field_name": [
+          "sub_lot_bbl",
+          "objectid",
+          "sub_lot_number",
+          "parent_boro",
+          "parent_bbl",
+          "parent_block",
+          "effective_tax_year",
+          "parent_lot"
+        ],
+        "columns_datatype": [
+          "Text",
+          "Number",
+          "Number",
+          "Text",
+          "Text",
+          "Number",
+          "Text",
+          "Number"
+        ],
+        "columns_description": [
+          "BBL is a concatenation of Boro-Block-Lot and is stored with every instance of those three fields. Although the BBL value can always be determined dynamically, this field is maintained in order to simplify indexing, searching and the use of the files by other, as yet undetermined, applications.",
+          "A unique, not null integer field used to uniquely identify rows in tables in a geodatabase",
+          "Lot is a four digit numeric field that identifies a unique lot within a tax block that the attribute is appurtenant to. Subterranean rights lot numbers must be between 8000 and 8999.",
+          "This is a one digit number field that identifies the borough in which the associated feature exists.",
+          "BBL is a concatenation of Boro-Block-Lot and is stored with every instance of those three fields. Although the BBL value can always be determined dynamically, this field is maintained in order to simplify indexing, searching and the use of the files by other, as yet undetermined, applications.",
+          "Block is a five digit numeric field that identifies the block on which the associated feature exists.",
+          "Effective Tax Year",
+          "Lot is a four digit numeric field that identifies a unique lot within a tax block. Although DOF has a set of defined limits for different types of lots, the fact that there are exceptions to these rules makes it impossible to use a domain for validity checking of the lot numbers."
+        ],
+        "columns_format": [
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
+          {}
+        ],
+        "download_count": 1028,
+        "provenance": "official",
+        "lens_view_type": "tabular",
+        "lens_display_type": "table",
+        "locked": false,
+        "backend": "nbe",
+        "blob_mime_type": null,
+        "hide_from_data_json": false,
+        "publication_date": "2026-01-21T19:23:03.000Z"
+      },
+      "classification": {
+        "categories": [],
+        "tags": [],
+        "domain_category": "City Government",
+        "domain_tags": [
+          "subterranean lots",
+          "dtm_sub_lots"
+        ],
+        "domain_metadata": [
+          {
+            "key": "Update_Automation",
+            "value": "Yes"
+          },
+          {
+            "key": "Update_Update-Frequency",
+            "value": "Weekly"
+          },
+          {
+            "key": "Update_Data-Change-Frequency",
+            "value": "Daily"
+          },
+          {
+            "key": "Update_Update-Frequency-Details",
+            "value": "DOF Tax Map Unit (TMU) makes daily edits to the Tax Map that can be observed on DOF's Property Information Portal. Note: The timing of map record updates for a given Tax Map Item may not correspond to updates in related DOF/NYC data systems not maintained by DOF Tax Map Unit (e.g., Exemptions or Buildings information, respectively)"
+          },
+          {
+            "key": "Data-Collection_Data-Collection",
+            "value": "Department of Finance Digital Tax Map"
+          },
+          {
+            "key": "Dataset-Information_Agency",
+            "value": "Department of Finance (DOF)"
+          }
+        ]
+      },
+      "metadata": {
+        "domain": "data.cityofnewyork.us"
+      },
+      "permalink": "https://data.cityofnewyork.us/d/ag5u-vnw2",
+      "link": "https://data.cityofnewyork.us/City-Government/Digital-Tax-Map-Subterranean-Lots/ag5u-vnw2",
+      "owner": {
+        "id": "5fuc-pqz2",
+        "user_type": "interactive",
+        "display_name": "NYC OpenData"
+      },
+      "creator": {
+        "id": "5fuc-pqz2",
+        "user_type": "interactive",
+        "display_name": "NYC OpenData"
+      }
+    },
+    {
+      "resource": {
+        "name": "Digital Tax Map: Air Lots",
+        "id": "mdja-si6a",
+        "resource_name": null,
+        "parent_fxf": [],
+        "description": "This table represents the Air Lots that exist in the <a href=\"https://data.cityofnewyork.us/browse?Data-Collection_Data-Collection=Department+of+Finance+Digital+Tax+Map&sortBy=relevance&page=1&pageSize=20\" target=\"_blank\" rel=\"noreferrer\">Digital Tax Map Collection</a>.\n\n\u2022 <strong>Updates:</strong> Data is extracted from DOF\u2019s internal system on the last Friday of each month and refreshed on ArcGIS Online on the 1st. The online map always shows the most recent version.\n\n\u2022 <strong>Accessing the Data:</strong>  \n  \u2022 <strong>Digital Tax Map on NYC Open Data:</strong> See the <a href=\"https://data.cityofnewyork.us/browse?Data-Collection_Data-Collection=Department+of+Finance+Digital+Tax+Map&sortBy=relevance&page=1&pageSize=20\" target=\"_blank\" rel=\"noreferrer\">complete collection</a>.  \n  \u2022 <strong>Individual layers:</strong> Downloadable from the <a href=\"https://services6.arcgis.com/yG5s3afENB5iO9fj/ArcGIS/rest/services/DTM_ETL_DAILY_view/FeatureServer\" target=\"_blank\" rel=\"noreferrer\">Digital Tax Map Feature Server</a>.  \n \n<strong>Note:</strong> To ensure reliability, the Tax Map alternates between <em>Set A</em> and <em>Set B</em> each month. If one set has issues, the previous month\u2019s copy remains online. Both sets are kept about a month apart and are available for download:  \n    &nbsp;&nbsp;&nbsp;&nbsp;\u2022 <a href=\"https://nyc.maps.arcgis.com/home/item.html?id=4da1c8c5f64d4771ae5861dd8ea3775c\">Set A link</a>  \n    &nbsp;&nbsp;&nbsp;&nbsp;\u2022 <a href=\"https://nyc.maps.arcgis.com/home/item.html?id=537aff653f6547cea117ccc4e8cf5ebf\">Set B link</a>\n\n\u2022 <strong>Digital Alteration Book (DAB):</strong> The DAB is the official log of map changes\u2014such as new lots, merges, or boundary shifts\u2014providing a clear record of how the Tax Map evolves. It is available through the <a href=\"https://www.nyc.gov/site/finance/property/property-digital-tax-map.page#\">Property Information Portal</a>.\n\n<b>Disclaimer:</b>  \nThis dataset reflects formal applications submitted to DOF but may not reflect the latest changes in other City systems (e.g., exemptions or buildings data). It is provided for informational purposes only and is not guaranteed to be accurate as of today\u2019s date.",
+        "attribution": "Department of Finance (DOF)",
+        "attribution_link": "https://propertyinformationportal.nyc.gov/",
+        "contact_email": null,
+        "type": "dataset",
+        "updatedAt": "2026-12-10T15:01:32.000Z",
+        "createdAt": "2024-12-13T16:08:37.000Z",
+        "metadata_updated_at": "2026-12-10T15:01:32.000Z",
+        "data_updated_at": "2026-09-01T14:06:55.000Z",
+        "page_views": {
+          "page_views_last_week": 54,
+          "page_views_last_month": 304,
+          "page_views_total": 2100,
+          "page_views_last_week_log": 5.78135971352466,
+          "page_views_last_month_log": 8.252665432450248,
+          "page_views_total_log": 11.036860446673046
+        },
+        "columns_name": [
+          "PARENT_BLOCK",
+          "AIR_LOT_NUMBER",
+          "AIR_LOT_BBL",
+          "PARENT_LOT",
+          "PARENT_BBL",
+          "EFFECTIVE_TAX_YEAR",
+          "PARENT_BORO"
+        ],
+        "columns_field_name": [
+          "parent_block",
+          "air_lot_number",
+          "air_lot_bbl",
+          "parent_lot",
+          "parent_bbl",
+          "effective_tax_year",
+          "parent_boro"
+        ],
+        "columns_datatype": [
+          "Number",
+          "Number",
+          "Text",
+          "Number",
+          "Text",
+          "Text",
+          "Text"
+        ],
+        "columns_description": [
+          "Block is a five digit numeric field that identifies the block on which the associated feature exists.",
+          "Air Rights BBL is a concatenation of Boro-Block-Lot for the Air lot. Air rights lot numbers must be between 9000 and 9989.",
+          "BBL is a concatenation of Boro-Block-Lot and is stored with every instance of those three fields. Although the BBL value can always be determined dynamically, this field is maintained in order to simplify indexing, searching and the use of the files by other, as yet undetermined, applications.",
+          "Lot is a four digit numeric field that identifies a unique lot within a tax block. Although DOF has a set of defined limits for different types of lots, the fact that there are exceptions to these rules makes it impossible to use a domain for validity checking of the lot numbers.",
+          "BBL is a concatenation of Boro-Block-Lot and is stored with every instance of those three fields. Although the BBL value can always be determined dynamically, this field is maintained in order to simplify indexing, searching and the use of the files by other, as yet undetermined, applications.",
+          "Effective Tax Year",
+          "This is a one digit number field that identifies the borough in which the associated feature exists."
+        ],
+        "columns_format": [
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
+          {}
+        ],
+        "download_count": 1354,
+        "provenance": "official",
+        "lens_view_type": "tabular",
+        "lens_display_type": "table",
+        "locked": false,
+        "backend": "nbe",
+        "blob_mime_type": null,
+        "hide_from_data_json": false,
+        "publication_date": "2026-01-21T17:19:39.000Z"
+      },
+      "classification": {
+        "categories": [],
+        "tags": [],
+        "domain_category": "City Government",
+        "domain_tags": [
+          "air lots",
+          "dtm_air_lots"
+        ],
+        "domain_metadata": [
+          {
+            "key": "Update_Automation",
+            "value": "Yes"
+          },
+          {
+            "key": "Update_Update-Frequency",
+            "value": "Weekly"
+          },
+          {
+            "key": "Update_Data-Change-Frequency",
+            "value": "Daily"
+          },
+          {
+            "key": "Update_Update-Frequency-Details",
+            "value": "DOF Tax Map Unit (TMU) makes daily edits to the Tax Map that can be observed on DOF's Property Information Portal. Note: The timing of map record updates for a given Tax Map Item may not correspond to updates in related DOF/NYC data systems not maintained by DOF Tax Map Unit (e.g., Exemptions or Buildings information, respectively)"
+          },
+          {
+            "key": "Data-Collection_Data-Collection",
+            "value": "Department of Finance Digital Tax Map"
+          },
+          {
+            "key": "Dataset-Information_Agency",
+            "value": "Department of Finance (DOF)"
+          }
+        ]
+      },
+      "metadata": {
+        "domain": "data.cityofnewyork.us"
+      },
+      "permalink": "https://data.cityofnewyork.us/d/mdja-si6a",
+      "link": "https://data.cityofnewyork.us/City-Government/Digital-Tax-Map-Air-Lots/mdja-si6a",
+      "owner": {
+        "id": "5fuc-pqz2",
+        "user_type": "interactive",
+        "display_name": "NYC OpenData"
+      },
+      "creator": {
+        "id": "5fuc-pqz2",
+        "user_type": "interactive",
+        "display_name": "NYC OpenData"
+      }
+    },
+    {
+      "resource": {
+        "name": "Digital Tax Map: Real Estate of Utility Company (REUC) Lots",
+        "id": "xsf7-3x9j",
+        "resource_name": null,
+        "parent_fxf": [],
+        "description": "This table represents Real Estate of Utility Company (REUC) Lots in the <a href=\"https://data.cityofnewyork.us/browse?Data-Collection_Data-Collection=Department+of+Finance+Digital+Tax+Map&sortBy=relevance&page=1&pageSize=20\" target=\"_blank\" rel=\"noreferrer\">Digital Tax Map Collection</a>.\n\n\u2022 <strong>Updates:</strong> Data is extracted from DOF\u2019s internal system on the last Friday of each month and refreshed on ArcGIS Online on the 1st. The online map always shows the most recent version.\n\n\u2022 <strong>Accessing the Data:</strong>  \n  \u2022 <strong>Digital Tax Map on NYC Open Data:</strong> See the <a href=\"https://data.cityofnewyork.us/browse?Data-Collection_Data-Collection=Department+of+Finance+Digital+Tax+Map&sortBy=relevance&page=1&pageSize=20\" target=\"_blank\" rel=\"noreferrer\">complete collection</a>.  \n  \u2022 <strong>Individual layers:</strong> Downloadable from the <a href=\"https://services6.arcgis.com/yG5s3afENB5iO9fj/ArcGIS/rest/services/DTM_ETL_DAILY_view/FeatureServer\" target=\"_blank\" rel=\"noreferrer\">Digital Tax Map Feature Server</a>.  \n \n<strong>Note:</strong> To ensure reliability, the Tax Map alternates between <em>Set A</em> and <em>Set B</em> each month. If one set has issues, the previous month\u2019s copy remains online. Both sets are kept about a month apart and are available for download:  \n    &nbsp;&nbsp;&nbsp;&nbsp;\u2022 <a href=\"https://nyc.maps.arcgis.com/home/item.html?id=4da1c8c5f64d4771ae5861dd8ea3775c\">Set A link</a>  \n    &nbsp;&nbsp;&nbsp;&nbsp;\u2022 <a href=\"https://nyc.maps.arcgis.com/home/item.html?id=537aff653f6547cea117ccc4e8cf5ebf\">Set B link</a>\n\n\u2022 <strong>Digital Alteration Book (DAB):</strong> The DAB is the official log of map changes\u2014such as new lots, merges, or boundary shifts\u2014providing a clear record of how the Tax Map evolves. It is available through the <a href=\"https://www.nyc.gov/site/finance/property/property-digital-tax-map.page#\">Property Information Portal</a>.\n\n<b>Disclaimer:</b>  \nThis dataset reflects formal applications submitted to DOF but may not reflect the latest changes in other City systems (e.g., exemptions or buildings data). It is provided for informational purposes only and is not guaranteed to be accurate as of today\u2019s date.",
+        "attribution": "Department of Finance (DOF)",
+        "attribution_link": "https://propertyinformationportal.nyc.gov/",
+        "contact_email": null,
+        "type": "dataset",
+        "updatedAt": "2026-12-10T15:05:46.000Z",
+        "createdAt": "2024-12-13T21:48:49.000Z",
+        "metadata_updated_at": "2026-12-10T15:05:46.000Z",
+        "data_updated_at": "2026-12-01T15:09:29.000Z",
+        "page_views": {
+          "page_views_last_week": 41,
+          "page_views_last_month": 161,
+          "page_views_total": 2160,
+          "page_views_last_week_log": 5.392317422778761,
+          "page_views_last_month_log": 7.339850002884624,
+          "page_views_total_log": 11.077483356859506
+        },
+        "columns_name": [
+          "APPURTENANT_LOT",
+          "IDENT",
+          "APPURTENANT_BORO",
+          "DELETED_FLAG",
+          "APPURTENANT_BLOCK",
+          "SUBIDENT",
+          "PARID",
+          "LEGACY_REUC_NUMBER",
+          "EFFECTIVE_TAX_YEAR",
+          "APPURTENANT_BBL"
+        ],
+        "columns_field_name": [
+          "appurtenant_lot",
+          "ident",
+          "appurtenant_boro",
+          "deleted_flag",
+          "appurtenant_block",
+          "subident",
+          "parid",
+          "legacy_reuc_number",
+          "effective_tax_year",
+          "appurtenant_bbl"
+        ],
+        "columns_datatype": [
+          "Number",
+          "Text",
+          "Text",
+          "Number",
+          "Number",
+          "Text",
+          "Text",
+          "Text",
+          "Text",
+          "Text"
+        ],
+        "columns_description": [
+          "Lot is a four digit numeric field that identifies a unique lot within a tax block. Although DOF has a set of defined limits for different types of lots, the fact that there are exceptions to these rules makes it impossible to use a domain for validity checking of the lot numbers.",
+          "This field tracks the REUC Ident ",
+          "This is a one digit number field that identifies the borough in which the associated feature exists.",
+          "This flag indicates whether the REUC record has been deleted from the Appurtenant BBL",
+          "Block is a five digit numeric field that identifies the block on which the associated feature exists.",
+          "This field tracks the REUC Subident",
+          "This field tracks the PTS identifier number for the REUC Ident level record",
+          "This field is the DTM-based REUC number ",
+          "Effective Tax Year",
+          "BBL is a concatenation of Boro-Block-Lot and is stored with every instance of those three fields. Although the BBL value can always be determined dynamically, this field is maintained in order to simplify indexing, searching and the use of the files by other, as yet undetermined, applications."
+        ],
+        "columns_format": [
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
+          {}
+        ],
+        "download_count": 1659,
+        "provenance": "official",
+        "lens_view_type": "tabular",
+        "lens_display_type": "table",
+        "locked": false,
+        "backend": "nbe",
+        "blob_mime_type": null,
+        "hide_from_data_json": false,
+        "publication_date": "2026-01-21T19:19:59.000Z"
+      },
+      "classification": {
+        "categories": [],
+        "tags": [],
+        "domain_category": "City Government",
+        "domain_tags": [],
+        "domain_metadata": [
+          {
+            "key": "Update_Automation",
+            "value": "Yes"
+          },
+          {
+            "key": "Update_Update-Frequency",
+            "value": "Weekly"
+          },
+          {
+            "key": "Update_Data-Change-Frequency",
+            "value": "Daily"
+          },
+          {
+            "key": "Update_Update-Frequency-Details",
+            "value": "DOF Tax Map Unit (TMU) makes daily edits to the Tax Map that can be observed on DOF's Property Information Portal. Note: The timing of map record updates for a given Tax Map Item may not correspond to updates in related DOF/NYC data systems not maintained by DOF Tax Map Unit (e.g., Exemptions or Buildings information, respectively)"
+          },
+          {
+            "key": "Data-Collection_Data-Collection",
+            "value": "Department of Finance Digital Tax Map"
+          },
+          {
+            "key": "Dataset-Information_Agency",
+            "value": "Department of Finance (DOF)"
+          }
+        ]
+      },
+      "metadata": {
+        "domain": "data.cityofnewyork.us"
+      },
+      "permalink": "https://data.cityofnewyork.us/d/xsf7-3x9j",
+      "link": "https://data.cityofnewyork.us/City-Government/Digital-Tax-Map-Real-Estate-of-Utility-Company-REU/xsf7-3x9j",
+      "owner": {
+        "id": "5fuc-pqz2",
+        "user_type": "interactive",
+        "display_name": "NYC OpenData"
+      },
+      "creator": {
+        "id": "5fuc-pqz2",
+        "user_type": "interactive",
+        "display_name": "NYC OpenData"
+      }
+    },
+    {
+      "resource": {
+        "name": "TAX_LOT_POLYGON",
+        "id": "i38t-6if2",
+        "resource_name": null,
+        "parent_fxf": [],
+        "description": "This polygon-based spatial data represents the shape, location, and identity of Tax Lots in the <a href=\"https://data.cityofnewyork.us/browse?Data-Collection_Data-Collection=Department+of+Finance+Digital+Tax+Map&sortBy=relevance&page=1&pageSize=20\" target=\"_blank\" rel=\"noreferrer\">Digital Tax Map Collection</a>.\n\n\u2022 <strong>Updates:</strong> Data is extracted from DOF\u2019s internal system on the last Friday of each month and refreshed on ArcGIS Online on the 1st. The online map always shows the most recent version.\n\n\u2022 <strong>Accessing the Data:</strong>  \n  \u2022 <strong>Digital Tax Map on NYC Open Data:</strong> See the <a href=\"https://data.cityofnewyork.us/browse?Data-Collection_Data-Collection=Department+of+Finance+Digital+Tax+Map&sortBy=relevance&page=1&pageSize=20\" target=\"_blank\" rel=\"noreferrer\">complete collection</a>.  \n  \u2022 <strong>Individual layers:</strong> Downloadable from the <a href=\"https://services6.arcgis.com/yG5s3afENB5iO9fj/ArcGIS/rest/services/DTM_ETL_DAILY_view/FeatureServer\" target=\"_blank\" rel=\"noreferrer\">Digital Tax Map Feature Server</a>.  \n \n<strong>Note:</strong> To ensure reliability, the Tax Map alternates between <em>Set A</em> and <em>Set B</em> each month. If one set has issues, the previous month\u2019s copy remains online. Both sets are kept about a month apart and are available for download:  \n    &nbsp;&nbsp;&nbsp;&nbsp;\u2022 <a href=\"https://nyc.maps.arcgis.com/home/item.html?id=4da1c8c5f64d4771ae5861dd8ea3775c\">Set A link</a>  \n    &nbsp;&nbsp;&nbsp;&nbsp;\u2022 <a href=\"https://nyc.maps.arcgis.com/home/item.html?id=537aff653f6547cea117ccc4e8cf5ebf\">Set B link</a>\n\n\u2022 <strong>Digital Alteration Book (DAB):</strong> The DAB is the official log of map changes\u2014such as new lots, merges, or boundary shifts\u2014providing a clear record of how the Tax Map evolves. It is available through the <a href=\"https://www.nyc.gov/site/finance/property/property-digital-tax-map.page#\">Property Information Portal</a>.\n\n<b>Disclaimer:</b>  \nThis dataset reflects formal applications submitted to DOF but may not reflect the latest changes in other City systems (e.g., exemptions or buildings data). It is provided for informational purposes only and is not guaranteed to be accurate as of today\u2019s date.",
+        "attribution": "Department of Finance (DOF)",
+        "attribution_link": "https://propertyinformationportal.nyc.gov/",
+        "contact_email": null,
+        "type": "dataset",
+        "updatedAt": "2026-12-01T14:18:12.000Z",
+        "createdAt": "2024-10-16T20:04:47.000Z",
+        "metadata_updated_at": "2026-07-06T20:31:45.000Z",
+        "data_updated_at": "2026-12-01T14:18:12.000Z",
+        "page_views": {
+          "page_views_last_week": 476,
+          "page_views_last_month": 969,
+          "page_views_total": 9177,
+          "page_views_last_week_log": 8.897845456005513,
+          "page_views_last_month_log": 9.92184093707449,
+          "page_views_total_log": 13.163964091412272
+        },
+        "columns_name": [
+          "LOT",
+          "REUC_FLAG",
+          "NYCMAP_BLDG_FLAG",
+          "CONVERSION_EXCEPTION_FLAG",
+          "VALUE_REFLECTED_OUT_FLAG",
+          "BBL",
+          "SUB_LOT_FLAG",
+          "AIR_LOT_FLAG",
+          "BORO",
+          "EASEMENT_FLAG",
+          "EFFECTIVE_TAX_YEAR",
+          "LOT_NOTE",
+          "CONDO_FLAG",
+          "the_geom",
+          "BILL_BBL_FLAG",
+          "BLOCK"
+        ],
+        "columns_field_name": [
+          "lot",
+          "reuc_flag",
+          "nycmap_bldg_flag",
+          "conversion_exception_flag",
+          "value_reflected_out_flag",
+          "bbl",
+          "sub_lot_flag",
+          "air_lot_flag",
+          "boro",
+          "easement_flag",
+          "effective_tax_year",
+          "lot_note",
+          "condo_flag",
+          "the_geom",
+          "bill_bbl_flag",
+          "block"
+        ],
+        "columns_datatype": [
+          "Number",
+          "Text",
+          "Number",
+          "Number",
+          "Number",
+          "Text",
+          "Text",
+          "Text",
+          "Text",
+          "Text",
+          "Text",
+          "Text",
+          "Text",
+          "MultiPolygon",
+          "Number",
+          "Number"
+        ],
+        "columns_description": [
+          "Lot is a four digit numeric field that identifies a unique lot within a tax block. Although DOF has a set of defined limits for different types of lots, the fact that there are exceptions to these rules makes it impossible to use a domain for validity checking of the lot numbers.",
+          "An REUC easement exists on part or all of this lot.",
+          "This field is used to identify those lots where a building footprint associated with that lot extends beyond the lot boundary.",
+          "Conversion Exception Flag",
+          "This flag identifies those lots whose assessed value has been transferred to another lot.",
+          "BBL is a concatenation of Boro-Block-Lot and is stored with every instance of those three fields. Although the BBL value can always be determined dynamically, this field is maintained in order to simplify indexing, searching and the use of the files by other, as yet undetermined, applications.",
+          "A subterranean easement exists on part or all of this lot.",
+          "An air rights easement exists on this lot.",
+          "This is a one digit number field that identifies the borough in which the associated feature exists.",
+          "A land easement exists on part or all of this lot",
+          "Effective Tax Year",
+          "Notes",
+          "The lot defines a condominium complex",
+          "Geometry field used for mapping. Geometry Type: MultiPolygon",
+          "This field is used to identify the source of the Billing BBL Lot Number.",
+          "Block is a five digit numeric field that identifies the block on which the associated feature exists."
+        ],
+        "columns_format": [
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
+          {}
+        ],
+        "download_count": 1398,
+        "provenance": "official",
+        "lens_view_type": "tabular",
+        "lens_display_type": "table",
+        "locked": false,
+        "backend": "nbe",
+        "blob_mime_type": null,
+        "hide_from_data_json": false,
+        "publication_date": "2024-10-16T20:04:50.000Z"
+      },
+      "classification": {
+        "categories": [],
+        "tags": [],
+        "domain_category": "City Government",
+        "domain_tags": [
+          "dtm_tax_lot_polygon",
+          "tax lots"
+        ],
+        "domain_metadata": [
+          {
+            "key": "Update_Automation",
+            "value": "Yes"
+          },
+          {
+            "key": "Update_Update-Frequency",
+            "value": "Weekly"
+          },
+          {
+            "key": "Update_Data-Change-Frequency",
+            "value": "Daily"
+          },
+          {
+            "key": "Update_Update-Frequency-Details",
+            "value": "DOF Tax Map Unit (TMU) makes daily edits to the Tax Map that can be observed on DOF's Property Information Portal. Note: The timing of map record updates for a given Tax Map Item may not correspond to updates in related DOF/NYC data systems not maintained by DOF Tax Map Unit (e.g., Exemptions or Buildings information, respectively)"
+          },
+          {
+            "key": "Data-Collection_Data-Collection",
+            "value": "Department of Finance Digital Tax Map"
+          },
+          {
+            "key": "Dataset-Information_Agency",
+            "value": "Department of Finance (DOF)"
+          }
+        ]
+      },
+      "metadata": {
+        "domain": "data.cityofnewyork.us"
+      },
+      "permalink": "https://data.cityofnewyork.us/d/i38t-6if2",
+      "link": "https://data.cityofnewyork.us/City-Government/TAX_LOT_POLYGON/i38t-6if2",
+      "owner": {
+        "id": "5fuc-pqz2",
+        "user_type": "interactive",
+        "display_name": "NYC OpenData"
+      },
+      "creator": {
+        "id": "5fuc-pqz2",
+        "user_type": "interactive",
+        "display_name": "NYC OpenData"
+      }
+    },
+    {
+      "resource": {
+        "name": "BOUNDARY",
+        "id": "484j-8mzq",
+        "resource_name": null,
+        "parent_fxf": [
+          "bhci-bpwh"
+        ],
+        "description": "This line-based spatial data represents the Boundary Lines that exist in the <a href=\"https://data.cityofnewyork.us/browse?Data-Collection_Data-Collection=Department+of+Finance+Digital+Tax+Map&sortBy=relevance&page=1&pageSize=20\" target=\"_blank\" rel=\"noreferrer\">Digital Tax Map Collection</a>.\n\n\u2022 <strong>Updates:</strong> Data is extracted from DOF\u2019s internal system on the last Friday of each month and refreshed on ArcGIS Online on the 1st. The online map always shows the most recent version.\n\n\u2022 <strong>Accessing the Data:</strong>  \n  \u2022 <strong>Digital Tax Map on NYC Open Data:</strong> See the <a href=\"https://data.cityofnewyork.us/browse?Data-Collection_Data-Collection=Department+of+Finance+Digital+Tax+Map&sortBy=relevance&page=1&pageSize=20\" target=\"_blank\" rel=\"noreferrer\">complete collection</a>.  \n  \u2022 <strong>Individual layers:</strong> Downloadable from the <a href=\"https://services6.arcgis.com/yG5s3afENB5iO9fj/ArcGIS/rest/services/DTM_ETL_DAILY_view/FeatureServer\" target=\"_blank\" rel=\"noreferrer\">Digital Tax Map Feature Server</a>.  \n  \u2022 <strong>Complete source:</strong> Available through the <a href=\"https://services6.arcgis.com/yG5s3afENB5iO9fj/arcgis/rest/services/DTM_MONTHLY_Set_A/FeatureServer\" target=\"_blank\" rel=\"noreferrer\">Digital Tax Map service</a>, which always points to the latest monthly release.\n\n<strong>Note:</strong> To ensure reliability, the Tax Map alternates between <em>Set A</em> and <em>Set B</em> each month. If one set has issues, the previous month\u2019s copy remains online. Both sets are kept about a month apart and are available for download:  \n    &nbsp;&nbsp;&nbsp;&nbsp;\u2022 <a href=\"https://services6.arcgis.com/yG5s3afENB5iO9fj/arcgis/rest/services/DTM_MONTHLY_Set_A/FeatureServer\" target=\"_blank\" rel=\"noreferrer\">Set A link</a>  \n    &nbsp;&nbsp;&nbsp;&nbsp;\u2022 <a href=\"https://services6.arcgis.com/yG5s3afENB5iO9fj/arcgis/rest/services/DTM_MONTHLY_Set_B/FeatureServer\" target=\"_blank\" rel=\"noreferrer\">Set B link</a>\n\n\u2022 <strong>Digital Alteration Book (DAB):</strong> The DAB is the official log of map changes\u2014such as new lots, merges, or boundary shifts\u2014providing a clear record of how the Tax Map evolves. It is available through the <a href=\"https://propertyinformationportal.nyc.gov/\" target=\"_blank\" rel=\"noreferrer\">Property Information Portal</a>.\n\n<b>Disclaimer:</b>  \nThis dataset reflects formal applications submitted to DOF but may not reflect the latest changes in other City systems (e.g., exemptions or buildings data). It is provided for informational purposes only and is not guaranteed to be accurate as of today\u2019s date.",
+        "attribution": "Department of Finance (DOF)",
+        "attribution_link": "https://propertyinformationportal.nyc.gov/",
+        "contact_email": null,
+        "type": "map",
+        "updatedAt": "2026-12-11T06:00:11.000Z",
+        "createdAt": "2024-10-16T19:53:08.000Z",
+        "metadata_updated_at": "2026-12-11T06:00:11.000Z",
+        "data_updated_at": "2026-12-01T17:01:15.000Z",
+        "page_views": {
+          "page_views_last_week": 196,
+          "page_views_last_month": 812,
+          "page_views_total": 2688,
+          "page_views_last_week_log": 7.622051819456376,
+          "page_views_last_month_log": 9.667111542075027,
+          "page_views_total_log": 11.392854039872873
+        },
+        "columns_name": [],
+        "columns_field_name": [],
+        "columns_datatype": [],
+        "columns_description": [],
+        "columns_format": [],
+        "download_count": 27,
+        "provenance": "official",
+        "lens_view_type": "tabular",
+        "lens_display_type": "visualization_canvas_map",
+        "locked": false,
+        "backend": "nbe",
+        "blob_mime_type": null,
+        "hide_from_data_json": false,
+        "publication_date": "2025-10-09T14:45:44.000Z"
+      },
+      "classification": {
+        "categories": [],
+        "tags": [],
+        "domain_category": "City Government",
+        "domain_tags": [
+          "digital tax map"
+        ],
+        "domain_metadata": [
+          {
+            "key": "Data-Collection_Data-Collection",
+            "value": "Department of Finance Digital Tax Map"
+          },
+          {
+            "key": "Update_Automation",
+            "value": "Yes"
+          },
+          {
+            "key": "Update_Update-Frequency",
+            "value": "Daily"
+          },
+          {
+            "key": "Dataset-Information_Agency",
+            "value": "Department of Finance (DOF)"
+          }
+        ]
+      },
+      "metadata": {
+        "domain": "data.cityofnewyork.us"
+      },
+      "permalink": "https://data.cityofnewyork.us/d/484j-8mzq",
+      "link": "https://data.cityofnewyork.us/City-Government/BOUNDARY/484j-8mzq",
+      "owner": {
+        "id": "5fuc-pqz2",
+        "user_type": "interactive",
+        "display_name": "NYC OpenData"
+      },
+      "creator": {
+        "id": "5fuc-pqz2",
+        "user_type": "interactive",
+        "display_name": "NYC OpenData"
+      }
+    },
+    {
+      "resource": {
+        "name": "TAX_LOT_POLYGON",
+        "id": "7qs7-yv7y",
+        "resource_name": null,
+        "parent_fxf": [
+          "i38t-6if2"
+        ],
+        "description": "This polygon-based spatial data represents the shape, location, and identity of Tax Lots in the <a href=\"https://data.cityofnewyork.us/browse?Data-Collection_Data-Collection=Department+of+Finance+Digital+Tax+Map&sortBy=relevance&page=1&pageSize=20\" target=\"_blank\" rel=\"noreferrer\">Digital Tax Map Collection</a>.\n\n\u2022 <strong>Updates:</strong> Data is extracted from DOF\u2019s internal system on the last Friday of each month and refreshed on ArcGIS Online on the 1st. The online map always shows the most recent version.\n\n\u2022 <strong>Accessing the Data:</strong>  \n  \u2022 <strong>Digital Tax Map on NYC Open Data:</strong> See the <a href=\"https://data.cityofnewyork.us/browse?Data-Collection_Data-Collection=Department+of+Finance+Digital+Tax+Map&sortBy=relevance&page=1&pageSize=20\" target=\"_blank\" rel=\"noreferrer\">complete collection</a>.  \n  \u2022 <strong>Individual layers:</strong> Downloadable from the <a href=\"https://services6.arcgis.com/yG5s3afENB5iO9fj/ArcGIS/rest/services/DTM_ETL_DAILY_view/FeatureServer\" target=\"_blank\" rel=\"noreferrer\">Digital Tax Map Feature Server</a>.  \n  \u2022 <strong>Complete source:</strong> Available through the <a href=\"https://services6.arcgis.com/yG5s3afENB5iO9fj/arcgis/rest/services/DTM_MONTHLY_Set_A/FeatureServer\" target=\"_blank\" rel=\"noreferrer\">Digital Tax Map service</a>, which always points to the latest monthly release.\n\n<strong>Note:</strong> To ensure reliability, the Tax Map alternates between <em>Set A</em> and <em>Set B</em> each month. If one set has issues, the previous month\u2019s copy remains online. Both sets are kept about a month apart and are available for download:  \n    &nbsp;&nbsp;&nbsp;&nbsp;\u2022 <a href=\"https://services6.arcgis.com/yG5s3afENB5iO9fj/arcgis/rest/services/DTM_MONTHLY_Set_A/FeatureServer\" target=\"_blank\" rel=\"noreferrer\">Set A link</a>  \n    &nbsp;&nbsp;&nbsp;&nbsp;\u2022 <a href=\"https://services6.arcgis.com/yG5s3afENB5iO9fj/arcgis/rest/services/DTM_MONTHLY_Set_B/FeatureServer\" target=\"_blank\" rel=\"noreferrer\">Set B link</a>\n\n\u2022 <strong>Digital Alteration Book (DAB):</strong> The DAB is the official log of map changes\u2014such as new lots, merges, or boundary shifts\u2014providing a clear record of how the Tax Map evolves. It is available through the <a href=\"https://propertyinformationportal.nyc.gov/\" target=\"_blank\" rel=\"noreferrer\">Property Information Portal</a>.\n\n<b>Disclaimer:</b>  \nThis dataset reflects formal applications submitted to DOF but may not reflect the latest changes in other City systems (e.g., exemptions or buildings data). It is provided for informational purposes only and is not guaranteed to be accurate as of today\u2019s date.",
+        "attribution": "Department of Finance (DOF)",
+        "attribution_link": "https://propertyinformationportal.nyc.gov/",
+        "contact_email": null,
+        "type": "map",
+        "updatedAt": "2026-12-11T08:33:49.000Z",
+        "createdAt": "2024-10-16T20:05:02.000Z",
+        "metadata_updated_at": "2026-12-11T08:33:49.000Z",
+        "data_updated_at": "2026-12-01T14:18:12.000Z",
+        "page_views": {
+          "page_views_last_week": 525,
+          "page_views_last_month": 1787,
+          "page_views_total": 2824,
+          "page_views_last_week_log": 9.038918989292304,
+          "page_views_last_month_log": 10.804131021183318,
+          "page_views_total_log": 11.464035152189913
+        },
+        "columns_name": [],
+        "columns_field_name": [],
+        "columns_datatype": [],
+        "columns_description": [],
+        "columns_format": [],
+        "download_count": 30,
+        "provenance": "official",
+        "lens_view_type": "tabular",
+        "lens_display_type": "visualization_canvas_map",
+        "locked": false,
+        "backend": "nbe",
+        "blob_mime_type": null,
+        "hide_from_data_json": false,
+        "publication_date": "2025-10-09T14:35:36.000Z"
+      },
+      "classification": {
+        "categories": [],
+        "tags": [],
+        "domain_category": "City Government",
+        "domain_tags": [],
+        "domain_metadata": [
+          {
+            "key": "Data-Collection_Data-Collection",
+            "value": "Department of Finance Digital Tax Map"
+          },
+          {
+            "key": "Update_Automation",
+            "value": "Yes"
+          },
+          {
+            "key": "Update_Update-Frequency",
+            "value": "Daily"
+          },
+          {
+            "key": "Dataset-Information_Agency",
+            "value": "Department of Finance (DOF)"
+          }
+        ]
+      },
+      "metadata": {
+        "domain": "data.cityofnewyork.us"
+      },
+      "permalink": "https://data.cityofnewyork.us/d/7qs7-yv7y",
+      "link": "https://data.cityofnewyork.us/City-Government/TAX_LOT_POLYGON/7qs7-yv7y",
+      "owner": {
+        "id": "5fuc-pqz2",
+        "user_type": "interactive",
+        "display_name": "NYC OpenData"
+      },
+      "creator": {
+        "id": "5fuc-pqz2",
+        "user_type": "interactive",
+        "display_name": "NYC OpenData"
+      }
+    },
+    {
+      "resource": {
+        "name": "Primary Land Use Tax Lot Output - Map (MapPLUTO)",
+        "id": "f888-ni5f",
+        "resource_name": null,
+        "parent_fxf": [],
+        "description": "Extensive land use and geographic data at the tax lot level in GIS format (ESRI Shapefile).  Contains more than seventy fields derived from data maintained by city agencies, merged with tax lot features from the Department of Finance\u2019s Digital Tax Map, clipped to the shoreline.\r\n\r\nAll previously released versions of this data are available at <a href=\"https://www1.nyc.gov/site/planning/data-maps/open-data/bytes-archive.page?sorts[year]=0\">BYTES of the BIG APPLE- Archive</a>",
+        "attribution": "Department of City Planning (DCP)",
+        "attribution_link": null,
+        "contact_email": null,
+        "type": "href",
+        "updatedAt": "2024-10-30T14:28:36.000Z",
+        "createdAt": "2013-07-25T17:03:46.000Z",
+        "metadata_updated_at": "2024-10-30T14:28:36.000Z",
+        "data_updated_at": "2013-07-25T17:03:46.000Z",
+        "page_views": {
+          "page_views_last_week": 299,
+          "page_views_last_month": 1039,
+          "page_views_total": 33048,
+          "page_views_last_week_log": 8.228818690495881,
+          "page_views_last_month_log": 10.022367813028454,
+          "page_views_total_log": 15.0123189987297
+        },
+        "columns_name": [],
+        "columns_field_name": [],
+        "columns_datatype": [],
+        "columns_description": [],
+        "columns_format": [],
+        "download_count": 949,
+        "provenance": "official",
+        "lens_view_type": "href",
+        "lens_display_type": "href",
+        "locked": false,
+        "backend": "not_a_dataset",
+        "blob_mime_type": null,
+        "hide_from_data_json": false,
+        "publication_date": "2013-07-25T17:04:32.000Z"
+      },
+      "classification": {
+        "categories": [],
+        "tags": [],
+        "domain_category": "City Government",
+        "domain_tags": [
+          "pluto",
+          "property",
+          "zoning",
+          "mappluto",
+          "land use",
+          "gis",
+          "city planning",
+          "dcp",
+          "cartography"
+        ],
+        "domain_metadata": [
+          {
+            "key": "Update_Automation",
+            "value": "N/A"
+          },
+          {
+            "key": "Update_Date-Made-Public",
+            "value": "7/25/2013"
+          },
+          {
+            "key": "Update_Update-Frequency",
+            "value": "Quarterly"
+          },
+          {
+            "key": "Dataset-Information_Agency",
+            "value": "Department of City Planning (DCP)"
+          }
+        ]
+      },
+      "metadata": {
+        "domain": "data.cityofnewyork.us",
+        "additional_access_points": [
+          {
+            "urls": {
+              "web site": "http://www1.nyc.gov/site/planning/data-maps/open-data/dwn-pluto-mappluto.page"
+            }
+          }
+        ],
+        "access_points": {
+          "web site": "http://www1.nyc.gov/site/planning/data-maps/open-data/dwn-pluto-mappluto.page"
+        }
+      },
+      "permalink": "https://data.cityofnewyork.us/d/f888-ni5f",
+      "link": "https://data.cityofnewyork.us/City-Government/Primary-Land-Use-Tax-Lot-Output-Map-MapPLUTO-/f888-ni5f",
+      "owner": {
+        "id": "5fuc-pqz2",
+        "user_type": "interactive",
+        "display_name": "NYC OpenData"
+      },
+      "creator": {
+        "id": "5fuc-pqz2",
+        "user_type": "interactive",
+        "display_name": "NYC OpenData"
+      }
+    }
+  ],
+  "resultSetSize": 41,
+  "timings": {
+    "serviceMillis": 21,
+    "searchMillis": [
+      2,
+      7
+    ]
+  },
+  "warnings": []
+}

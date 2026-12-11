@@ -1,0 +1,80 @@
+date,weekday,year,iso_week,category,holiday_name
+2020-01-01,Wednesday,2020,1,US_Federal_Holiday,New Year's Day
+2020-01-20,Monday,2020,4,US_Federal_Holiday,Martin Luther King Jr. Day
+2020-02-17,Monday,2020,8,US_Federal_Holiday,Washington's Birthday
+2020-05-25,Monday,2020,22,US_Federal_Holiday,Memorial Day
+2020-07-03,Friday,2020,27,US_Federal_Holiday,Independence Day (observed)
+2020-09-07,Monday,2020,37,US_Federal_Holiday,Labor Day
+2020-10-12,Monday,2020,42,US_Federal_Holiday,Columbus Day
+2020-11-03,Tuesday,2020,45,NY_State_Holiday,Election Day
+2020-11-11,Wednesday,2020,46,US_Federal_Holiday,Veterans Day
+2020-11-26,Thursday,2020,48,US_Federal_Holiday,Thanksgiving Day
+2020-12-25,Friday,2020,52,US_Federal_Holiday,Christmas Day
+2021-01-01,Friday,2021,53,US_Federal_Holiday,New Year's Day
+2021-01-18,Monday,2021,3,US_Federal_Holiday,Martin Luther King Jr. Day
+2021-02-15,Monday,2021,7,US_Federal_Holiday,Washington's Birthday
+2021-05-31,Monday,2021,22,US_Federal_Holiday,Memorial Day
+2021-07-05,Monday,2021,27,US_Federal_Holiday,Independence Day (observed)
+2021-09-06,Monday,2021,36,US_Federal_Holiday,Labor Day
+2021-10-11,Monday,2021,41,US_Federal_Holiday,Columbus Day
+2021-11-02,Tuesday,2021,44,NY_State_Holiday,Election Day
+2021-11-11,Thursday,2021,45,US_Federal_Holiday,Veterans Day
+2021-11-25,Thursday,2021,47,US_Federal_Holiday,Thanksgiving Day
+2021-12-24,Friday,2021,51,US_Federal_Holiday,Christmas Day (observed)
+2021-12-31,Friday,2021,52,US_Federal_Holiday,New Year's Day (observed)
+2022-01-17,Monday,2022,3,US_Federal_Holiday,Martin Luther King Jr. Day
+2022-02-21,Monday,2022,8,US_Federal_Holiday,Washington's Birthday
+2022-05-30,Monday,2022,22,US_Federal_Holiday,Memorial Day
+2022-07-04,Monday,2022,27,US_Federal_Holiday,Independence Day
+2022-09-05,Monday,2022,36,US_Federal_Holiday,Labor Day
+2022-10-10,Monday,2022,41,US_Federal_Holiday,Columbus Day
+2022-11-08,Tuesday,2022,45,NY_State_Holiday,Election Day
+2022-11-11,Friday,2022,45,US_Federal_Holiday,Veterans Day
+2022-11-24,Thursday,2022,47,US_Federal_Holiday,Thanksgiving Day
+2022-12-26,Monday,2022,52,US_Federal_Holiday,Christmas Day (observed)
+2023-01-02,Monday,2023,1,US_Federal_Holiday,New Year's Day (observed)
+2023-01-16,Monday,2023,3,US_Federal_Holiday,Martin Luther King Jr. Day
+2023-02-20,Monday,2023,8,US_Federal_Holiday,Washington's Birthday
+2023-05-29,Monday,2023,22,US_Federal_Holiday,Memorial Day
+2023-07-04,Tuesday,2023,27,US_Federal_Holiday,Independence Day
+2023-09-04,Monday,2023,36,US_Federal_Holiday,Labor Day
+2023-10-09,Monday,2023,41,US_Federal_Holiday,Columbus Day
+2023-11-07,Tuesday,2023,45,NY_State_Holiday,Election Day
+2023-11-10,Friday,2023,45,US_Federal_Holiday,Veterans Day (observed)
+2023-11-23,Thursday,2023,47,US_Federal_Holiday,Thanksgiving Day
+2023-12-25,Monday,2023,52,US_Federal_Holiday,Christmas Day
+2024-01-01,Monday,2024,1,US_Federal_Holiday,New Year's Day
+2024-01-15,Monday,2024,3,US_Federal_Holiday,Martin Luther King Jr. Day
+2024-02-19,Monday,2024,8,US_Federal_Holiday,Washington's Birthday
+2024-05-27,Monday,2024,22,US_Federal_Holiday,Memorial Day
+2024-06-19,Wednesday,2024,25,US_Federal_Holiday,Juneteenth National Independence Day
+2024-07-04,Thursday,2024,27,US_Federal_Holiday,Independence Day
+2024-09-02,Monday,2024,36,US_Federal_Holiday,Labor Day
+2024-10-14,Monday,2024,42,US_Federal_Holiday,Columbus Day
+2024-11-05,Tuesday,2024,45,NY_State_Holiday,Election Day
+2024-11-11,Monday,2024,46,US_Federal_Holiday,Veterans Day
+2024-11-28,Thursday,2024,48,US_Federal_Holiday,Thanksgiving Day
+2024-12-25,Wednesday,2024,52,US_Federal_Holiday,Christmas Day
+2025-01-01,Wednesday,2025,1,US_Federal_Holiday,New Year's Day
+2025-01-20,Monday,2025,4,US_Federal_Holiday,Martin Luther King Jr. Day
+2025-02-17,Monday,2025,8,US_Federal_Holiday,Washington's Birthday
+2025-05-26,Monday,2025,22,US_Federal_Holiday,Memorial Day
+2025-06-19,Thursday,2025,25,US_Federal_Holiday,Juneteenth National Independence Day
+2025-07-04,Friday,2025,27,US_Federal_Holiday,Independence Day
+2025-09-01,Monday,2025,36,US_Federal_Holiday,Labor Day
+2025-10-13,Monday,2025,42,US_Federal_Holiday,Columbus Day
+2025-11-04,Tuesday,2025,45,NY_State_Holiday,Election Day
+2025-11-11,Tuesday,2025,46,US_Federal_Holiday,Veterans Day
+2025-11-27,Thursday,2025,48,US_Federal_Holiday,Thanksgiving Day
+2025-12-25,Thursday,2025,52,US_Federal_Holiday,Christmas Day
+2026-01-01,Thursday,2026,1,US_Federal_Holiday,New Year's Day
+2026-01-19,Monday,2026,4,US_Federal_Holiday,Martin Luther King Jr. Day
+2026-02-16,Monday,2026,8,US_Federal_Holiday,Washington's Birthday
+2026-05-25,Monday,2026,22,US_Federal_Holiday,Memorial Day
+2026-06-19,Friday,2026,25,US_Federal_Holiday,Juneteenth National Independence Day
+2026-07-03,Friday,2026,27,US_Federal_Holiday,Independence Day (observed)
+2026-09-07,Monday,2026,37,US_Federal_Holiday,Labor Day
+2026-10-12,Monday,2026,42,US_Federal_Holiday,Columbus Day
+2026-11-03,Tuesday,2026,45,NY_State_Holiday,Election Day
+2026-11-11,Wednesday,2026,46,US_Federal_Holiday,Veterans Day
+2026-11-26,Thursday,2026,48,US_Federal_Holiday,Thanksgiving Day
